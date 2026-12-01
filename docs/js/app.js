@@ -215,7 +215,7 @@ function card(a, highlight) {
   return `
   <article class="card" style="--seg:${segColor}">
     <div class="card-meta"><span class="src">${esc(a.source)}</span><span>${time}</span>${segTags}${topTags}</div>
-    <div class="card-title"><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div>
+    <div class="card-title"><a href="${esc(a.realUrl || a.url)}" target="_blank" rel="noopener">${esc(a.title)}</a></div>
     ${a.summary ? `<div class="card-sum">${esc(a.summary)}</div>` : ''}
     <div class="actions">
       <button class="act ${isFav ? 'on' : ''}" data-act="fav" data-id="${id}">${isFav ? '★ お気に入り' : '☆ お気に入り'}</button>
@@ -253,7 +253,7 @@ function exportMemos() {
   const items = state.articles.filter((a) => m[a.id]);
   if (!items.length) { alert('保存されているメモがありません'); return; }
   const md = `# Suntory News メモ（${new Date().toLocaleDateString('ja-JP')}）\n\n` + items.map((a) =>
-    `## ${a.title}\n- 媒体: ${a.source}\n- 日付: ${new Date(a.publishedAt).toLocaleDateString('ja-JP')}\n- URL: ${a.url}\n- メモ: ${m[a.id]}\n`).join('\n');
+    `## ${a.title}\n- 媒体: ${a.source}\n- 日付: ${new Date(a.publishedAt).toLocaleDateString('ja-JP')}\n- URL: ${a.realUrl || a.url}\n- メモ: ${m[a.id]}\n`).join('\n');
   const url = URL.createObjectURL(new Blob([md], { type: 'text/markdown' }));
   const link = Object.assign(document.createElement('a'), {
     href: url, download: `suntory_news_memos_${new Date().toISOString().slice(0, 10)}.md`,
