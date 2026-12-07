@@ -1,14 +1,444 @@
 {
- "lastUpdated": "2026-12-06T02:52:04.624501+00:00",
- "totalCount": 1438,
+ "lastUpdated": "2026-12-07T02:59:39.740072+00:00",
+ "totalCount": 1475,
  "stats": {
-  "fetched": 500,
-  "excluded": 42,
-  "unrelated": 114,
-  "verified": 159,
-  "dateFixed": 18
+  "fetched": 507,
+  "excluded": 41,
+  "unrelated": 136,
+  "verified": 170,
+  "dateFixed": 14
  },
  "articles": [
+  {
+   "id": "n_004395ddb9da",
+   "title": "消費者庁、健康食品など134商品で誇大表示の恐れ",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80eXktM19ERnZHc3BuNTE3MlJfOHRod2VOazJJOURFaElWR24zMkxNclNmQUk1TGd5clE5OVd5c2tGYTBvTTJDbUU4YnF4Mmp0Z0lDMWhn?oc=5",
+   "source": "通販通信ECMO",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-07T01:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Regulation"
+   ],
+   "realUrl": "https://www.tsuhannews.jp/news/detail/76168",
+   "pageDate": "2026-12-07T10:00:00+09:00"
+  },
+  {
+   "id": "n_44ae40a3ebce",
+   "title": "サントリー ＢＯＳＳ とろけるカフェオレ（関西限定）（サントリー）コーヒー・お茶/コーヒー・カフェオレの商品情報・クチコミ",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ocVh6MmVCd1BPaWJUZGlySjFQNHlaaEZtcTZwLWxidFV6amhwRFRsZkNsYVl1X3NXRm5QT2RGZGNwN1pIU0pFNU5R?oc=5",
+   "source": "もぐナビ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T23:38:35+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://mognavi.jp/product/1421573",
+   "pageDate": "2026-12-05T16:47:48+09:00"
+  },
+  {
+   "id": "n_70bd52cfcbca",
+   "title": "『ドラゴンクエストモンスターズ4』コラボグッズが当たるサントリーのキャンペーン本日より開始（リアルサウンド）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41OWJFSnJyY2lDYnRmV21TdDBfc0UxdFhmbWRYRlFKOFViaGFFX2VxblMxX3lKT3IzaUtOaUZYQVd4amcwMFNCbHN6RTFsOHF3MVQ1VE9ELUp1QXF3bVk0MUR0aWwzak5VaEVtbWZvTERmNVZxcjJZTmk5d3draWM?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T21:02:06+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://news.yahoo.co.jp/articles/8d7dac8339c0e1c856c534880d6e4518e0d23bf4",
+   "pageDate": "2026-12-07T06:02:06+09:00"
+  },
+  {
+   "id": "n_6e67037a2ce0",
+   "title": "MBS主催「第44回 サントリー1万人の第九」開催 大阪城ホールに広がる歓喜と平和のハーモニー",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EODZKOEJnSXItOE1OZVZ5MWRIUTRENEN3WVF2azJWX1ZYd19tN0l1X2E2S3NQOEp2VDlfSmplQXNKOFFXdWpvdzBKdTNueFVELUZVZjExMmstNG1yOFJV?oc=5",
+   "source": "電波タイムズ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T20:28:57+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.dempa-times.co.jp/entertainment/62886/",
+   "pageDate": "2026-12-06T20:11:50+00:00"
+  },
+  {
+   "id": "n_b5ce63e13292",
+   "title": "東京交響楽団＆サントリーホールこども定期演奏会 2026年シーズン〈音楽の実験〉第100回 「100回記念GALA～未来を作る君たちへ」",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Gekk1MHF4YXFGNk1pN3FMRHFSY1pNV2hwRWtORkhBeWRVUkVlRkxwMzNVbjB2d3F3SEZzNFAxUk5uY2t5YXI1cmtrU3RpTTFnOXBnWWo5eG04MGQ0dWttZjBqMUtjTGdzdlBPbDAyRm1Oa09IdVgyTXhZOA?oc=5",
+   "source": "サントリーホールディングス",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T20:04:50+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol",
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://www.suntory.co.jp/suntoryhall/schedule/detail/20261206_M_1.html"
+  },
+  {
+   "id": "n_367146f11709",
+   "title": "「サントリー1万人の第九」で指揮をする佐渡裕さん＝6日午後、大阪市中央区（（C）MBS／サントリー1万人の第九） - 師走に「1万人の第九」 大阪、歓喜の歌合唱 - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lWGliNUVzSUVaZmVwU09mS2xZVXU4NEdpTnR3TGE2NXI0OWRFMTV5UktxUTNEdFliakxLcC1iaWcxcmRxWHFHUU1rVkJMdUZMcU5lT3hiOA?oc=5",
+   "source": "西日本新聞me",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T16:19:35+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.nishinippon.co.jp/image/1110456/",
+   "pageDate": "2026-12-07T11:00:00+09:00"
+  },
+  {
+   "id": "n_2051baec933c",
+   "title": "大阪城ホールで「サントリー1万人の第九」",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fVjNZWkVzU21yNjZRbE9yREVQNHJOY0RMbU1jQlZiM1R4eWw4XzB0d0V3Rl9QV2NGQXVEODFCc1g3OS1hd19iTHpQOEFVNTA?oc=5",
+   "source": "osaka style",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T16:16:26+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://osaka.style/news/80671/1-4016/",
+   "pageDate": "2026-12-06T00:00:00+09:00"
+  },
+  {
+   "id": "n_ac8ac2151183",
+   "title": "サントリービバレッジ＆フード、ドリンクジャパンで特別講演 物流課題など成果",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RQXlsdlpLR2VocnpIQ1BMOC1KbzZHRXlnZzN5WlZfc1MtZUNsN2k4YlNHM1JpVGtuSzFHTHBxOFBnMFJobERObXdtX3psNENUeGthWlE3OEdLT1kwaVM3NXlrVWZlbzZ6bElB?oc=5",
+   "source": "日本食糧新聞・電子版",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T15:06:35+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [],
+   "realUrl": "https://news.nissyoku.co.jp/news/hasegawak20261129021156400",
+   "pageDate": "2026-12-06T15:00:00+00:00"
+  },
+  {
+   "id": "n_4f2749212611",
+   "title": "「伝えたいこと」を「見たいもの」へ。ブランドとメディアを掛け合わせる、サントリー宣伝部の仕事",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpVnNZYWQzMXVkXzlZV0o3dU9BSS1pcWFpeEpwemxyQWh1RFM5WDNudGR2aFlBQ1EwN1NxbVNNOTZrdUxJZnNsMmdGNGRCYVd3bG4xMFJTcmVCamVKQzI0WVd1eVZMaHJkeFpTRQ?oc=5",
+   "source": "サントリーホールディングス",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T15:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.suntory.co.jp/recruit/media/articles/000327.html"
+  },
+  {
+   "id": "n_1f479b2174cf",
+   "title": "大阪城ホールで「サントリー1万人の第九」 佐野晶哉さんも参加",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBBeXB2clIzUWZQZkdsVjB2OVFaaHZNT2lmYzNVSVo4TzlrWUFBdG54RlBWTU1aRGlzSGN6VS1YLTFjbjNUNkE?oc=5",
+   "source": "osaka style",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T14:16:22+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://osaka.style/news/80671/",
+   "pageDate": "2026-12-07T00:00:00+09:00"
+  },
+  {
+   "id": "n_50089c4c4abc",
+   "title": "俳優・松岡茉優「1年間生きる力」、大阪で3年連続…『サントリー1万人の第九』MCに抜擢",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50cEEtbWZ6SnNaSGRYbXVDWHF2QXlBa202a0pwWWxMQ3JJSjF1NWQzTkZfaUxLbWdCdENQVVVsdW5PTlN0cWd5NHk4LW55a1FTUjNHcw?oc=5",
+   "source": "Lmaga.jp",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T14:01:07+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.lmaga.jp/news/2026/12/1128125/",
+   "pageDate": "2026-12-06T23:00:00+09:00"
+  },
+  {
+   "id": "n_b7f802abed0d",
+   "title": "『ダウンタイム』で話題…31歳・俳優「1年間の生きる力」、大阪で3年連続『サントリー1万人の第九』のMCに抜擢（Lmaga.jp）",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVHZaY1Y5cHhrSHF3bEVyMjZMcEQtczZCanEzZmMtYWc5VE9OZV9adXFaMHlfbzI1YmMyQzlEOGNOQzJmaGJOSXhseW9BNURQVHl6S3psRkFoMEh2bjdxZWxUbTNGU1pMMDViYVVvSDVHNXBNYzl1R3lOX25zR0RUbmZLZlFjZERhZUNXNVVR?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T14:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://news.yahoo.co.jp/articles/6a2c0b49ad49a926b86e7331d75711c49e9ceff4?source=rss",
+   "pageDate": "2026-12-06T23:00:00+09:00"
+  },
+  {
+   "id": "n_f96a44659da5",
+   "title": "完全国産のNMN配合！オンライン診療のANS.からサプリが登場",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1leWZMcml4ZGRoTmdwTHZaenVQbUM5b2pYTmV2NnlmUFp0cHBFSUt2RHE3bk5fUVFEU2FEZFc0cUVfejFJUmFxUXpBVzdaNXNmbHpVeDBrU2prQnJ3enRTazkzNA?oc=5",
+   "source": "Infoseek",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-06T13:15:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.infoseek.co.jp/article/beautynews_29484/",
+   "pageDate": "2026-12-06T22:15:00+09:00"
+  },
+  {
+   "id": "n_ea3f9dd3c6cc",
+   "title": "『第44回 サントリー1万人の第九』開催！佐渡裕指揮のもと佐野晶哉（Aぇ! group）ら1万914人が大阪城ホールで熱唱、JUJUや仲野太賀も出演",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSYlJsNlJvT0MwYXhneV9UREM2NWZKeEI2dW1YZjF2ekRDSUEwS1c4dG9DX0ZPWXVkTEh4QlpfNHlteVhfYVNMczdHdw?oc=5",
+   "source": "日刊エンタメクリップ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T12:52:55+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://entameclip.com/news/496286/",
+   "pageDate": "2026-12-06T21:52:55+09:00"
+  },
+  {
+   "id": "n_0bd1f0666401",
+   "title": "「サントリー1万人の第九」に初参加し興奮気味に振り返る佐野晶哉",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXdDVHpURGJQU2FFcHltQXd5QkNocWxPX1ZyRmJwdnVhUmVFb2drT1l4VEdnbnJSU1JyMWg2ZXBqcmlkbjJZdWlmaFFoUnI5dXRGMW9NNDZteU9kSlBhZ0F4U2VyRHBYSy0zSTloV0h1ZGlkQTU1LXJCTXA1dnV2RFhhd19BS0dld0hjU05BOE9naldmM3c?oc=5",
+   "source": "スポニチ Sponichi Annex",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T12:43:48+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.sponichi.co.jp/entertainment/news/2026/12/06/gazo/20261206s10041000404000p.html"
+  },
+  {
+   "id": "n_b958f1b46946",
+   "title": "「サントリー1万人の第九」終了後、取材に応じた（左から）佐渡裕氏、司会の松岡茉優、トランペット奏者の松井秀太郎、佐野晶哉",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVB5MENOcUQ4cF8tejJXY2xWeEVoNVZKdWI1dVQ1RXlNSTR1V3VGanZsY19pa1JPXzFPZlRULW1wLUtoclNfYzY1MjBXS2JETzBOMG9Qb3hEamhiQ1pYNmF3dnZCZFg0eDM0MGZCQkd0bThuUWx3YThPUWdGSC1famZWMGQ1UUNiXzFMa1RTQ19BRzBab0E?oc=5",
+   "source": "スポニチ Sponichi Annex",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T11:29:14+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.sponichi.co.jp/entertainment/news/2026/12/06/gazo/20261206s10041000405000p.html"
+  },
+  {
+   "id": "n_7d33c463c357",
+   "title": "サンダーズ4連敗 12月6日サントリー戦",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLcnRwLUVNMkZDSHZSRExJdklCa0o1SU5waDBFWnhDMktRVGJIMkZ1R3NuUDJ6MWlfbGc4TlpjbWYyV3loWUNDTGs2Q0NJMURWQkYzYVpXNFdadw?oc=5",
+   "source": "中国新聞デジタル",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T10:59:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.chugoku-np.co.jp/articles/-/935490",
+   "pageDate": "2026-12-06T19:59:00+09:00"
+  },
+  {
+   "id": "n_2b00c8fae6bc",
+   "title": "サントリー×『ドラクエ』コラボに注目！モンスター9体の「ボトルキャップ」を数量限定で配布 (インサイド)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWE1kSjF3YmU4cE1mejJqZHFvOXRoQ2JHc20zVlQ1YVVqREdrRGhHMy1TczR6Ujc1ZVFkS1lwT1J5TjNSSkRBMlRBZnRRcXJ2ODZ2M0hxa1hZTnJDeW9zNG9WTG52QlF4QkxkTzVGaTNidGZ3M0xEcU5sZXJ2cTR5Qm9jR25PMncyRFQzSGdn?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T09:21:27+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ],
+   "realUrl": "https://news.yahoo.co.jp/articles/d52e42d8ff638cf40747fe1ad5f2859535cf0d7d/images/000",
+   "pageDate": "2026-12-06T17:30:03+09:00"
+  },
+  {
+   "id": "n_363d6b10ac4c",
+   "title": "サントリー美術館、12月12日から法華経展",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Gb2ZwZklJdXpHWDM5dmpLUTZDNk5teFN0c0Y3am83d1kzMjhBdHloTHYteFBZOE5tY3U2WHlWLXlWMGdLVXZQbXNR?oc=5",
+   "source": "ツーリズムメディアサービス",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T09:08:42+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://tms-media.jp/posts/102162/",
+   "pageDate": "2026-12-06T09:05:20+00:00"
+  },
+  {
+   "id": "n_3fca9f497f11",
+   "title": "サントリー×『ドラゴンクエストモンスターズ4』モンスターが立体で乗るボトルキャップ全9種、12月7日から配布",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1QWt5WW1QcWllQWNhV0p2c1pmU2YtZDhiTDRsNkd5RmRlbVRIcWR4QjkySG81TXJvTHNQZW5RbUd4OXAySjFnMEJVUEhyLWhUYWFycG5tQQ?oc=5",
+   "source": "にじめん",
+   "query": "GN 広告・CM",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T08:48:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://nijimen.kusuguru.co.jp/topics/678438",
+   "pageDate": "2026-12-06T08:48:54+00:00"
+  },
+  {
+   "id": "n_3a8c4f6f5e77",
+   "title": "サントリー×『ドラクエ』コラボに注目！モンスター9体の「ボトルキャップ」を数量限定で配布",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JWC1zZDk0MXhqd2JKc0c0ekVJV0J2ZjBmQ3NJMmo1NlpkOXdmdy1yd2Q5MjJheTAwTlNZV3VqVlRXNkFodktWVzZuNmU5T3JUSnRTUFR6cF9HS2VCQVNUakRVQVFFb2ZGVkE?oc=5",
+   "source": "インサイド",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T08:30:03+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ],
+   "realUrl": "https://www.inside-games.jp/article/2026/12/06/192182.html",
+   "pageDate": "2026-12-06T17:30:03+09:00"
+  },
+  {
+   "id": "n_1589ed0246fd",
+   "title": "サントリー×『ドラクエ』コラボに注目！モンスター9体の「ボトルキャップ」を数量限定で配布 3枚目の写真・画像",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sdVV4VEtsNERqQlE2aU01UXczOExfQ1NyOFNseVotVUdSRG5PZUNoYU02SmZzWFhuTmhzbXZNT2kzY3VKTi1FcUpEd0VzcHdyWDd2TzcwdVppc21mZTZRdGxvSGJrVWVTZTlaN3BXZ1E3Vl9Ebm5B?oc=5",
+   "source": "インサイド",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T08:30:03+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ],
+   "realUrl": "https://s.inside-games.jp/article/img/2026/12/06/192182/1814621.html",
+   "pageDate": "2026-12-06T17:30:03+09:00"
+  },
+  {
+   "id": "n_3c7b4ac6f771",
+   "title": "サントリー ごゆるり（サントリー）クチコミ1件・評価4.0/7点",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DTmJmRkUteTZLQ1ZCeFREMjloWk1hU2NaemRCRUtIRFkzVEZpM1lsZlNVY2lYMTQ0d255MDAtWjRZVEFoazhZRlBB?oc=5",
+   "source": "もぐナビ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T06:35:15+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://mognavi.jp/product/1421604",
+   "pageDate": "2026-12-05T17:58:02+09:00"
+  },
   {
    "id": "n_a8d1c805e9a5",
    "title": "「お茶買いまくるわ」『ドラクエ』×サントリー 豪華景品やボトルキャップが話題（マグミクス）",
@@ -48,6 +478,27 @@
    "pageDate": "2026-12-06T01:26:05+01:00"
   },
   {
+   "id": "n_b801614b41d5",
+   "title": "サントリー食品インターナショナルのM&A買収・提携史 主要案件とグループ資本再編の軌跡",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZGg0T2NYc1FrdWhkOHFrLTN1LVFiWG43bkdpNlhkal9sWFg5OXJURnhTc3RYUHJiZmg1MVRtZDhYZFcwdmh2aW13UTU1dF9xN21GZl9nZjlWYXM0Yllud29DYWtLbzFTOFNyVm5hWFV5eEdyN0s3dF82bHVZaGlVSXkxNjBpdlUy?oc=5",
+   "source": "RAXUS INC.",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-06T00:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage",
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://ma.raxus.inc/business-review/player-suntory-bf-global-beverage-ma-history",
+   "pageDate": "2026-12-06T09:00:00+09:00"
+  },
+  {
    "id": "n_13055188a545",
    "title": "【サントリー美術館】「法華経の美術――つくるとは、願うこと」仏像・塔・写経に託された願いをたどる",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yVmpIaXNDd0tKMzBsOEFxN3hkTHB5TU9Ia1JfLWdXaDZmRHpTbzhnbkx6TjRleGVNVnhrWGg2WGhiWFRvWFR1ZlVvMWJIWHhsYXdFblY4elpjWkJtTE9DY1lzcDJyck1TWDVNWUF3?oc=5",
@@ -64,6 +515,44 @@
    "topics": [],
    "realUrl": "https://article.auone.jp/cb3d59ef-d3e5-4d3a-84ef-b2c53a09e959",
    "pageDate": "2026-12-06T07:00:24+09:00"
+  },
+  {
+   "id": "n_32779b97878d",
+   "title": "イチゴ種子油市場2035年予測：クリーンビューティー需要と副産物活用が成長を牽引 - ニュースと統計",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONDhsWTFHWmhPRGN6djNaaHBqOWtfU2xmLUdRN2hTd0lFNjFWYmRYS2d0d0NGT3BWMnZUT3pMcy1POUx1LUw4R2xWREY3eTlJS1VHcUhJLXNXUm1YdkJtS1ZJdkFsLTJxN2hKOGZWSWJQaXVQbldwa1hicDlGLVYyaDdTV0J3TWZzM2xhVXY2R0w4alJqNjZFUWZoa0REWWw3TDRkSTNCVDYweXdqTFJaVnVoOUZMbngzX0ZvZzBnb0w0d2dkSm5PSG5rcGVKdXZMNnNaSFYybktuTGw0NlY1N0ZUYw?oc=5",
+   "source": "IndexBox",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-05T20:56:05+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.indexbox.io/ja/blog/strawberry-seed-oil-market-forecast-to-2035-premium-clean-beauty-demand-drives-growth-in-cold-pressed-botanical-oils/",
+   "pageDate": "2026-12-05T21:56:05+01:00"
+  },
+  {
+   "id": "n_54f7f17acf9d",
+   "title": "森林づくり県に３９万円寄付 バローＨＤやサントリーなど",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLWTJnNHBFTUd6Y3NoNzhMZzU2ZTA0U1JQd1pwZ1FHUUR6QkNLSUQ2SFdxaWpVd25WWkFiTlpiQ0hLV1BPcDZNLU9HSDF5OTlVQU5URFJ3?oc=5",
+   "source": "岐阜新聞デジタル",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-05T20:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://www.gifu-np.co.jp/articles/-/811475",
+   "pageDate": "2026-12-06T05:00:00+09:00"
   },
   {
    "id": "n_1fc66e178746",
@@ -137,6 +626,23 @@
     "Launch"
    ],
    "realUrl": "https://classy-online.jp/prtimes/item-229233"
+  },
+  {
+   "id": "n_528497fddff5",
+   "title": "アイビーシステムがヘルスケアの専門窓口、有資格者が個別に電話相談対応",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Bd3BidnVaXzhXVnlRWkxkd2NGcm5zY29wVjBva3piUHJiSDhNN0tmUDFJd25nX2lERlZURk40VXhoN1BXV1lzVzFUQ3BtdUpWQl9tNE1xUEVwYzQxV3FR?oc=5",
+   "source": "通販新聞社",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-05T06:48:57+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://www.tsuhanshimbun.com/products/detail/8671"
   },
   {
    "id": "n_4a68f1b7fddc",
@@ -253,6 +759,23 @@
    "pageDate": "2026-12-05T05:00:00+09:00"
   },
   {
+   "id": "n_c828453c451a",
+   "title": "《tama》療法食からサプリメントまで揃った「腎臓ケアセット」販売開始",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yb1pHbHFCMFIzUzM3UGh2WXFRUnNZSUZyUUF5UUtWRmNIakh0WEJXZkEwcDk2SjNmazNHNW1WN0kxZEFyZnJvN3o1WHFqTjg2VHhydQ?oc=5",
+   "source": "ニコニコニュース",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-04T17:15:26+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.nicovideo.jp/watch/nw20089280"
+  },
+  {
    "id": "n_add84dbe1fc3",
    "title": "さくらフォレスト、機能性表示食品のレモンティーを発売",
    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kUjBiTk5PdVhsTUpKVnJzZFpoV1NGeVRqU0xhWkdRXzhDbVp4dFRuY1BuSDdaampWSTNWV3BKVWpNeDdrWXdv?oc=5",
@@ -291,11 +814,30 @@
    "pageDate": "2026-12-04T20:13:24+09:00"
   },
   {
-   "id": "n_d54f81299113",
+   "id": "n_50162ce5130d",
+   "title": "人気急上昇中の“JJ”って何？サントリーのジャスミン焼酎「茉莉花」の新CMに川口春奈とkemioが登場",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyNmRyazhyOENyQVd4WE54RXlvRHNpbnpKcXBTMlAySzNLSDMwZnNWaTNyZlZlNHdweXp5Tm5DejNTRHRHQjdKRkVwVDU2UzUwSng4OV82MXRzcmFsSV80VEVERUtyUEhTSXBDa0p3?oc=5",
+   "source": "ウォーカープラス",
+   "query": "GN 広告・CM",
+   "scope": "suntory",
+   "publishedAt": "2026-12-04T11:02:17+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ]
+  },
+  {
+   "id": "n_e0d96e7bd96b",
    "title": "糖質ゼロのビールを箱買いするなら今！ 「パーフェクトサントリービール」が15％オフ",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUdG9WVmxsdjFYdDl1UUFZUmFBa2plOVNTNUhVVUI0S2hhNmdFQnliYnRuSTFBU0VxZ1lVanhhZDZSajhycnd4ajZCSVB3MWl6Qk9MOA?oc=5",
-   "source": "ASCII.jp",
-   "query": "GN サントリー",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50ZGItUEEtYUJyd01uNVVEaU1vU3NOalFVV25zTVZTZUhOSlBVa2VqbGRpZDVlNjRwSFpKMWtRWnhmYjhBNUROcC0tX1J3VzFPZjRNVTRJSXVmeEs3ZGc?oc=5",
+   "source": "週刊アスキー",
+   "query": "GN 酒類",
    "scope": "suntory",
    "publishedAt": "2026-12-04T11:00:00+00:00",
    "summary": "",
@@ -305,26 +847,7 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://ascii.jp/elem/000/004/458/4458055/"
-  },
-  {
-   "id": "n_5ff17a576f1c",
-   "title": "サントリー、酒類値上げ ウイスキーやワイン",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CNGJySkFfREhtTk1veTA2U1JGMTZZTVJBVzUydENoLWZ0WXR1aXNheW84Mzk0ZU5WX1NHbEFTYUo1Z3hOVU1Mem5VU1dEbjJoRVV3QmVmcVdFWngwZXhZaXdtOFJqY1k?oc=5",
-   "source": "山陽新聞",
-   "query": "GN 酒類",
-   "scope": "suntory",
-   "publishedAt": "2026-12-04T10:58:58+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Business"
-   ],
-   "realUrl": "https://www.sanyonews.jp/photo/detail?article_id=2016317"
+   "realUrl": "https://weekly.ascii.jp/elem/000/004/458/4458055/"
   },
   {
    "id": "n_e1194ff40d9a",
@@ -432,6 +955,25 @@
    "topics": [],
    "realUrl": "https://www.chiba-tv.com/plus/detail/2026122289163",
    "pageDate": "2026-12-04T17:51:19+09:00"
+  },
+  {
+   "id": "n_18089ced86bb",
+   "title": "サントリー『BOSS』とポケモンのコラボ第2弾を発表 新商品「ボス 歴戦の微糖」9・1発売",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMWlGRkVmSXpyTWs5TG51Z1pRZGlqazd2ZU1SWlpVWHlSTHdxSTl2N20yWTlScU9oZTBfb2pXeU9ZeFdmUS16UVZIMm5UNjZiVkE?oc=5",
+   "source": "山陽新聞",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-04T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ]
   },
   {
    "id": "n_d22cb60f8a5b",
@@ -642,13 +1184,13 @@
    "pageDate": "2026-12-03T22:21:06+01:00"
   },
   {
-   "id": "n_0c0fcd34b84d",
+   "id": "n_abbb5b89ab94",
    "title": "12/4のプレゼント① 【キリン 機能性表示食品おいしい免疫ケア100mlPETと つよいぞ！ムテキッズ 100mlPET プラズマ乳酸菌の冬支度セット】を5名様に",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Vbm0ydTRjR1h2eDhpaGd0S1BEX3ZobDdIbVNMdUY1X1pwNlpQQmZHdXFaZmc4bUdDNVhndFJlQ1NjTjZpOWwzS2V0MGpVWnZmOVg2Q3BCNTJXUkZaNlIzYTRB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MbS00Z0ZXNHZRNEFKemRRYjhjQk43UTBxR09DUGpJSVdYOV9CVE1VVnRfc3V2X3dMNXRhVXBFWllYSHI2T3dGQ3lUY0I?oc=5",
    "source": "FM大阪",
    "query": "GN 機能性表示食品",
    "scope": "industry",
-   "publishedAt": "2026-12-03T20:00:53+00:00",
+   "publishedAt": "2026-12-03T20:39:44+00:00",
    "summary": "",
    "verified": true,
    "related": false,
@@ -656,7 +1198,7 @@
     "Industry"
    ],
    "topics": [],
-   "realUrl": "https://www.fmosaka.net/_ct/17879981?o=0&tn=16782386"
+   "realUrl": "https://www.fmosaka.net/_ct/17879981"
   },
   {
    "id": "n_5c9145978f25",
@@ -812,6 +1354,27 @@
    ],
    "topics": [],
    "realUrl": "https://camp-fire.jp/projects/998850/view"
+  },
+  {
+   "id": "n_f734d5268731",
+   "title": "抗汚染原料市場2035年予測：都市の大気質危機が臨床検証済み有効成分の需要を押し上げる",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUDVHTEpfNHMyQmd5cGpLT015UDFWYmRoQjNkX19BZEs2VkVveDg5QjFpZTM5VTJBOEU2MGJFTzRMam9sUEwwQWN0RWhqNUx0QkZXRmJiUUd0Y1RXOVZkc3ZNbVBYWW9CWDgxYk5OWDFkR3JSbk1LZnRQb3NEeUlFamZzNHJFbXhwb0ExYUpDWThUSGl0dEx0dGdlYWd5enlYQXI0aW1YQnJ1VjNSM3FTakp4NWI4X01NU0pFMlFqZHZrTW5JRGMydHR5Zlpyd0ZGSm9TUDY3UWxHNVFRbzhFRTFPOVhWTVRqOUVz?oc=5",
+   "source": "IndexBox",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-03T12:51:10+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business",
+    "Research"
+   ],
+   "realUrl": "https://www.indexbox.io/ja/blog/anti-pollution-ingredients-market-forecast-to-2035-urban-air-quality-crisis-drives-demand-for-clinically-validated-actives/",
+   "pageDate": "2026-12-03T13:51:10+01:00"
   },
   {
    "id": "n_92c8f188069d",
@@ -1396,6 +1959,26 @@
    "pageDate": "2026-12-07T09:00:00+09:00"
   },
   {
+   "id": "n_dc13d6fc13f5",
+   "title": "カプスゲルの買収が完了、次なる成長段階へ：時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oRlVaUFJ4c1VVNFBYYkFYZXVKSWYtY2NjaVgwZnRrVWxOcjRrYXVSSnRTZ0xGbVhXYjBxNVFHYnFBX2RJVVFTV0xvc1JHR1RMNm5YanUxaEluSE1ZclEzSlV4WQ?oc=5",
+   "source": "時事ドットコム",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-02T11:44:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.jiji.com/jc/article?k=20261124681990&g=bw",
+   "pageDate": "2026-12-02T20:44:00+00:00"
+  },
+  {
    "id": "n_6d61707d7c7f",
    "title": "「【画像】2027年新春、サントリーホール開館40周年を祝して、ヴァイオリニスト・五嶋みどりによる2日間にわたる特別公演が開催」の画像1/2 | SPICE - エンタメ特化型情報メディア スパイス",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RNEE3QnVsQll0aFYtSmJ4VEJWclRkRlNnWEo5ZWo2STVVeURxZGY1TWhUY3BVTHkwMmY1VEZoTXF6ZW43aFhIcURMLUJ0SGo0MUNlYlVheHUtVDdSV2Zlc0F2Yw?oc=5",
@@ -1523,26 +2106,6 @@
    "realUrl": "https://news.nicovideo.jp/watch/nw20067021?news_ref=search_search"
   },
   {
-   "id": "n_154df19388eb",
-   "title": "サントリー「金麦」がバーチャルマーケットにかまくら型ブースを出展！CM楽曲に合わせて巨大カニ鍋づくり",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGRmMzRWU0bWpHY3hzVzA2eFBSN29JZHNsZFR2STVQWmw3NGNCU0hkRzdjejFVQ3lHU1liZjdUQXo1M3oxcFJhVE95QktNbWNWblZF?oc=5",
-   "source": "STRAIGHT PRESS",
-   "query": "GN 広告・CM",
-   "scope": "suntory",
-   "publishedAt": "2026-12-02T03:23:10+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Ad"
-   ],
-   "realUrl": "https://straightpress.jp/20261202/1779750",
-   "pageDate": "2026-12-02T11:45:19+09:00"
-  },
-  {
    "id": "n_339eb8d4ae13",
    "title": "インタビュー／サントリー山崎蒸溜所工場長・入江秀和氏 失敗重ね人は成長、原酒作りと同じ",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RUW5zaUpnaEo0VWQzMTAxT0hRemZnUmZ4VWFUQVJSLWRmTi1EWXB6LU9ucVZ3d3UwTGg5X3NnbEJMOTUzVWVsclhXbXdjUkd4MVFxcHZjaHc?oc=5",
@@ -1560,6 +2123,24 @@
     "Business"
    ],
    "realUrl": "https://www.nikkan.co.jp/articles/view/798680"
+  },
+  {
+   "id": "n_61ce31411c0a",
+   "title": "サントリー「金麦」がバーチャルマーケットにかまくら型ブースを出展！CM楽曲に合わせて巨大カニ鍋づくり",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02VVNSeGxEV0tuNDlvblJzSVk4VnJDSnRMRTFQcXRYS1RMemgxNmhCbG9hUXdxellxNzlGVWxlbDNLWk1tellXRjV4bw?oc=5",
+   "source": "ガジェット通信",
+   "query": "GN 広告・CM",
+   "scope": "suntory",
+   "publishedAt": "2026-12-02T02:45:19+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Ad"
+   ]
   },
   {
    "id": "n_928eba834bb6",
@@ -1828,6 +2409,24 @@
    "pageDate": "2026-12-01T15:00:00+00:00"
   },
   {
+   "id": "n_7d1bdbb71b35",
+   "title": "ペプシ ＺＥＲＯ ゆず（サントリー）クチコミ3件・評価4.5/7点",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PQnZqYjM3QnlZNlhhNTNXekhkNy1qSjR4eUhkVktocEhLTm1Na0hGNE8tWG56SjVQRE16TDAwWUQ3aWNVNXU2Tkp3?oc=5",
+   "source": "もぐナビ",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-01T13:13:04+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [],
+   "realUrl": "https://mognavi.jp/product/1419228",
+   "pageDate": "2026-12-01T21:06:42+09:00"
+  },
+  {
    "id": "n_fb815687b007",
    "title": "Dragon Quest Monsters 4 × Suntory: Campaign Starts December 7!",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSGRFcUZPZnE1TkZhRHh3Qm1JQTFRWF81ZXpFVEgwRkRHNW5EeVJxemZSeXh3cE5kS2N0bklrbVE2V2JFRm9EYjdMR1F5NGcwbnJCb3JmbDZxOXFodzg0aDBsaHlyOURnb1JoTS1CUW9rVHBuLVhlakd2Q2R6VlJvSVNRNWEzVjRRRXFkbXRHbWpueUlhbGVv0gGfAUFVX3lxTFBHS1oyTW14YWtJbWJaYTZWbC02emRNRldYRlV1R2hhbUNub0VqX1oyaFNPWnNtTlVuSXBhX0pWeVFHUU5tTjBUNzRMM1NUZlRhTEVMTFZVSzVaNV9yTm1rbGdFRUo2cm9aWm9od1MxdzVRbEszblEyUlZfRFRTUVRBcGdmS0JyN2d1V3ozU3UxS0xiY1NjLXhmWUp4Y0lRRQ?oc=5",
@@ -2018,9 +2617,9 @@
    "pageDate": "2026-12-01T18:20:24+09:00"
   },
   {
-   "id": "n_be0175f79e69",
+   "id": "n_77af67b89f27",
    "title": "ASI 世界最優秀ソムリエコンクールに挑戦して（前編）｜Wataru Report（岩田渉）｜サントリー ワインスクエア",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zbGxLUWVpQzJ5eTdjR2JwV3dkYzRiQVJ1VHhoallqMmZ2VERWb1h6NWpBdEh5cXR6NGMtaDhjUjRHTlZpbFJVWmRqMjh2Ukx4TUdUYzZldTU4OVVZa3dXT0FobHp0OWFP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPdDB3X1ZtbjhwNk1HZ1Z0cEhNSW8tOUNiY2xEa0ZQY3lmU21aZUxIYXJnUDNhbUE2Rk1NTGQzMllWcHVGdEJfVS1lRkJfTnZFa19sX1BnT3FHNWk2alk2N0otaXViX1ZubUpfS3dGcjJwMnExSU9nTk1tVmhaNjBTdEQwZWpZZ0N2ZVhNN2wxcTNvNDdxTFktQzZpXzNCYS13QzRBcURmVjB4V2tsOXhKSDFIR2FQRi1LUDNUQV9NeGRfV01XdENMLXVxa1dwSmo1WlY1WExPUnlfX0ZaVlR4a1dnYklpQUU1bmpOd3FETzJVRF9jcjFwOFZDUHhqZ016dXk2VGg0Vnp5UXVwY1djbzhNNFQ4VmxHNURIX1YzNERmaGRyNmFvTFZKZ0I3ZUtfTnpIVkFIdDRZanNuMEY2M2tKZHZVeUIxWmN0TlhtV3QxbF9tbHZoY0dlSm5wazJoNTVxMzcybjE1dEhDVjNVME1n?oc=5",
    "source": "サントリーホールディングス",
    "query": "GN 飲料",
    "scope": "suntory",
@@ -2032,7 +2631,7 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://www.suntory.co.jp/wine/report/20261201027884.html"
+   "realUrl": "https://www.suntory.co.jp/wine/report/20261201027884.html?fbclid=IwdGRjcAV_QnxleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTcEyMw-1F4x7P6rS8y1j3EpBBjcs3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_qMQnlq9NvDnZInWVfL6VJ7F_Q5OiYAdKIZj4n5zwyNBkl7mTxvxwg_1AcoA_aem_S8fspI5Au0bfu9DXKVEdEg"
   },
   {
    "id": "n_873be9587761",
@@ -2226,13 +2825,13 @@
    "pageDate": "2026-12-01T13:22:37+09:00"
   },
   {
-   "id": "n_8d793f1a22a8",
+   "id": "n_2725312f8e1e",
    "title": "サウジアラビアのプロテインバー市場が2033年に597万米ドルへ拡大、健康食品ビジネスに新たな成長機会",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBJbFN4ZFdlRVkwaVVqQ2wzbk0tVkhxeGEyWGNaamZpQUJDbFRBa0FTN0V2WFQyS0dDNlRwbFRTX1lLd1RyXzczVUFneU0wUG9tOUNwYQ?oc=5",
-   "source": "ニコニコニュース",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ERHFueXQ4VDViejdHX1E4N0tIQXRzMFQtaFR0Q1dwVk5MQVMwb2JpWWJMZGdzeDM4T2FsN2dRSFVQUW5GWExpU21ra1d5RmZ4YXRHd3BtWXlJM2Iza1dKR01EeTN4cG9ndFE?oc=5",
+   "source": "Excite エキサイト",
    "query": "GN 健康食品市場",
    "scope": "industry",
-   "publishedAt": "2026-12-01T02:09:17+00:00",
+   "publishedAt": "2026-12-01T02:00:00+00:00",
    "summary": "",
    "verified": true,
    "related": false,
@@ -2242,7 +2841,7 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20054612"
+   "realUrl": "http://www.excite.co.jp/news/article/Dreamnews_0000370374/"
   },
   {
    "id": "n_72f5126c6736",
@@ -2282,6 +2881,26 @@
     "Ad"
    ],
    "realUrl": "https://www.appbank.net/2026/12/01/game/3184959.php",
+   "pageDate": "2026-12-01T10:00:00+09:00"
+  },
+  {
+   "id": "n_9dc43745abd9",
+   "title": "肌弾力を維持し、保湿力（バリア機能）を高める！機能性表示食品ドリンク「美 チョコラ リフアップモイスト」が発売",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QSXl6eVNIMHduM0htN3VLMlA0QVlyUjdtTU42NE42VTRiOS1OTVN1QnVtdjBLLVQ2a1dOX3BNcEFxQXllMVhFTGYyb05JbmZ4cFlaSGRwOGFaZw?oc=5",
+   "source": "オズモール",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-01T01:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://www.ozmall.co.jp/beauty/article/47597/",
    "pageDate": "2026-12-01T10:00:00+09:00"
   },
   {
@@ -2359,26 +2978,6 @@
    ],
    "realUrl": "https://www.indexbox.io/ja/blog/white-mulberry-leaves-extract-market-forecast-to-2035-demand-accelerates-on-metabolic-health-supplement-boom/",
    "pageDate": "2026-11-30T20:36:06+01:00"
-  },
-  {
-   "id": "n_bb0fd71b560f",
-   "title": "肌弾力を維持し、保湿力（バリア機能）を高める！機能性表示食品ドリンク「美 チョコラ リフアップモイスト」が発売",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GZ1gtS0NsamJHbXB1clJhbGtrMVhLVk1KMUZTTDVjNjVIcW9hcEZURHY0VFh6dlZRdHhLTkZUTWVaXzNOQkdrd09kbS1EbkhNWGpiNnJfOVRkOVg3SFNR?oc=5",
-   "source": "ライブドアニュース",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-11-30T15:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://news.livedoor.com/article/detail/32945343/",
-   "pageDate": "2026-12-01T00:00:00+09:00"
   },
   {
    "id": "n_b4eb7548cb08",
@@ -2728,6 +3327,24 @@
    "pageDate": "2026-11-30T15:30:02+09:00"
   },
   {
+   "id": "n_c079141bd1c6",
+   "title": "アルビＢＢサイン入りユニやチケット当たる！ウオロクが共同企画 サントリーなど商品購入で、12月15日まで",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xaWVHSWk4QlROTHJrczkwYVJqOHE4Y1Ewdl8yN1VxZ2tPaEhndE5ZNm15LV9zd1JjTUk5emN2Q1R4RXJ5Vm10NjItS1RuSDdIZXF0UnRqMkxWWTJtdHc?oc=5",
+   "source": "新潟日報",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-11-30T06:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.niigata-nippo.co.jp/articles/-/952081",
+   "pageDate": "2026-11-30T15:00:00+09:00"
+  },
+  {
    "id": "n_9da880ad2fd5",
    "title": "『ドラクエモンスターズ4』クッションやグラスセットが当たる。サントリーとのコラボキャンペーンが12月7日より開催",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5QM1NlX3lqLWktYmtyUVdsSHBPWUJDQ1V5YTRzU3FfSWQ4UFh6RHo3WEV4bU91VEFJN0I1QXdSQjFPWi1nZFVqcnl6TzU1U0NFUjVYX29TYw?oc=5",
@@ -2785,24 +3402,6 @@
     "Ad"
    ],
    "realUrl": "https://news.livedoor.com/article/detail/32938259/",
-   "pageDate": "2026-11-30T15:00:00+09:00"
-  },
-  {
-   "id": "n_c079141bd1c6",
-   "title": "アルビＢＢサイン入りユニやチケット当たる！ウオロクが共同企画 サントリーなど商品購入で、12月15日まで",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xaWVHSWk4QlROTHJrczkwYVJqOHE4Y1Ewdl8yN1VxZ2tPaEhndE5ZNm15LV9zd1JjTUk5emN2Q1R4RXJ5Vm10NjItS1RuSDdIZXF0UnRqMkxWWTJtdHc?oc=5",
-   "source": "新潟日報",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-11-30T06:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Other"
-   ],
-   "topics": [],
-   "realUrl": "https://www.niigata-nippo.co.jp/articles/-/952081",
    "pageDate": "2026-11-30T15:00:00+09:00"
   },
   {
@@ -2998,13 +3597,13 @@
    "pageDate": "2026-11-30T13:00:02+09:00"
   },
   {
-   "id": "n_02d660458ab7",
+   "id": "n_2d67d5b995b7",
    "title": "2027年の国内サプリメント市場は25年比1.8%増の1兆1,014億円に、グミ型サプリが伸長―富士経済",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wNkVQa1Qza210S1ktczJRSV8tTkhrOHY3REtqMUZlMWVLTmhsdGJFY0xjMWxvUU9KUzRScTNoQjFDRWppVFhUZEstVkhDeUJJVlNvNFQ4amlBZ2J1TXU40gFkQVVfeXFMTUZEZFhBRER2RjBYUk9jYjVISXJPeFFtRHdaWXBTR0ViQlUtNU1oSW5sT3BVeHJ3MzM1ckx3bXd3cUNCQmlOekdaSDFRejBPaktMVjBvbF91bGJoMWh0TWFVVHI5UQ?oc=5",
-   "source": "Infoseek",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHbHdvNEtGUHdCNk5kekFmbEtDR0VZMXBTV1dSQk5qUi0yd2pESmQ0bkYxYTN0WVJ0cXh5TDQtbEFiRWRBeU1NQVoxV0NlSUtjVTZpSXFMMGtvcW5DRExn?oc=5",
+   "source": "千葉テレビ放送",
    "query": "GN 健康食品市場",
    "scope": "industry",
-   "publishedAt": "2026-11-30T03:16:28+00:00",
+   "publishedAt": "2026-11-30T03:39:19+00:00",
    "summary": "",
    "verified": true,
    "related": false,
@@ -3014,8 +3613,8 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://news.infoseek.co.jp/article/zaikei_879709/",
-   "pageDate": "2026-11-30T12:16:28+09:00"
+   "realUrl": "https://www.chiba-tv.com/plus/detail/2026112273098",
+   "pageDate": "2026-11-30T12:39:19+09:00"
   },
   {
    "id": "n_7e77e5942761",
@@ -4835,21 +5434,6 @@
    ]
   },
   {
-   "id": "n_7ff1b4d61c87",
-   "title": "サントリー「特水」ヒットの裏に2つの英断 冗談だった「特茶の派生」",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FbnlHWW16MTdRWkg1Sm5oMkxVTlFzREVLUkpwcTI2c1NULXFtajlCaGoza2oyb1ZJWXowVzYxNGxXdy1RWkdrdjVoY2liNTlwZ0xPQXlhUmxCY3BMd21OZHVTNjJoNDRQZU00?oc=5",
-   "source": "日経クロストレンド",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-11-26T20:26:24+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_4fb9d0d6c6ef",
    "title": "QVCジャパンが血管年齢チェックのブース設置、東京・原宿に 試供品の抽選も",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92QUVhNEZrTWNDWEdkNWJNTFMxRWYzUmhKWFZZdldIVUpOWS1RS2FnUVF2X0tmbEMxSnd5cGhXbUVDNVBnaVlHdFljYXpncVhrM1JFeWs5NHpQTk8yNE84?oc=5",
@@ -5675,24 +6259,6 @@
     "Industry"
    ],
    "topics": []
-  },
-  {
-   "id": "n_4aab1ffd3a8e",
-   "title": "サントリー『BOSS』とポケモンのコラボ第2弾を発表 新商品「ボス 歴戦の微糖」9・1発売",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zbjE3cGNlM1lsb0dKVzdCSkhNeEEwSHVMOUNTNS1IWVNsQkRkQlVrb2lLQUdmR0FWLWQwTzVWTUdMRXBCeUduN3M4c1p2YU5IX0JpY3BkYXpIQQ?oc=5",
-   "source": "山陽新聞",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-11-25T20:06:53+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": [
-    "Launch",
-    "Ad"
-   ]
   },
   {
    "id": "n_882010ef9246",
@@ -8817,21 +9383,6 @@
    ]
   },
   {
-   "id": "n_83d230e47252",
-   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zdlZmV2g3N2I1MUVuVnZNU2NFQ01ockx1QlV0N1YyaExnWjVkZDM0akdLczl0YWo0dXUwbUZQWnc2R1QySE9PanF5VnZiUmxW?oc=5",
-   "source": "日本海新聞",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T10:34:20+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_622d5c164f9b",
    "title": "サントリーウエルネス情報漏えい",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OaXhyZldGeHd5X2JsR3V1S25DMjZUTHZyUDhCc0dBbVhQUTZtemtQM0cwNVFRMEFEY2Q0U3JMUXFreU9tNzNOSHpNV3RRelFiY2VFQldlQQ?oc=5",
@@ -8847,6 +9398,23 @@
    ],
    "topics": [],
    "realUrl": "https://www.saitama-np.co.jp/articles/224016"
+  },
+  {
+   "id": "n_f164d2368d82",
+   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qNUJLeUVyWWNhTUxnSm5oZjBkbHBtUFh3dVFyRDN4eWJwSzh5V2tVb0tTV0gtenF5MmFXYkVMNjZuTTVJWVpFenRPMDdZZw?oc=5",
+   "source": "静岡新聞DIGITAL",
+   "query": "GN サントリー 健康食品",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T10:34:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": [],
+   "realUrl": "https://news.at-s.com/article/2102290"
   },
   {
    "id": "n_214fc24d7198",
@@ -9052,24 +9620,6 @@
    "topics": []
   },
   {
-   "id": "n_e7d7cde994c7",
-   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
-   "source": "京都新聞デジタル",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": [],
-   "realUrl": "https://www.kyoto-np.co.jp/articles/biz/1829473",
-   "pageDate": "2026-11-19T19:34:20+09:00"
-  },
-  {
    "id": "n_fcc9ff38d910",
    "title": "サントリー傘下企業、健康アプリ「Ｃｏｍａｄｏ」顧客情報が最大９４万７６６７件漏えい…「カルテ」不正アクセスで",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xeTZ6WVRzc0FpblBxdWhfTllObUdLbW11YTBMQTVvaXdOZTZMWVJ3UDJDa3lCVEZ1ZkFtcTlvV1N4V3NlTnZTa082MUlaWW8zZTloODh3bVV3RUg0Q0VLTGtCTkk?oc=5",
@@ -9100,6 +9650,24 @@
     "Wellness"
    ],
    "topics": []
+  },
+  {
+   "id": "n_e7d7cde994c7",
+   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
+   "source": "京都新聞デジタル",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": [],
+   "realUrl": "https://www.kyoto-np.co.jp/articles/biz/1829473",
+   "pageDate": "2026-11-19T19:34:20+09:00"
   },
   {
    "id": "n_6e26199fbe65",
@@ -9506,21 +10074,6 @@
    "topics": []
   },
   {
-   "id": "n_1cde3e81d709",
-   "title": "【連載：美をつくる人】“変態”と呼ばれたスキンケアオタク サントリーウエルネス 松岡龍雄の場合",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LSkpUc0MzdUlraU5hNmx1MDFEeUUtWFFXU0MwM1VvX0xNSmVvS2JDaTBxS0Zfd1R1NExnZlY4MVF3VmFLUmxsckJZM3QzN3BDSzdsaGRDRkV2YTloLUFzckl0T2Q5UHpjMnNFWg?oc=5",
-   "source": "Fashionsnap.com",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-18T08:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_9a9e450af7f4",
    "title": "【連載：美をつくる人】サントリーウエルネス 松岡龍雄の場合",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3ctdU0yZzFfQmgyTkRtWFJKdlJhWFRJVDJsWWJEZTFhRk83TTNYS3RTNWVab0tmbXNSWWM2QzkzZWJsUHY5Y2dmT2pYLVdDS3ZtcFRDOEVWOF9ia1lEZDRnekdXVk8zc3h6ZjVEbnl1VC1UdFZ0cmt1dzZZc2lpOHBydkNnRlpnU0tHRl93?oc=5",
@@ -9537,6 +10090,21 @@
    "topics": [],
    "realUrl": "https://news.yahoo.co.jp/articles/f4cc7da2ca17fd8905ebfb94cde1a855e2fa0b6e/images/004",
    "pageDate": "2026-11-18T18:00:34+09:00"
+  },
+  {
+   "id": "n_1cde3e81d709",
+   "title": "【連載：美をつくる人】“変態”と呼ばれたスキンケアオタク サントリーウエルネス 松岡龍雄の場合",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LSkpUc0MzdUlraU5hNmx1MDFEeUUtWFFXU0MwM1VvX0xNSmVvS2JDaTBxS0Zfd1R1NExnZlY4MVF3VmFLUmxsckJZM3QzN3BDSzdsaGRDRkV2YTloLUFzckl0T2Q5UHpjMnNFWg?oc=5",
+   "source": "Fashionsnap.com",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-18T08:00:00+00:00",
+   "summary": "",
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": []
   },
   {
    "id": "n_ae6bcc99d1c5",
@@ -13571,21 +14139,6 @@
    ]
   },
   {
-   "id": "n_53b28d2b0b87",
-   "title": "サントリーＨＤ１０万人分漏えい 従業員の氏名やメールアドレス",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NZGV4UWU0MVlDUkJYdjVEZW5DelNPMXJydzRraHVrSlFPNDdVMjJoUGNTeFBURU1FSHNqUEtZaExkLWVjY1U4TTVpcTBMVWxkNXhLR2V1Vi1xT3FOSnU0NS05dFEtYURvdDgwQVhpbGNzUjJ4Mlk4WjVlUlI?oc=5",
-   "source": "山陽新聞",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-11-09T22:10:36+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_17190a4b0d78",
    "title": "サントリーから「デカビタCゼリー」と「プレミアムボス 超深入りプレミアム」が新発売",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qWDhlYzBZVnh6NktfTjlzU0pET0luVmNwaVN2bjIwSnUyODJ4WW5mZGpTMHFKb2k3ZlBRUU5LMHBHdkh3eFpiLXFwdWtBcXlvb0NwLdIBWkFVX3lxTFBIN2NtRURTZjgzeWczTFBfWndEMHU0c216VDlwTzZmcWNyZjZpa3pva2pLNXlaVTBkaGpJaUhpVi1SLXNSSS1jUzlFNWJLR1BhcjNodHVHX1M3UQ?oc=5",
@@ -13935,6 +14488,27 @@
     "Launch",
     "Ad"
    ]
+  },
+  {
+   "id": "n_26a3eea76b6e",
+   "title": "ショッピージャパン、東南アジアや台湾など7市場の日本商品売れ筋トレンドを公開",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1zZnR1N3dJS1EyMkVYQ0FaRjhLdnNsN29CenBUa1BlN3k5NE45ZjFxRDFRWUI4N1hLUVJvdWZCdU5PS3pVNWxB?oc=5",
+   "source": "Dellows News",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-11-09T13:40:40+09:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://news.dellows.jp/1091158/",
+   "pageDate": "2026-11-09T13:40:40+09:00",
+   "rssDate": "2026-12-06T11:19:23+00:00"
   },
   {
    "id": "n_d4ce086ed8d8",
@@ -16240,6 +16814,27 @@
    ]
   },
   {
+   "id": "n_5d99acafe7fb",
+   "title": "サントリー、酒類値上げ ウイスキーやワイン",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBMGM5RXV1aFBRRl9OOW5tVlFuVGZpeVZ1NFdUT2VXZmZiMFFpSGJSSXRHeHpTZUlWMmlHbEhCMzFLSGJEazJ5WlY2WXJCaUZXUUE?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-11-05T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.sanyonews.jp/article/2016317",
+   "pageDate": "2026-11-05T00:00:00+09:00",
+   "rssDate": "2026-12-06T10:45:33+00:00"
+  },
+  {
    "id": "n_f253aa89b783",
    "title": "初の「プレミアム焼酎」を発売 サントリー ファン拡大へ",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tS2tHemg1SF9CRDRXTTZILVAydlhJQllzdDN6UEV0VExIS2s0NWE4em1PTXZCSVotc2xERVBwSW5zYkxLY1FBN2FUTGkxb1VtRTJkNnltSmtfYm9UMGc?oc=5",
@@ -16552,6 +17147,27 @@
    "topics": [
     "Business"
    ]
+  },
+  {
+   "id": "n_e1703f92a537",
+   "title": "サントリーが大隅ブランドの本格芋焼酎を数量限定発売へ 定番品のリニューアルも",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBYZEpNdkFtWDI3Tk5NQWFKOEs5QUNtT25ER0xRZ0x4a2FKZFFlVldsZThjUHgwWXlDSmFUZm5ZR3FQaFdYR1Zv?oc=5",
+   "source": "Dellows News",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-11-04T14:06:09+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.dellows.jp/1026230/",
+   "pageDate": "2026-11-04T14:06:09+09:00",
+   "rssDate": "2026-12-05T23:36:44+00:00"
   },
   {
    "id": "n_eecb632066f2",
@@ -18036,9 +18652,9 @@
    ]
   },
   {
-   "id": "n_099e68edd2ef",
+   "id": "n_e6d2f218dd9e",
    "title": "不正アクセスで個人情報流出続く サントリーＨＤやノジマ",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YcDladU9BQm0yWjIwdGM2dU5RcmFVWXJkRW9JaFNzOGZ4b2NaMkVJNjhkckhETXpPUWtfUUVKTU9xOUx5OHBzYk5iNmdCd2F2WHJ3NkFOVlFlT2JCTnZqejBycFlqb3FsVWFZSmNuemppaHM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVlEdGduOU4xWk9DQ0VfRVJPbk5qRHNpY1dDVzkwWGJRa015ZWFoQnVHaC1aUGxoeTYtWHZMdkNhRzV2OXBpdDVCX1BxRmh3TVNRVkg4cDJrak1MYVRub2Y3MnExRFpUb3U4dEhReFVBZk1GaXBlOTFoU1FkbkhHcUJPUmQtWHg0?oc=5",
    "source": "山陽新聞",
    "query": "GN サントリー",
    "scope": "suntory",
@@ -18050,9 +18666,28 @@
     "Corporate"
    ],
    "topics": [],
-   "realUrl": "https://www.sanyonews.jp/article/2014901?rct=global_syuyo_c&kw=33",
+   "realUrl": "https://www.sanyonews.jp/article/2014901?rct=global_syuyo_c&kw=%E6%A8%AA%E6%B5%9C",
    "pageDate": "2026-11-02T00:00:00+09:00",
-   "rssDate": "2026-12-02T21:29:58+00:00"
+   "rssDate": "2026-12-06T04:21:01+00:00"
+  },
+  {
+   "id": "n_03a4a01aa1fe",
+   "title": "サントリーＨＤ１０万人分漏えい 従業員の氏名やメールアドレス",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM19GM1cxcUFIYnNEajJxZUNTWlZVRUdVaGR6ZnMyZkZFSkMzU0RLQ3htaVV0RmNJRWp2ZWdmMmgtYmdYTzRMZzZFSlVOTEdBRzN3ZnhodFVtTGdpcExnSHppbEtYeUhDZUJQZXkwSFJkLW1CY0RiRENrc2R2TEZZdl9lejE?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-11-02T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://www.sanyonews.jp/article/2014719?rct=global_kezai_c&kw=%C3%A3%20%C2%A6",
+   "pageDate": "2026-11-02T00:00:00+09:00",
+   "rssDate": "2026-12-05T23:28:14+00:00"
   },
   {
    "id": "n_ccde61e957ce",
@@ -23340,6 +23975,25 @@
    "rssDate": "2026-12-01T09:56:23+00:00"
   },
   {
+   "id": "n_f792b14d777f",
+   "title": "キラナガーデン豊洲でサントリーのオクトーバーフェストが10月1日から開催へ",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1XQTV0QTYwdnI3ekdYaVpRZ0VGQXhIWG0zWUdacFR2bkc5dm1pMzdFXzBodXVya19wakVCNkV2Z3ZiblduOGc?oc=5",
+   "source": "Dellows News",
+   "query": "GN 酒類",
+   "scope": "suntory",
+   "publishedAt": "2026-09-30T11:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://news.dellows.jp/518684/",
+   "pageDate": "2026-09-30T11:00:00+09:00",
+   "rssDate": "2026-12-05T21:55:46+00:00"
+  },
+  {
    "id": "n_de61d2d038bb",
    "title": "サントリー、飲料の新価値創造に本腰 「アイデア1つでヒットする時代ではなくなった」成熟化市場へ何度でも挑戦を繰り返す",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wWm5IWE5uU2U0clRfaGxCRWExZkFTMnFqckl2R2VUa0VLOVpZWGFyLXJHQmxzRjZHeEI5b0RlUklzYkQwQ3A5SEg2bXJCU2ZBTElKNER5UkRzSFBNZmxwOHZVQ09UTFgydmstaw?oc=5",
@@ -23537,6 +24191,21 @@
    "topics": []
   },
   {
+   "id": "n_49c87d91e323",
+   "title": "日本初のスターバックス自販機／サントリービバレッジ&フード",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PeDAxWFlzX29Ga1BPMWFfSWRJWXpwY01ra2lVMjlJZU5VMUQxMk15SnByb25aS2hGQzRIaUVtLVk1dTA4WWxxNkIxSkxDWG84WTMw?oc=5",
+   "source": "フードウイークリーWEB",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-09-08T07:00:00+00:00",
+   "summary": "",
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": []
+  },
+  {
    "id": "n_317b2ec9890a",
    "title": "【ファミマ】1本140円の機能性表示食品「毎日すこやか濃い緑茶・濃いほうじ茶」発売 - 1本買うと「サントリー天然水」がもらえるキャンペーンも",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VMW5MVmRpR0V5R2Zjb3FQZ2U4VDZTUHZlbm9rZXo4a2ljYXNmN1dwa2ZxdTVkcFVDNWxneS1wV0VUN0VXc3d6Uk1zSnVkTW1LTEVJYVZQaWNoejdN?oc=5",
@@ -23554,21 +24223,6 @@
     "Launch",
     "Ad"
    ]
-  },
-  {
-   "id": "n_49c87d91e323",
-   "title": "日本初のスターバックス自販機／サントリービバレッジ&フード",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PeDAxWFlzX29Ga1BPMWFfSWRJWXpwY01ra2lVMjlJZU5VMUQxMk15SnByb25aS2hGQzRIaUVtLVk1dTA4WWxxNkIxSkxDWG84WTMw?oc=5",
-   "source": "フードウイークリーWEB",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-09-08T07:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": []
   },
   {
    "id": "n_c619f9366167",
@@ -23620,11 +24274,11 @@
    "pageDate": "2026-09-03T00:00:00+09:00"
   },
   {
-   "id": "n_007981326fea",
+   "id": "n_53f6db381a00",
    "title": "｢山崎18年を含めて3杯1900円｣｢実際に飲むと⋯涙が出そう｣ サントリーが運営≪山崎ウイスキー館≫訪れて見た衝撃の光景の写真一覧",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWWI4RzVfcGJzTW0yYVZxVXU5QjAyNkdOQlZ5VUJyZWR4QlVicnJ2N1NUQVIwblRyWUpwZG0zTUQ1a1k5aE05cy0yTDVpYVlROFhEdkd5cVBxVDNCY1g4?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90a0ZPdjVpdTl4engyd3M1SHNEQWx1cEFIR1FmOFA4dVEzSERiR3Y0OGpZZUVuZDQxWUVQSGtCUzdXSUQxS0o3M1pVMDRKNVFHb0R5MTItX1NZSG1fU0E?oc=5",
    "source": "東洋経済オンライン",
-   "query": "GN サントリーHD",
+   "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-09-02T06:45:00+09:00",
    "summary": "",
@@ -23634,9 +24288,9 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://toyokeizai.net/articles/photo/956379?pn=11",
+   "realUrl": "https://toyokeizai.net/articles/photo/956379?pn=9",
    "pageDate": "2026-09-02T06:45:00+09:00",
-   "rssDate": "2026-12-04T01:00:00+00:00"
+   "rssDate": "2026-12-06T22:00:00+00:00"
   },
   {
    "id": "n_e0ceb60eb56b",
@@ -23669,6 +24323,46 @@
    "topics": [
     "Launch"
    ]
+  },
+  {
+   "id": "n_6571fe25da92",
+   "title": "Aぇ! group佐野晶哉、「サントリー1万人の第九」合唱団代表に就任 佐渡裕氏との14年ぶりのタッグに「一緒にステージに立てるのは夢のよう」",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXYzBHWEVMT0pvS3RsRGJGeC13ZXlJRDFTSUNaQXYzVE15dlluSTRYT2d0S2VCV1BEcjVZWGh1M1RoOThpakxzZVNuRlJjcmJhMU52WWJZUnM2bldqWmc?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-08-07T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.sanyonews.jp/article/1968775?kw=.evbk",
+   "pageDate": "2026-08-07T00:00:00+09:00",
+   "rssDate": "2026-12-05T20:24:08+00:00"
+  },
+  {
+   "id": "n_6292322dce4a",
+   "title": "ガガガSP「線香花火」、『サントリードリームマッチ2026』30回記念スペシャルムービーに起用",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FQ00zOVh0T2lCbFFZdnU4aXl5X2RLZ3o3NXpjMk9UeHdQalZkRHhBRGMwQ09BSDBSQUJSNlpLLUg1Q29kN1JCdDhZaFE1MEY0NmRhdXBLOHVpRTR2NW9NNTBuZmlxby15TU0yRlIwZkZkWkJFTzBaOVRn?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-07-23T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://www.sanyonews.jp/article/1959758?rct=oricon_music&kw=%E4%BA%AC",
+   "pageDate": "2026-07-23T00:00:00+09:00",
+   "rssDate": "2026-12-06T01:10:33+00:00"
   },
   {
    "id": "n_90beb6e6a07e",
@@ -23780,6 +24474,25 @@
     "Wellness"
    ],
    "topics": []
+  },
+  {
+   "id": "n_6f1ada33006d",
+   "title": "サントリー「特水」ヒットの裏に2つの英断 冗談だった「特茶の派生」",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtVVJuMDliTTRIQlZURVBtZXVOLUw4UkVzeTFQRXFYZzA5NjJmQVBMeEhHdU1FcmtqdzBqQWpPU2xoX292VnZYd1g2dzFOTHZsMW1kT25RaFlVcFVHZ2FjbzdJTVp3WWxVOXBr?oc=5",
+   "source": "日経クロストレンド",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-07-02T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [],
+   "realUrl": "https://xtrend.nikkei.com/atcl/contents/18/01410/00003/?P=2",
+   "pageDate": "2026-07-02T00:00:00+09:00",
+   "rssDate": "2026-12-03T03:08:39+00:00"
   },
   {
    "id": "n_fae01cbeb3bb",
@@ -23953,6 +24666,7 @@
   "n_2641a9322552",
   "n_296c905f7c91",
   "n_31facfc5ac0e",
+  "n_33135a91ac83",
   "n_3394083bb608",
   "n_3bc3a65e2539",
   "n_40bd6e36a24c",
@@ -23977,6 +24691,7 @@
   "n_7f34b46f22ac",
   "n_80065274e382",
   "n_815310ccd922",
+  "n_8185da7850bc",
   "n_826c43dfa7a6",
   "n_889fcb8560a5",
   "n_8a426a5e6410",
@@ -23987,6 +24702,7 @@
   "n_90b61873bdec",
   "n_90ff38313d7d",
   "n_916298cce47f",
+  "n_931a5e9ed4cd",
   "n_953947cbb6a3",
   "n_9b2a75f7e20d",
   "n_9b53b6ee8dbb",
@@ -24005,6 +24721,7 @@
   "n_b008c52dd880",
   "n_b26fe9cbf35c",
   "n_b5afc3cc9c6d",
+  "n_b75e00e24871",
   "n_c2611dc95ad5",
   "n_c598912c9bd1",
   "n_c885ff293577",
