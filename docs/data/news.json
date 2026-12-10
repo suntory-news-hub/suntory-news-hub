@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-10T06:22:19.896508+00:00",
- "totalCount": 1590,
+ "lastUpdated": "2026-12-10T06:39:44.962204+00:00",
+ "totalCount": 1591,
  "stats": {
-  "fetched": 543,
+  "fetched": 542,
   "excluded": 44,
-  "unrelated": 130,
-  "verified": 164,
-  "dateFixed": 9
+  "unrelated": 133,
+  "verified": 124,
+  "dateFixed": 2
  },
  "articles": [
   {
@@ -1034,26 +1034,6 @@
    "pageDate": "2026-12-08T18:55:10+09:00"
   },
   {
-   "id": "n_1f22180f675a",
-   "title": "「定価以上がいっぱい」ジャパニーズウイスキー高騰に店も苦悩 背景に原酒不足 サントリーが8年ぶり新商品 あえて狙う「中価格帯」",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qdk4wdlZ2NDUyMnZqMjQ5dGlJWWRUNElDREtxdlZMTWNodHh2bUdkMEx4bk9EQmlMWHlpM3lsZmc4YV9seHlfQ3NxVUQ4UV9PejN4MDJLa3VpbmVxU21KR21TU3RtMGtTOVhmeG1xYmUySWp1?oc=5",
-   "source": "TBS NEWS DIG",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-12-08T09:52:31+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://newsdig.tbs.co.jp/articles/withbloomberg/3143319?display=1",
-   "pageDate": "2026-12-08T18:52:31+09:00"
-  },
-  {
    "id": "n_40f8558c0be1",
    "title": "サントリーが8年ぶり新ウイスキーブランド 30代をメインに若年層の需要拡大へ",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5OTJMd09oVU9iNDIxTWZueTNTamhQQlR4ajBkREJBcG5qY0IyTWlxOUJwZE1rQmFLTVBZNDlwb0Zfd0I4NXRFVFlPcWMzZEJIcVA4OGotZm0yTkpPeVgxSy1VZDQ3MzZhbXJ6TGd4aUVUZw?oc=5",
@@ -1088,6 +1068,26 @@
    "topics": [],
    "realUrl": "https://news.yahoo.co.jp/articles/34b32bbc9097ffaf78a6de18bbfd22341cb2beeb",
    "pageDate": "2026-12-08T18:48:08+09:00"
+  },
+  {
+   "id": "n_8fe7e0b02105",
+   "title": "「定価以上がいっぱい」ジャパニーズウイスキー高騰に店も苦悩 背景に原酒不足 サントリーが8年ぶり新商品 あえて狙う「中価格帯」（TBS NEWS DIG Powered by JNN）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00d1V6d0Z6QlpocjVqS3VyT0p2bENWM1VfTmtCdW1Ib3pRUVZYcVRzWkxpLUJTeUdTdzZybFlhaTRDSEVFNkZfQU1vNXc1eDFwejktZEd4aXRTSEd1N0xaRWtKTTI5UUlBc1BTeC0tMjJVUUFFYlp6Yk5ickZzNUU?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-08T09:46:22+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.yahoo.co.jp/articles/8e9f4b3c612975bb6aa1ad102f36effaf7c6cdaa",
+   "pageDate": "2026-12-08T18:46:22+09:00"
   },
   {
    "id": "n_c47bdd932d2e",
@@ -1267,6 +1267,24 @@
    "pageDate": "2026-12-08T17:12:07+09:00"
   },
   {
+   "id": "n_736cc792a184",
+   "title": "サントリーが新ウイスキー",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KWVpFX0JWSE9lUUpMYms5T2FBQ1lLTHFYcmhSMDFMLUVfNVkyY2tOdlNVNFk2NUJNSlptVEdDMzlHT2pSNkdCN0N4bVo0SlV0U3MwczhUWTRId3UyRmdGYVU1VE9WU2l3eW5DY2tpa2pvWkowbXc?oc=5",
+   "source": "OANDA証券",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-08T08:12:07+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://www.oanda.jp/lab-education/market_news/kn_2026120801001296/",
+   "pageDate": "2026-12-08T17:12:07+09:00"
+  },
+  {
    "id": "n_77d2d9effc14",
    "title": "サントリーが新ウイスキー 30代に照準、来年2月発売",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sVDMyd1lRNy0xNWZMa3ZEME90aVNnVnZQckltT3I1dnpuRktKczBJcjZxZ0s2YVZKRlFWbFpxVFVoSC1kdURUdVBEaU1pUQ?oc=5",
@@ -1305,23 +1323,6 @@
    ],
    "realUrl": "https://373news.com/news/national/photo/2026120801001286",
    "pageDate": "2026-12-08T17:12:07+09:00"
-  },
-  {
-   "id": "n_a0a3263b91fd",
-   "title": "サントリーが新ウイスキー",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JNlJwZ1VPVjNCN0NiSHJTMjgyekJiRGVmYmF5WXV4NWpUcExibEVxZ1dmdlJRcnVhXy1ucnphNFBRNkpBWndZa2NrcnRuNTNtQlNuZXU1MEY1UF9pV1lMVGZFQi0?oc=5",
-   "source": "埼玉新聞",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-08T08:12:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [],
-   "realUrl": "https://www.saitama-np.co.jp/articles/226852/imageList"
   },
   {
    "id": "n_7e265bc43a9b",
@@ -3242,6 +3243,26 @@
     "Business"
    ],
    "realUrl": "https://netkeizai.com/articles/detail/20811"
+  },
+  {
+   "id": "n_34b5e0fee059",
+   "title": "相模原市のこだわりのジェラート店「Gelateria città」で、ミルクのコク広がる「ケール青汁ミルクジェラート」を12月6日発売",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QTmt5MkpMcHFDcHlBOW5uN2stVVVKcmFRcDlEUjVUZFRVc1h3ZV9kWVFhN0VRRWZiSmptTDFCVHFoc3piQVZ3WC1sNWV6dUltUnBYX1RxbzYwWlRIYmQ5MXVLZ2RLSm1mQlE?oc=5",
+   "source": "PR TIMES",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-04T05:00:02+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://prtimes.jp/main/html/rd/p/000001657.000017666.html",
+   "pageDate": "2026-12-04T14:00:02+09:00"
   },
   {
    "id": "n_06c9f7ddd16a",
@@ -12246,9 +12267,9 @@
    "topics": []
   },
   {
-   "id": "n_9a9e450af7f4",
+   "id": "n_5ba8e3040be9",
    "title": "【連載：美をつくる人】サントリーウエルネス 松岡龍雄の場合",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV3ctdU0yZzFfQmgyTkRtWFJKdlJhWFRJVDJsWWJEZTFhRk83TTNYS3RTNWVab0tmbXNSWWM2QzkzZWJsUHY5Y2dmT2pYLVdDS3ZtcFRDOEVWOF9ia1lEZDRnekdXVk8zc3h6ZjVEbnl1VC1UdFZ0cmt1dzZZc2lpOHBydkNnRlpnU0tHRl93?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGtDZ1JBVjRYZ29qeG9UYkNUYjNpbWhvMzBubGZJcnYwLVVHbkFHaVN6emZyMlFPZlZ2T2xBWjFKSng3QXJrQ1gwbTNJUk5uX2lLNHN3VFNsRm54UnoxZVFkMkx3N0VYU01qZW1KVFAwbEFXNllpSGNJX3BMbUxhVWdKUlREemhhUFJtRTdR?oc=5",
    "source": "Yahoo!ニュース",
    "query": "GN サントリーウエルネス",
    "scope": "suntory",
@@ -12260,7 +12281,7 @@
     "Wellness"
    ],
    "topics": [],
-   "realUrl": "https://news.yahoo.co.jp/articles/f4cc7da2ca17fd8905ebfb94cde1a855e2fa0b6e/images/004",
+   "realUrl": "https://news.yahoo.co.jp/articles/f4cc7da2ca17fd8905ebfb94cde1a855e2fa0b6e/images/006",
    "pageDate": "2026-11-18T18:00:34+09:00"
   },
   {
@@ -26502,11 +26523,11 @@
    "pageDate": "2026-09-03T00:00:00+09:00"
   },
   {
-   "id": "n_53f6db381a00",
+   "id": "n_c5551cf3e4aa",
    "title": "｢山崎18年を含めて3杯1900円｣｢実際に飲むと⋯涙が出そう｣ サントリーが運営≪山崎ウイスキー館≫訪れて見た衝撃の光景の写真一覧",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90a0ZPdjVpdTl4engyd3M1SHNEQWx1cEFIR1FmOFA4dVEzSERiR3Y0OGpZZUVuZDQxWUVQSGtCUzdXSUQxS0o3M1pVMDRKNVFHb0R5MTItX1NZSG1fU0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hQjlLZTZLWmpaVkZBNi1MejB0TmZFc0RkSUNmVEIwaUY1bXRNTmh4N0VnaXZFX2hId3NhcFo2U2o4blJIMjB4bFRGMnNXYi1lNVNlVEpiNXJDWVhqYTkw?oc=5",
    "source": "東洋経済オンライン",
-   "query": "GN サントリーHD",
+   "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-09-02T06:45:00+09:00",
    "summary": "",
@@ -26516,9 +26537,9 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://toyokeizai.net/articles/photo/956379?pn=9",
+   "realUrl": "https://toyokeizai.net/articles/photo/956379?pn=15",
    "pageDate": "2026-09-02T06:45:00+09:00",
-   "rssDate": "2026-12-06T22:00:00+00:00"
+   "rssDate": "2026-12-09T20:45:00+00:00"
   },
   {
    "id": "n_1e93ed0c0207",
@@ -26782,11 +26803,11 @@
    "topics": []
   },
   {
-   "id": "n_6f1ada33006d",
+   "id": "n_7ff1b4d61c87",
    "title": "サントリー「特水」ヒットの裏に2つの英断 冗談だった「特茶の派生」",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtVVJuMDliTTRIQlZURVBtZXVOLUw4UkVzeTFQRXFYZzA5NjJmQVBMeEhHdU1FcmtqdzBqQWpPU2xoX292VnZYd1g2dzFOTHZsMW1kT25RaFlVcFVHZ2FjbzdJTVp3WWxVOXBr?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FbnlHWW16MTdRWkg1Sm5oMkxVTlFzREVLUkpwcTI2c1NULXFtajlCaGoza2oyb1ZJWXowVzYxNGxXdy1RWkdrdjVoY2liNTlwZ0xPQXlhUmxCY3BMd21OZHVTNjJoNDRQZU00?oc=5",
    "source": "日経クロストレンド",
-   "query": "GN 新商品",
+   "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-07-02T00:00:00+09:00",
    "summary": "",
@@ -26796,9 +26817,9 @@
     "Beverage"
    ],
    "topics": [],
-   "realUrl": "https://xtrend.nikkei.com/atcl/contents/18/01410/00003/?P=2",
+   "realUrl": "https://xtrend.nikkei.com/atcl/contents/18/01410/00003/?P=3",
    "pageDate": "2026-07-02T00:00:00+09:00",
-   "rssDate": "2026-12-03T03:08:39+00:00"
+   "rssDate": "2026-12-07T15:07:07+00:00"
   },
   {
    "id": "n_fae01cbeb3bb",
