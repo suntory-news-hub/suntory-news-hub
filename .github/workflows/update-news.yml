@@ -1,11 +1,15 @@
 name: Update News
 
-# 手動実行 + 毎朝 6:47（日本時間）に自動実行
-# 毎時00分はGitHub Actionsが混雑するため47分にずらしている
+# 1日2回（日本時間 6:47 / 18:17）
+#  - 朝：前日夜〜早朝の記事
+#  - 夕方：16〜17時に集中する業界紙・公式リリースをその日のうちに
+# GitHubの定時実行は混雑時に大きく遅れるため、外部（cron-job.org）からの
+# 手動実行（workflow_dispatch）でも起動できるようにしている
 on:
   workflow_dispatch:
   schedule:
-    - cron: "47 21 * * *"   # UTC 21:47 = JST 6:47（毎日）
+    - cron: "47 21 * * *"   # UTC 21:47 = JST 6:47
+    - cron: "17 9 * * *"    # UTC 09:17 = JST 18:17
 
 permissions:
   contents: write
