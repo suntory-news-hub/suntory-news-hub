@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-13T21:23:52.067091+00:00",
- "totalCount": 1766,
+ "lastUpdated": "2026-12-14T00:58:15.883394+00:00",
+ "totalCount": 1769,
  "stats": {
-  "fetched": 597,
-  "excluded": 44,
-  "unrelated": 119,
-  "verified": 144,
-  "dateFixed": 2
+  "fetched": 598,
+  "excluded": 50,
+  "unrelated": 115,
+  "verified": 130,
+  "dateFixed": 4
  },
  "articles": [
   {
@@ -30,6 +30,24 @@
    "pageDate": "2026-12-13T21:00:00+09:00"
   },
   {
+   "id": "n_7ccd9efec9d3",
+   "title": "サイバー攻撃はもはや他人事ではない――サントリーへの攻撃から見える企業の危機とその対策（森井昌克） - エキスパート",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVmZLMkg3RHpDQ3UwWm1kRzdLRXJSZlBfZ3dBSDVvbFpHdVJ2cHdxbGlMOGNtWnR5R1l6ODVkaHRsQ01fVFRYX0NBLUFaTF84Qjc0UHQ1clEyR1BGVXpfUDFGS1B0UVN4aDdOMmVWVmxsNExLNjk5VFo3SXlZMU5DRGh1dGlXZkp5?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-13T21:01:34+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://news.yahoo.co.jp/expert/articles/21969228c1160246958d67f45e9a98dbeec1dfde",
+   "pageDate": "2026-12-14T06:01:34+09:00"
+  },
+  {
    "id": "n_5b755c189782",
    "title": "サントリー 烏龍茶ピーチティー（ユーザー登録）クチコミ1件・評価6.0/7点",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtQnpIZzhZbVhScjdsQ2s2T25vRjFFU1lXaXlFemxTUTNaNkFuNmxIbUhkd3BvY2VOOGxMNXgzaWZXZkpub0hDWnN3?oc=5",
@@ -46,6 +64,26 @@
    "topics": [],
    "realUrl": "https://mognavi.jp/product/1427408",
    "pageDate": "2026-12-14T00:00:00+09:00"
+  },
+  {
+   "id": "n_2714e9b17ef2",
+   "title": "イチジク原料市場2035年予測：クリーンラベル需要が成長を牽引 - ニュースと統計",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM1JHdVVUZlNuamFVdnlTQ3V6dW5GQ2RzMUxkdnZxZ2lGcHVhQ3FYdmFSV21LRV9sQzJiajkwazFqeHhFcGtHLXlBOVNiZTN3bE9PTHJhUnZOOUVhM0xvcUp6Mi1RSEdLSXI2cmRLYUpfVVZDY25kMTVnRm5BQXJmWFpQWmJfZlEzTmQwd1FGa0MwYlRWZ2FSSHV1NXROMXUwTXVpLXB1Z0l5aEk?oc=5",
+   "source": "IndexBox",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-13T19:51:06+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.indexbox.io/ja/blog/fig-ingredient-market-forecast-to-2035-clean-label-demand-drives-expansion/",
+   "pageDate": "2026-12-13T20:51:06+01:00"
   },
   {
    "id": "n_d30db8144fc7",
@@ -143,6 +181,24 @@
    "pageDate": "2026-12-13T00:00:00+09:00"
   },
   {
+   "id": "n_989a3d434b83",
+   "title": "男子決勝は大阪Bとサントリー 全日本バレー、女子はPFU進出",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FNC1qQlA0cEY5Mm9MRXpKUmdzMjh2WThzMGJhU0FoU0gtX01ib3lTX2tlbXd4VGl5UjBCNF9FaThjT0JGVmVUak04NXJRaFRMd2xPRzBudzdkZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-13T09:52:17+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.hokkaido-np.co.jp/article/1426112/",
+   "pageDate": "2026-12-13T18:52:17+09:00"
+  },
+  {
    "id": "n_065b2cadaec8",
    "title": "男子決勝は大阪Ｂとサントリー",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9weUh5cUZnN25xR1FhUVZzRDFScnZQMFl0QTNNYUlFeTBxVUVVYllKZXVQSWJWbHVJajVWQnlFMjh5REZpUTQ2YkE3NEVidTNLNmdMbUdYMFpqRi1UV2xYS2JYanJUdjV5UXY0?oc=5",
@@ -161,10 +217,10 @@
    "pageDate": "2026-12-13T18:48:00+09:00"
   },
   {
-   "id": "n_c0f06c65ad7d",
-   "title": "男子決勝は大阪Bとサントリー 全日本バレー、女子はPFU進出",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QdlpadXRSY2Z2SGpNYjk5NkxfWkZaRmM5cndYcnpRZ2o2MnFhaDZtSmxqVVJIVlh3ZmJWYS10dEozSzduZEpMOWJrUGkxRVlmYmxTcDBB?oc=5",
-   "source": "西日本新聞me",
+   "id": "n_992a03a08d03",
+   "title": "男子決勝は大阪Ｂとサントリー 全日本バレー、女子はＰＦＵ進出",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aYms5TUdjLWJjYldqRW95dlpfbFBMNGQ5bGhRcEVGcDV6MVVyRHotSHVIU3ZWd2YtVUdaY1Z4LXRfOE43M3hiVjlpdHVvd1dybm9kRzhmZ1VGZ1hwcEE?oc=5",
+   "source": "新潟日報",
    "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-12-13T09:43:34+00:00",
@@ -175,25 +231,8 @@
     "Other"
    ],
    "topics": [],
-   "realUrl": "https://www.nishinippon.co.jp/item/1571313/",
+   "realUrl": "https://www.niigata-nippo.co.jp/articles/-/960619",
    "pageDate": "2026-12-13T18:43:34+09:00"
-  },
-  {
-   "id": "n_4651d2c87e64",
-   "title": "男子決勝は大阪Ｂとサントリー 全日本バレー、女子はＰＦＵ進出",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM053ai1aSW92Y2xyWVVKWWZXRC0ySWtzd1lraS05UmNBd2JhRk5VbVhsT19xSURQZ24zUDhZeW1LQXNyempDUVFCUE1rYk1fWFAzUjRBNzRmVWJ5VU0xU0dLMFBSTGNWbmRmWTVkRko2dzdZXzJhOE9wZ2xDTDMyX2x0Zl9BdnpK?oc=5",
-   "source": "山形新聞",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-13T09:43:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Other"
-   ],
-   "topics": [],
-   "realUrl": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Sports&no=2026121301000628"
   },
   {
    "id": "n_809f2acec517",
@@ -328,6 +367,24 @@
    ],
    "realUrl": "https://news.nissyoku.co.jp/foodsnews/261111-16",
    "pageDate": "2026-12-12T22:12:00+00:00"
+  },
+  {
+   "id": "n_f92b97932e58",
+   "title": "サントリー１万人の第九２０２６〜１万人でフロイデを贈る日〜 [解] [字]",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA3OXhpeGU5LUd2NEJXTUlCWlBxVG1NbE9JRVV3OEJDYmF3aklZaDhvbDJLOFp5ZG1MUUJiMXVkeGFjZ3R1Sm1jS0VqVzh1R2h0LWFuQ3Rn?oc=5",
+   "source": "TBSテレビ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-12T19:09:21+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.tbs.co.jp/tv/20261220_CB58.html",
+   "pageDate": "2026-12-20T13:30:00+09:00"
   },
   {
    "id": "n_019ae82abd6b",
@@ -855,9 +912,9 @@
    "realUrl": "https://mainichi.jp/articles/20261211/kyd/00m/020/017000c"
   },
   {
-   "id": "n_76ee0e5c4701",
+   "id": "n_542fe5e064f5",
    "title": "ファーマフーズグループの明治薬品が公式ECサイトをリニューアル！",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hTnFadnpnb19FcHpvWGRFN1BITW1pTWdnOHZtaDNrcUVNYlRCLTBlUms3MWlYVGRiZlZYYjkxYlRZYndTbXlab2VYM1hPTkV4aU8yYnVGa2VjQVc3cHNJcjJlUG1mSmxQLUxMbWJSTkpxWXBrbHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xWGpQQkVxS255Nm50MkJick1wdi1ONERlRTFZMDJndG40ckw5TElZdmZ0Q3JKZEpuTk85SHRMLUpraHNpUnJINC1qMUx6TkhLWWtDbw?oc=5",
    "source": "ニコニコニュース",
    "query": "GN 機能性表示食品",
    "scope": "industry",
@@ -871,7 +928,7 @@
    "topics": [
     "Launch"
    ],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20115659?news_ref=top_newComments"
+   "realUrl": "https://news.nicovideo.jp/watch/nw20115659"
   },
   {
    "id": "n_73b0bccb199b",
@@ -1702,11 +1759,11 @@
    "pageDate": "2026-12-11T10:39:03+09:00"
   },
   {
-   "id": "n_cc387eb421e3",
+   "id": "n_32ad2b105432",
    "title": "サントリー、サイバー攻撃で１１日の出荷停止",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54U2FCMUQxQi1MUXcyNWhNVWQ3MVhNYXhLMUxnb1FOZlNhY1VvYnlUTEIzdGNEeVJnNDRsblF5aC1ka1BuMUVTV3RZOTBMS25pcEY4X0ZsRWhrTVplSVE?oc=5",
-   "source": "沖縄タイムス社",
-   "query": "GN サントリー",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Yb1cxT3A5N25UV0R2eXVJY05HbDhhaGhuV2ZiWk1EMEVNR1dDeWkyaDlKUHp0UEpqbkl5bm53M2FFckRzSWx6QW9lcDRHN3pJZVl1cWw4UVQ?oc=5",
+   "source": "京都新聞デジタル",
+   "query": "GN サントリーHD",
    "scope": "suntory",
    "publishedAt": "2026-12-11T01:39:03+00:00",
    "summary": "",
@@ -1716,7 +1773,7 @@
     "Other"
    ],
    "topics": [],
-   "realUrl": "https://www.okinawatimes.co.jp/articles/-/1986248",
+   "realUrl": "https://www.kyoto-np.co.jp/articles/-/1842622",
    "pageDate": "2026-12-11T10:39:03+09:00"
   },
   {
@@ -2201,9 +2258,9 @@
    "pageDate": "2026-12-10T23:46:06+09:00"
   },
   {
-   "id": "n_c1ce5f7bffb0",
+   "id": "n_e26d0a2cb954",
    "title": "「ファッション」グランプリは青山商事『みんなのスーツ』【「通販・ECヒット商品グランプリ」結果発表】",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCQXB4TUtNOXA0YmJpYVhZUU1FQmtZam5EcVpMWDVXZHZ2QlNqUVJfX0VGczZIb0k4ajREdml0WVlITkhBVFNBTTY3cHdlQWJOcS05ckhOQ1kxSERMdkVaWmVLclQ1R3RDdWI4d1I1LW9JN0VMclE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1scFYwZDB0cUZad0liVS0tM0Rycl9RMER3SzVyOVdEVkJEcnpVUThPMkp2Q3BJamhvVmV1ZExkdW9oVTRtX0hUT0RFVFAwY3ZvMlh6LQ?oc=5",
    "source": "ニコニコニュース",
    "query": "GN 健康食品市場",
    "scope": "industry",
@@ -2215,7 +2272,7 @@
     "Industry"
    ],
    "topics": [],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20112416?news_ref=top_newComments"
+   "realUrl": "https://news.nicovideo.jp/watch/nw20112416"
   },
   {
    "id": "n_1a6a8621706a",
@@ -3841,6 +3898,23 @@
    "pageDate": "2026-12-09T05:00:00+09:00"
   },
   {
+   "id": "n_ac0b108aef3d",
+   "title": "サントリーが新ウイスキー｜四国新聞WEB朝刊",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PcG9hLXhNa3hLYXQyM0RXRW9peEdqdC0waHBfckh4NWl2d1V6Wlc1djRwS1plcGxPanI1ejVra1had3N0RUZVdldFWHhhSkdwTWxPN0lNaW5HUHRsMHA4RFUteDFKMkNKazFnR2p1ejFvbzZvUVY40gF8QVVfeXFMTWZSdHNDRHBRMjdZM0hocS1ib3RreWRQTVBoSURiS1J3Q1F1dGNqNUJhTF9MNThGYUk1dmJvU3JqNzFBcndFUzQ5UkZiRlhUbGJYQ3Btenk4SW80a0VycGFYVll2emtPdEY1ZlhobVVHek9td2pSVWtVYnJkMQ?oc=5",
+   "source": "四国新聞",
+   "query": "GN 酒類",
+   "scope": "suntory",
+   "publishedAt": "2026-12-08T19:33:09+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://www.shikoku-np.co.jp/dg/article.aspx?id=K2026120900000012500"
+  },
+  {
    "id": "n_d2c264412df3",
    "title": "低糖ドライフルーツ市場、2035年までの成長見通し：低糖間食需要が後押し - ニュースと統計",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjV5VndZdGE4VUtWaEhXaUYtQ3J4VU1KaHNVSkRLNkVQOG9LSll3RWVtOElYUXZxTUUtMDRCaUhDcWpyQUNTNWl2UDE2RTdWY1RmMEEyRXNLZGs5MWRIbHYxbXNicnhUQ0c5QkRjbHVmcVkzRXM2V0Eyd3luWFlNekFqa19Pelh2TWJZWDJrZUlTUHdScnhHMW1qR1hRdklKclgxaC1rajJQTkJrODVEUmppbjFFT3B0MnFVQjRHVQ?oc=5",
@@ -3962,24 +4036,6 @@
    ],
    "realUrl": "https://news.livedoor.com/topics/detail/33013271/",
    "pageDate": "2026-12-08T23:56:00+09:00"
-  },
-  {
-   "id": "n_d1858499d0e6",
-   "title": "サントリーが新ウイスキー｜四国新聞WEB朝刊",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1mUnRzQ0RwUTI3WTNIaHEtYm90a3lkUE1QaElEYktSd0NRdXRjajVCYUxfTDU4RmFJNXZib1NyajcxQXJ3RVM0OVJGYkZYVGxiWENwbXp5OElvNGtFcnBhWFZZdnprT3RGNWZYaG1VR3pPbXdqUlVrVWJyZDHSAXxBVV95cUxNZlJ0c0NEcFEyN1kzSGhxLWJvdGt5ZFBNUGhJRGJLUndDUXV0Y2o1QmFMX0w1OEZhSTV2Ym9Tcmo3MUFyd0VTNDlSRmJGWFRsYlhDcG16eThJbzRrRXJwYVhWWXZ6a090RjVmWGhtVUd6T213alJVa1VicmQx?oc=5",
-   "source": "四国新聞",
-   "query": "GN 酒類",
-   "scope": "suntory",
-   "publishedAt": "2026-12-08T14:53:16+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [],
-   "realUrl": "https://www.shikoku-np.co.jp/dg/amp/article.aspx?id=K2026120900000012500",
-   "pageDate": "2026-12-08T23:53:16+09:00"
   },
   {
    "id": "n_23ac24654551",
@@ -4193,9 +4249,9 @@
    "pageDate": "2026-12-08T17:51:42+09:00"
   },
   {
-   "id": "n_7e5a2b9c3826",
+   "id": "n_674a4790b9ed",
    "title": "サントリーが新ウイスキー ３０代に照準、来年２月発売",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GSExuVDJhcEVDOWtndlZEYlhfNUJXTXBQbmRvWFFIcWVjbkdESHlIeW0yVm9wQ3pFT0pzWGhGcFhsLU5zNjd6U0tSLVBqNmc4cjY2TTdqT3JDVkNxMTlMSU5tNTJ5MWlObVU5eFRyZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBadjRPbVY0YUtwbjg4aURmOC1SMHFCamVFYlk4ZFctRjVURzE5Y0VXOWRZUTNlTmRpR0NYMmdJRXA0VFBxYVNpb1Ixbk1oY2RKYWphOUl0dVFlQWM?oc=5",
    "source": "山陽新聞",
    "query": "GN 新商品",
    "scope": "suntory",
@@ -4209,7 +4265,7 @@
    "topics": [
     "Launch"
    ],
-   "realUrl": "https://www.sanyonews.jp/article/2034450?kw=%E5%8C%BB%E7%99%82",
+   "realUrl": "https://www.sanyonews.jp/article/2034450?kw=561",
    "pageDate": "2026-12-08T00:00:00+09:00"
   },
   {
@@ -30189,6 +30245,7 @@
   "n_12c0b043864c",
   "n_14da55c9303a",
   "n_1597a28ff248",
+  "n_162881ca74fa",
   "n_19272e6eda39",
   "n_195ce2daf17c",
   "n_1b0b8c18df58",
@@ -30204,6 +30261,7 @@
   "n_33135a91ac83",
   "n_3394083bb608",
   "n_3890397f7cda",
+  "n_3a582fdfedb4",
   "n_3a8959c1b5fa",
   "n_3bc3a65e2539",
   "n_3cebd6b65a21",
@@ -30288,6 +30346,7 @@
   "n_d297aaa845fc",
   "n_d5aadfe9eb31",
   "n_d62e3725b2e1",
+  "n_d87f4ca5f3e7",
   "n_d9730ded2252",
   "n_d99fbafe06c1",
   "n_dac99633de01",
@@ -30299,6 +30358,7 @@
   "n_e49e7437efee",
   "n_e850b1217ce7",
   "n_ec5255e2143e",
+  "n_ee7e78434465",
   "n_f0904130ae9b",
   "n_f3c0efd1134b",
   "n_f3c32307574f",
