@@ -1,18 +1,72 @@
 {
- "lastUpdated": "2026-12-18T21:21:08.164973+00:00",
- "totalCount": 1944,
+ "lastUpdated": "2026-12-19T00:57:41.328659+00:00",
+ "totalCount": 1947,
  "stats": {
-  "fetched": 475,
-  "excluded": 46,
-  "unrelated": 113,
-  "verified": 129,
-  "dateFixed": 4
+  "fetched": 476,
+  "excluded": 48,
+  "unrelated": 117,
+  "verified": 121,
+  "dateFixed": 2
  },
  "articles": [
   {
-   "id": "n_9138db5767f6",
+   "id": "n_b95d574b748d",
+   "title": "清塚信也のトリオツアー「Harmony」が開幕 息の合ったピアノ×ヴァイオリン×チェロの美しい三重奏に酔いしれた サントリーホール",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHJsTFlNZFdPcjFRSFNnVEtDOXZTX0o0TmloUUY4UlI1TUoxM2d1Vl91ODhId1lBcjdpUjJXUGEzWnA3emdLWjltVzdEVGdpcDdaT3ZYSzdlbnFIX2pObjE4SUJqVGdpemdoWlVMM21VTzI0aXk2dEg5NzduRzhPSWhwZ3ltWmxh?oc=5",
+   "source": "北海道新聞デジタル",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-18T23:04:28+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1422238&pid=15983202"
+  },
+  {
+   "id": "n_b88fb6d39e2e",
+   "title": "宮里藍が絶賛した渋野日向子の“特殊能力”　「サントリー三姉妹」集結でまさかの指摘「完璧すぎ！」",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zb2NwbnpXaFNPTEs3dUYwZThBaFBZUThFWlZzRVdLV3RYOEpQVzVSUjNVSnZTbEZiT3Rrbkgyc3drMUFaNkI0SmUwSFNDMXlMVlRTSF9jbE9iQlNyTkVUb3ZSaWpQaHZWRlFzUmxR0gFzQVVfeXFMT1NNV0Q3elB2eUtCWi1GQjhUOGhTM2tZSjNaWW9iTm5YaUJwZ3ROZGpNVjFrLTRfVDdpdG4yZTZLdk1PeFNvTUpFYk9qY0hGWDNmd3dmdkhydWNoX0ZCZ296YWwwSzVKN0JWM1lZLXhnWjhvOA?oc=5",
+   "source": "ｄメニューニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-18T22:51:35+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://topics.smt.docomo.ne.jp/article/ans/sports/ans-766141"
+  },
+  {
+   "id": "n_9880f4aaeb8f",
+   "title": "オリオンビールが狙う相乗効果は 石川酒造場を吸収合併 次世代収益の柱を育成 商品展開「開発から市場投入を加速」",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zcWp4ZDdMMklmcU9XYkZyYUVzYWlrbDFySERScUtTQ2hucWV6NVhIdXJlZHYwS2tTZnBPRnVPOHhCdjNnay1hMGJSNjN2NGU4NUFjX1lGREFoMzZFWEE?oc=5",
+   "source": "沖縄タイムス社",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-18T22:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.okinawatimes.co.jp/articles/-/1992098",
+   "pageDate": "2026-12-19T07:00:00+09:00"
+  },
+  {
+   "id": "n_740fefa546f4",
    "title": "セルフヘルスケア市場は約6.5兆円。睡眠・腸活から読み解く健康対策の違い",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13TDVjSGhTQ3hMUC1WdFNlR0NSc0hGMV9meDhPRHV4bjNPOGNIUkVDR0thUlE4VGVXS3RRdXlEMHM4a0p4TXVuWk9vVEQxVGpQQlhhM0xBTm9XVEZ0U2wtTkVjWkJ2My1QOEViU1A0a1ZsNFRFa2IwSkU5bw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94a0ZzaG1QVTc4U0taNlJmcEdTS1R3T0lzVWpoYjc0R3MtNEpTeWh3YXlFSm42WXREdTRQeGNHMkZEM25SYUFQbkt0Zk1uOTRIcFlJNTBVei1VM3VXUi1VSllpZUxzLXBBQ24yUVZ5SGtCT21GUG5YZk5tUQ?oc=5",
    "source": "ニコニコニュース",
    "query": "GN 健康食品市場",
    "scope": "industry",
@@ -26,24 +80,7 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20148577?news_ref=watch_20_nw19998949"
-  },
-  {
-   "id": "n_4a6aeb5e8995",
-   "title": "清塚信也のトリオツアー「Harmony」が開幕 息の合ったピアノ×ヴァイオリン×チェロの美しい三重奏に酔いしれた サントリーホール",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2RPTmU0NjJmSzAtWUVJSXRLTXVudTlDLU1ETEoxMGVHZGYxazZXa3pIVVZ0eWlEaWhMUlVMU0NQZEFEb2pSTnZNM1YxTFNXQ1R0eFNqN0FQMGlERmZpT1l0ZVQ0ZTJzSUI0UmZNb055ajZ4dlkzYWZqRnlZWjlval9yc1BHeGFC?oc=5",
-   "source": "北海道新聞デジタル",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-18T15:35:53+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Society"
-   ],
-   "topics": [],
-   "realUrl": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1422238&pid=15983204"
+   "realUrl": "https://news.nicovideo.jp/watch/nw20148577?news_ref=watch_20_nw20148498"
   },
   {
    "id": "n_f3662a5db3cc",
@@ -419,13 +456,13 @@
    "pageDate": "2026-12-18T15:30:01+09:00"
   },
   {
-   "id": "n_0f10caeba3af",
+   "id": "n_c016e419e0a0",
    "title": "学ぶ・つくる・味わう！サントリーが若い世代へ届ける『ドリンクスマイル大学』とは？",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9NSEJjTVhmbHFIWmp5cnJxSHMtQnFCRjdKbXB5RG5XZ3hMOF9BQ2FDLWNlT21IOUxCaEc1Vkk1ak5aczQ0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBhMnY1dldzNVNDUTd4eTMxMTVjWFIxNEdJUXFiMDFtQ3BhYnBLenFoYUlFVy1LaUhVdDljNTl2MjVPcDN0?oc=5",
    "source": "NewsTV",
    "query": "GN サントリー",
    "scope": "suntory",
-   "publishedAt": "2026-12-18T06:18:58+00:00",
+   "publishedAt": "2026-12-18T06:25:21+00:00",
    "summary": "",
    "verified": true,
    "related": true,
@@ -433,8 +470,8 @@
     "Beverage"
    ],
    "topics": [],
-   "realUrl": "https://news-tv.jp/_ct/7457796",
-   "pageDate": "2026-12-18T15:18:58+09:00"
+   "realUrl": "https://news-tv.jp/_ct/0631409",
+   "pageDate": "2026-12-18T15:25:21+09:00"
   },
   {
    "id": "n_2cccfb30c14d",
@@ -3534,6 +3571,26 @@
    "realUrl": "https://netkeizai.com/articles/detail/20871"
   },
   {
+   "id": "n_b54ead5809b9",
+   "title": "AI登場で『日本語の壁』完全に消えた…日本企業はサイバー攻撃に狙われやすい? サントリーは早期出荷再開めど「同業アサヒの被害見て対応策を準備か」セキュリティ専門家が解説",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FU2dienh3X0lIcktEX1dzTzlQU1ZnaExtSnNpc2V3MHVHRnlzTlAtOU1hd1FqalpueHNObnhHU0NFU29sNTdRRW1UQS1KYU1LZ2JicFpGdzUxT28zZnR4ckxkR3JtTzlfUGlIRDhJcmU0M3lOWnFJUUNfem5EUmM?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-13T01:32:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.yahoo.co.jp/articles/222290676eebe157ccdbc6edf9ad2232c7707b2d",
+   "pageDate": "2026-12-12T08:00:32+09:00"
+  },
+  {
    "id": "n_4cca547df368",
    "title": "「ギルティ炭酸 NOPE」発売から1年足らずで認知率62％ 令和に発売したサントリー商品では異例の早さ（食品新聞）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTk5WUTJTNWpuSk03Ui02YnAyTmptNENQNkMtcjA3aENPSnV2UFdGbzNQWmZ4SXNuaEUtLURBMDBWRFprN2lfUzYtVzNoTi1BbF9feWV4UWg2ZUtkQ3VORDcxREl5Tnp6Wkc0Mm4ya3h3NDM3NVBRWGcyUlQ5VkU?oc=5",
@@ -3802,26 +3859,6 @@
    ],
    "realUrl": "https://news.nissyoku.co.jp/foodsnews/261110-19-01",
    "pageDate": "2026-12-11T22:28:00+00:00"
-  },
-  {
-   "id": "n_c9193b2eb58c",
-   "title": "AI登場で『日本語の壁』完全に消えた…日本企業はサイバー攻撃に狙われやすい？ サントリーは早期出荷再開めど「同業アサヒの被害見て対応策を準備か」セキュリティ専門家が解説 | MBSニュース | 関西の最新ニュースを分かりやすく。 (1ページ)",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53a1BBNFh2RzhzYlpMUWZDeWtUdk16bGdFMGczaGp1dllBeWJ1c29kcVhKMkhVcjZEME9seHNpeDZiWE9UeEQ1UE0tMldKWDJQUDRyV1huVm9UTXZabEJGYU4zZkY1Rmc?oc=5",
-   "source": "TBS NEWS DIG",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-12-11T23:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Other"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://newsdig.tbs.co.jp/articles/mbs/3151947?display=1",
-   "pageDate": "2026-12-12T08:00:00+09:00"
   },
   {
    "id": "n_a8c426964bb5",
@@ -26770,6 +26807,25 @@
    "topics": []
   },
   {
+   "id": "n_5ca8fa299502",
+   "title": "【写真・画像】サントリーＨＤ１０万人分漏えい 従業員の氏名やメールアドレス | | 全国のニュース",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBCMXJ5cHhvU19pQ2JQclF0V2RYQUFDTk9La3dSb1d6WnZZZFNyZTl1ZE9pQ2VfZDJOREFETFJaRG5KbmUwdlZlbXk0RmdWU0U3Q2dUQ0VsZ2NSbTlXdXZnbXNoWHk?oc=5",
+   "source": "佐賀新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-11-02T16:38:49+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://www.saga-s.co.jp/articles/gallery/1822397?ph=1",
+   "pageDate": "2026-11-02T16:38:49+09:00",
+   "rssDate": "2026-12-18T10:08:40+00:00"
+  },
+  {
    "id": "n_8aaad8808342",
    "title": "サントリーHD10万人分漏えい 従業員の氏名やメールアドレス（共同通信）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WYW9fM3ZmcjBOdWZmTFhQdnA5QjJJRDdsNDY4LXZ3Q0RvMFhUR05sOExqcjU5QjMtTGZtNFM3Tk53OTJYZ3pfVnVUVlV4TTNVVENTb2tlOXVCSHk1ekt5cW1Nd216MTZSazVVUjdCQ3gwXzFMek1oNnpSVUxqYWc?oc=5",
@@ -26783,25 +26839,6 @@
     "Corporate"
    ],
    "topics": []
-  },
-  {
-   "id": "n_b8f649247536",
-   "title": "【写真・画像】サントリーＨＤ１０万人分漏えい 従業員の氏名やメールアドレス | | 全国のニュース",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZY3kzdmduWk1LeHZWRFhvaXVncFZ0eldzSWpLc0lkWmgzYUFQcGRrTmk4elplaHhBbHRPS3lyUEJjWXpuWmZneURZYnFQVXRNN0RNNV9lb2RkSTZuR1E?oc=5",
-   "source": "佐賀新聞",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-11-02T16:38:48+09:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [],
-   "realUrl": "https://www.saga-s.co.jp/articles/gallery/1822400",
-   "pageDate": "2026-11-02T16:38:48+09:00",
-   "rssDate": "2026-12-03T11:43:57+00:00"
   },
   {
    "id": "n_d223661fc12c",
@@ -33231,6 +33268,25 @@
    "realUrl": "https://www.sanyonews.jp/article/1968775?kw=.evbk",
    "pageDate": "2026-08-07T00:00:00+09:00",
    "rssDate": "2026-12-05T20:24:08+00:00"
+  },
+  {
+   "id": "n_c6d1a15f7953",
+   "title": "スターバックス ＣＯＦＦＥＥ ＯＦ ＴＨＥ ＤＡＹ カフェモカ（サントリー）クチコミ2件・評価5.5/7点",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEQV9ESXRuZzduTnVnU1BoazFOOEMtQjN0VEF6V3ZaanAyWG1STFdvOF8xaDNOck1YT1hISEpOTXlfWmRfSFoxUXJB?oc=5",
+   "source": "もぐナビ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-08-06T14:24:22+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://mognavi.jp/product/1335074",
+   "pageDate": "2026-08-06T14:24:22+09:00",
+   "rssDate": "2026-12-18T23:20:45+00:00"
   },
   {
    "id": "n_d01d8e26c710",
