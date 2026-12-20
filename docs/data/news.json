@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-19T21:20:56.166726+00:00",
- "totalCount": 1975,
+ "lastUpdated": "2026-12-20T00:06:59.883781+00:00",
+ "totalCount": 1976,
  "stats": {
-  "fetched": 500,
+  "fetched": 502,
   "excluded": 46,
   "unrelated": 123,
-  "verified": 122,
+  "verified": 113,
   "dateFixed": 1
  },
  "articles": [
@@ -205,24 +205,6 @@
    "topics": [],
    "realUrl": "https://www.sanspo.com/race/boat/data/race/20261219/09/",
    "pageDate": "2026-12-19T08:31:47+09:00"
-  },
-  {
-   "id": "n_ce363876425a",
-   "title": "【津ボート】高麗人参 機能性表示食品 神秘の健康力杯",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kbG9kUmlmakd2OUszUU11OXhjempseklhcnpUamxTamZYMEtsdEEyN3BPd0ZXd1pPOEpBb283aG9jN2NSWTRHMTBFSUlsRVdkejFJY3B2RmM3N05aQjZ1UG9oT3FMUjlkZ1AwUDJpd2ZjSXZuWmtrRg?oc=5",
-   "source": "デイリースポーツ",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-12-19T07:57:21+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://www.daily.co.jp/horse/boatrace/09/2026/12/19/0021152803.shtml",
-   "pageDate": "2026-12-19T00:00:00+09:00"
   },
   {
    "id": "n_49c701f75361",
@@ -480,6 +462,41 @@
    "topics": [],
    "realUrl": "https://sp.macour.jp/news/197656/",
    "pageDate": "2026-12-18T20:00:00+09:00"
+  },
+  {
+   "id": "n_7481b695fff8",
+   "title": "サントリーサイバー攻撃できょう終日出荷停止明日には再開見込み",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hUHRuY1BVbFBLQzVTbUFGX2p2YXVWMGF6cFdnUEl0R0duT2Vxcl8yQUluNUVkYVJKbWllX2JWYmtoUXVTR2V6ZDZYbFFDNndFR2pjY2llZ2c1SS1NNkVHM0pFY3pwOGs?oc=5",
+   "source": "ABCテレビ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-18T10:36:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.asahi.co.jp/webnews/pages/ann_000554407.html"
+  },
+  {
+   "id": "n_74e16189031f",
+   "title": "【津ボート】高麗人参 機能性表示食品 神秘の健康力杯",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LRFliYk1nRTd2TGx1Ylo0NzhFbzRTaEJFMU9fNmpNU3FCOWxaQnNrVS1rdWY1NVVrRk4wemkwX3NTTWdvejl5UGQzNGl3cHhoUFpRdG1UR2ZBSDE3TklyYW1xdjkxM0N0YWJ6ZEJIb0JOQzNYbl94YQ?oc=5",
+   "source": "デイリースポーツ",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-18T10:34:31+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://www.daily.co.jp/horse/boatrace/09/2026/12/18/0021149463.shtml",
+   "pageDate": "2026-12-18T00:00:00+09:00"
   },
   {
    "id": "n_adf8fe5e99aa",
@@ -917,10 +934,10 @@
    "realUrl": "https://www.agara.co.jp/article/728555?top=oricon"
   },
   {
-   "id": "n_ea89c12debb2",
+   "id": "n_a22d971811bb",
    "title": "遠軽高校ラグビー部 サントリー呉季依典選手の指導でスクラムと守備を強化",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jMkZPb2VMcmg4dnVjU0Q3M2Z4SVJ0TTJmYk1RYnVnUnhwV0E1SXBtbkpCbEZzSEs5cERNSzRWbUdOeERjOUlwXzM0OXFSbFBjSk82U0FjNFNUZw?oc=5",
-   "source": "北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iSEt4WHdlNGhnV2gwbThDYWIyY0dFdVROT1pneUZObEdxZC1EaVItWUI3c2NBS0JCU25BWnZmdXpkeHVwY2RCTWpDNA?oc=5",
+   "source": "47NEWS",
    "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-12-18T04:05:35+00:00",
@@ -931,7 +948,7 @@
     "Other"
    ],
    "topics": [],
-   "realUrl": "https://www.hokkaido-np.co.jp/article/1429314/",
+   "realUrl": "https://www.47news.jp/15397993.html",
    "pageDate": "2026-12-18T13:05:35+09:00"
   },
   {
@@ -1192,6 +1209,26 @@
    ],
    "realUrl": "https://finance.biggo.jp/news/TW_1796.TW_2026-12-17",
    "pageDate": "2026-12-17T11:54:17+09:00"
+  },
+  {
+   "id": "n_896cb0a0555e",
+   "title": "「ギルティ炭酸 NOPE」発売から1年足らずで認知率62％ 令和に発売したサントリー商品では異例の早さ",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EMWdvN3FWQi1TS3I0bVRfVl9RYVZCNU9rczVkNjdyYTJJWkFUeC1nMTJpc3BLaE9kdW5GcHE3aF9tbkNvUnBfbUl1dHFJeUl0QzNTcVV4bnZ5RDB2dTVVNkln?oc=5",
+   "source": "Infoseek",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-17T12:09:44+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.infoseek.co.jp/article/shokuhin_161809/",
+   "pageDate": "2026-12-17T21:09:44+09:00"
   },
   {
    "id": "n_9dcaad11f915",
@@ -2159,6 +2196,25 @@
    ],
    "realUrl": "https://www.mk.co.kr/jp/stock/12235356",
    "pageDate": "2026-12-16T10:12:47+09:00"
+  },
+  {
+   "id": "n_573dc12cd99a",
+   "title": "NMN ATHLETE、シンガポールのMetro公式通販で14商品を販売",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wYThoY0h2NWFUR3RUUjB1WEFEZXZIUTE0aTAwdG1GRjA0czA2NUFzejJ5OGdkZmxXUVUyRVB5Y1ExVVA5Y0Jj?oc=5",
+   "source": "Dellows News",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-16T10:00:02+09:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.dellows.jp/1692486/",
+   "pageDate": "2026-12-16T10:00:02+09:00",
+   "rssDate": "2026-12-19T09:09:55+00:00"
   },
   {
    "id": "n_4a9b9241067b",
@@ -4011,26 +4067,6 @@
    "pageDate": "2026-12-12T08:00:32+09:00"
   },
   {
-   "id": "n_4cca547df368",
-   "title": "「ギルティ炭酸 NOPE」発売から1年足らずで認知率62％ 令和に発売したサントリー商品では異例の早さ（食品新聞）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jTk5WUTJTNWpuSk03Ui02YnAyTmptNENQNkMtcjA3aENPSnV2UFdGbzNQWmZ4SXNuaEUtLURBMDBWRFprN2lfUzYtVzNoTi1BbF9feWV4UWg2ZUtkQ3VORDcxREl5Tnp6Wkc0Mm4ya3h3NDM3NVBRWGcyUlQ5VkU?oc=5",
-   "source": "Yahoo!ニュース",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-12-12T23:44:29+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://news.yahoo.co.jp/articles/f1fa8f18904c2557bdeecab35ee57f84c8d97981",
-   "pageDate": "2026-12-13T08:44:29+09:00"
-  },
-  {
    "id": "n_a9163fc0b643",
    "title": "サントリー ‐１９６ 無糖ＡＬＣ．７％ 柚子＆みかん＆グレフル（サントリー）クチコミ1件・評価4.0/7点",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPaEdoVmxIZnliTWx4X1JQVnE3R0RmQzA0SzRncDdoZHlIZWlTTXRVWG11RlhxckdDTkVkNUFBczVLZVp3WFhqcExR?oc=5",
@@ -5286,23 +5322,6 @@
    ],
    "topics": [],
    "realUrl": "https://news.infoseek.co.jp/article/jiji_2026121100577/"
-  },
-  {
-   "id": "n_daad0d55475a",
-   "title": "サントリー サイバー攻撃できょう終日出荷停止 明日には再開見込み",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1haVdvNmFTemRxd3gzeGhRT3hYeWpCZXRUdmZpS3hEUU1FZ1VKa2xqWE1jZEpSX2t5eXJKaUN0X19pQi13dXdINjcyTG5aRnZtNVFYaGotU3k4TjRQcl81N3BQZzd6UHBCUkNrZDFiSWowUQ?oc=5",
-   "source": "テレ朝NEWS",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-12-11T02:11:46+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Other"
-   ],
-   "topics": [],
-   "realUrl": "https://news.tv-asahi.co.jp/news_economy/articles/000554407.html"
   },
   {
    "id": "n_1f7d7fc5362f",
@@ -18805,6 +18824,24 @@
    "pageDate": "2026-11-19T19:34:08+09:00"
   },
   {
+   "id": "n_e7d7cde994c7",
+   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
+   "source": "京都新聞デジタル",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": [],
+   "realUrl": "https://www.kyoto-np.co.jp/articles/biz/1829473",
+   "pageDate": "2026-11-19T19:34:20+09:00"
+  },
+  {
    "id": "n_6e26199fbe65",
    "title": "【連載：美をつくる人】サントリーウエルネス 松岡龍雄の場合（FASHIONSNAP）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zY0pMSjFsYk1uTXpIeTBQR0daOVFEUkkxeTBDY1FKcWV6TlNhbG5tU1FwNXVmQk9hSkRCUnpmQ3Buek9TRVdza2h4SlhoU2VGNWw0MFc1ajV4N1BIcFc5cE1jUmFHLXdtenJmdWNHVW5LRDJia0hxcDFLUUJKQnc?oc=5",
@@ -18854,24 +18891,6 @@
    "topics": [],
    "realUrl": "https://london3.jp/sec/sokuhou/incidents/suntory-wellness-karte-2026.html",
    "pageDate": "2026-11-19T00:00:00+09:00"
-  },
-  {
-   "id": "n_e7d7cde994c7",
-   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
-   "source": "京都新聞デジタル",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": [],
-   "realUrl": "https://www.kyoto-np.co.jp/articles/biz/1829473",
-   "pageDate": "2026-11-19T19:34:20+09:00"
   },
   {
    "id": "n_638ae1200315",
