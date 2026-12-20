@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-20T15:18:59.463914+00:00",
- "totalCount": 1993,
+ "lastUpdated": "2026-12-20T21:20:37.337748+00:00",
+ "totalCount": 1995,
  "stats": {
-  "fetched": 500,
-  "excluded": 46,
-  "unrelated": 118,
-  "verified": 126,
+  "fetched": 507,
+  "excluded": 43,
+  "unrelated": 117,
+  "verified": 118,
   "dateFixed": 2
  },
  "articles": [
@@ -82,6 +82,24 @@
    "pageDate": "2026-12-20T20:00:59+09:00"
   },
   {
+   "id": "n_85087e619871",
+   "title": "（画像一覧）「発泡酒のまま」という選択肢もあった!? サントリー「金麦」が難題のビール化に挑んだ舞台裏を直撃取材＆3種の味わいを酒好きがチェック",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE12RlRsZ09jWnRzTk4tUTlQa29vTURaM0pjV1dlM255bEhGZ0o2Nm5zOWpqRjgtVXRvRXBRdWh3eXhwVDIyNHpkMlRR?oc=5",
+   "source": "MonoMax web",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-20T11:00:59+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://monomax.jp/picture/377756/",
+   "pageDate": "2026-12-20T20:00:59+09:00"
+  },
+  {
    "id": "n_34b97f960718",
    "title": "酒見峻介が5コースまくりとイン逃げで連勝",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE03QW1QQUwyTG5yZ1R6bzFmNmJQNnU0UjlWRW84SWpwODFfQWJTUExoYktMV3VrMmxjekpWRzVuY1hadWRYMmtHNg?oc=5",
@@ -133,6 +151,24 @@
    ],
    "topics": [],
    "realUrl": "https://www.tsuhanshimbun.com/products/detail/8685"
+  },
+  {
+   "id": "n_64de994317b4",
+   "title": "【津ボート 高麗人参 機能性表示食品 神秘の健康力杯】酒見峻介 「ちょっとずついいです」 (スポニチアネックス)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWRHMHFPc1lsVFlYWXJFOHpheXoyTE9CRTJXVnNPdF81cThyVlNZakh4SzBPQTN4bkVURlZVRklqUHZMWEF2N25OOGNXU3lWSTdFZmpzVEt6dHpEelMtZndSOVFYazBBVUhGRC1OX0RhZXJOTUtOUTM5UVZoaTc3dS1CMUpQX3ZEbFZMazNn?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-20T09:01:53+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.yahoo.co.jp/articles/b5be78ae260d2d7b5b919f43756965180c00e4f8/images/000",
+   "pageDate": "2026-12-20T18:01:53+09:00"
   },
   {
    "id": "n_8420dcacc712",
@@ -2032,11 +2068,11 @@
    "pageDate": "2026-12-16T21:01:26+09:00"
   },
   {
-   "id": "n_32d122679b83",
+   "id": "n_517af9fc2220",
    "title": "《ヒットのヒント》サントリービバレッジ＆フードの「特水」の開発を担当した平川青澄さん いつもの水代わりに",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xaFBUaEl3UDF1cHZHX0NWVXVnWmNCT1JUZ1pIV095dUI2UEtlazB6UTlrbC1lOVJtOEFkLTZPRFlkeDNDNUZwMXEzSDEtYlYzcGZqTXRRVU1pZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DQmhXQ2Z0MkNmdFdhS0tTZk9KQ012Z0M1UWU3eHp6RWhNbVdmTlVyNG8tSmw1R0VsdF9ycHJSYkVnQWdabTQ3YUREZkRjUG1fQWUwNmNOWHhPZ3pMNGMza0N0NnFmdHVmOG4tQw?oc=5",
    "source": "上毛新聞電子版",
-   "query": "GN サントリー",
+   "query": "GN 飲料",
    "scope": "suntory",
    "publishedAt": "2026-12-16T21:00:00+00:00",
    "summary": "",
@@ -2046,7 +2082,7 @@
     "Beverage"
    ],
    "topics": [],
-   "realUrl": "https://www.jomo-news.co.jp/articles/-/1086569",
+   "realUrl": "https://www.jomo-news.co.jp/articles/gallery/1086569?image=2",
    "pageDate": "2026-12-17T06:00:00+09:00"
   },
   {
@@ -2123,6 +2159,24 @@
     "Ad"
    ],
    "realUrl": "https://tver.jp/episodes/eptl8qvnly"
+  },
+  {
+   "id": "n_6d8952f257c4",
+   "title": "NMN ATHLETE、シンガポールの百貨店Metro公式通販で取り扱い開始",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01WmxTdlRxNUxjRVFHeG80OTNCeVp3QTh5WW1wSHRTVkhwX0lLQzJtSEQ2Yk5iQ3RHcE9tSjRmRDBOc1FfeVJZQmNfM0NLRzJNZE4tc0VQeVg2OXlSay16QTlacXpBZkFONVVMSW56MWl1dw?oc=5",
+   "source": "Infoseek",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-16T13:10:02+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.infoseek.co.jp/article/prtimes_000000006_000100539/",
+   "pageDate": "2026-12-16T22:10:02+09:00"
   },
   {
    "id": "n_4718af0c02ee",
@@ -2329,23 +2383,6 @@
    "topics": [
     "Business"
    ]
-  },
-  {
-   "id": "n_1d2dfce3d1ff",
-   "title": "NMN ATHLETE、シンガポールの百貨店Metro公式通販で取り扱い開始",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SX19pQWh0NXFlbnlIVlpYQVUyeVJwOVY1cjZaTHhINDRCV0cyc2tmOFJOV3RpRk5FcllGcWlnUXlVTWtTSUxvaUhCZk1ObllxZS1PVg?oc=5",
-   "source": "ニコニコニュース",
-   "query": "GN 健康食品市場",
-   "scope": "industry",
-   "publishedAt": "2026-12-16T04:45:46+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20133997"
   },
   {
    "id": "n_8b0ad2b0be8f",
@@ -2813,25 +2850,6 @@
    "realUrl": "https://pando.life/article/4907461"
   },
   {
-   "id": "n_5c47876ffd9a",
-   "title": "サントリー「ノンアル－196〈ダブルレモン〉」を全国発売",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OSnlEU0lXeldqcTRPQnR4N2h5bHZvVUxud0ZyM3VmMWloNERQWFA5dVZvcjczalF1TzlXYmg1alQ2VTlJRmJvai0zSUs3eHlTRGtmZ0FudkFFWDB5UzVRcnhPakZkQQ?oc=5",
-   "source": "RBB TODAY",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-15T11:11:25+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://www.rbbtoday.com/article/2026/12/15/257431.html"
-  },
-  {
    "id": "n_02beb535fd95",
    "title": "サントリー「ノンアル－196〈ダブルレモン〉」を全国発売 1枚目の写真・画像",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uakxIcV9qN0hHRE9Lek9HVHVXY1BxRlNRNjFrZVRFODdZcS04VEtrRERpcXlUenBRdXRmN1AxQWdmUDBuRXNITVFkVTNFQi1lT0tRQ1lBNEdpN2w1RTNxZkNQc18zbFk1WVVla3czRjFPa3U0SkE?oc=5",
@@ -2849,6 +2867,25 @@
     "Launch"
    ],
    "realUrl": "https://www.rbbtoday.com/article/img/2026/12/15/257431/1079272.html"
+  },
+  {
+   "id": "n_5c47876ffd9a",
+   "title": "サントリー「ノンアル－196〈ダブルレモン〉」を全国発売",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OSnlEU0lXeldqcTRPQnR4N2h5bHZvVUxud0ZyM3VmMWloNERQWFA5dVZvcjczalF1TzlXYmg1alQ2VTlJRmJvai0zSUs3eHlTRGtmZ0FudkFFWDB5UzVRcnhPakZkQQ?oc=5",
+   "source": "RBB TODAY",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-15T11:11:25+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://www.rbbtoday.com/article/2026/12/15/257431.html"
   },
   {
    "id": "n_bb61767555cd",
@@ -3149,6 +3186,27 @@
    "pageDate": "2026-12-15T00:00:00+09:00"
   },
   {
+   "id": "n_d1f4d9329270",
+   "title": "ひとさじで3役！料理に混ぜる機能性表示食品「お料理カルシウムPREMIUM」がリニューアル",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLMGYyWkt4UUgwZ0J3LU9vajZzZl85eDJraldnczNEX2MtYUs0Xzl3T1FGa0l6OVhaaGM2TEFjNXNWTllTeWxjYm4zUzQxc1NwMTA3RlVsd2hzZlhMcTJIdlNXc3NoSEhHQ1o5LUE5V181UQ?oc=5",
+   "source": "Infoseek",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-15T01:45:54+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ],
+   "realUrl": "https://news.infoseek.co.jp/article/prtimes_000000045_000055193/",
+   "pageDate": "2026-12-15T10:45:54+09:00"
+  },
+  {
    "id": "n_3a579c6d4c6a",
    "title": "髙比良くるま が出演する サントリー SUNTORY WHISKY 碧Ao のCM「WORLD TRAVEL COLLECTION No.2 Scotch Edition」篇。",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yVTFEbGpFTWRCNGxGRmJSdnliU0RpbzJMR09ScnZwS0dTRDU0Y1c0U1UzRFJwOTBGM0xZ?oc=5",
@@ -3225,27 +3283,6 @@
    "pageDate": "2026-12-15T10:05:48+09:00"
   },
   {
-   "id": "n_dcdcb2e3fbb7",
-   "title": "ひとさじで3役！料理に混ぜる機能性表示食品「お料理カルシウムPREMIUM」がリニューアル",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnTC0ycERyYkEyLUY3Y3p0dm9TRDh2WXE3LThGSzd0ZjhvZ3hJRlE3UXBxUVRFYmFUNnFVbkZCTkxZQnpzeXU5RlFRUHdMVXJqWnJGTUpENzhnOUhhdy01aEJINGp6WnkwZmc?oc=5",
-   "source": "PR TIMES",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-12-15T01:00:03+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [
-    "Launch",
-    "Ad"
-   ],
-   "realUrl": "https://prtimes.jp/main/html/rd/p/000000045.000055193.html",
-   "pageDate": "2026-12-15T10:00:03+09:00"
-  },
-  {
    "id": "n_fd5d64337e46",
    "title": "サントリー、2026年末までにインドでTeacher’sスコッチを100万ケース超販売目指す",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUJGNnhlRVdQeHN0QkhxcUtVcFp0NDFLT3ZkYXJCMzR1dVFUTFh0OWNMeVVGLTBPTjRVU0VDVGtReXh2alVTZUhKajlGX09IZkdUWkRudmpwOEU1eXRHWWZ3Z0RiLTlpMi0yR3Z6NWpQZ3FOT1dCMG1HRlZSSVZCZ0FkZ25uUXM3cDM4T19oZ0pHVzNybFMwSGlxSWNHVHlOV0ppOUExR1pNYl9Xa2dIZDZIeTZiUTlRTUZzdnduUlZxcnVoTmFoU1Q3ZXhUX3RRekE3ME90RdIB3AFBVV95cUxQSi1temJtdDlvenRhVUlmMnNYd0FJeDZmWGVCVUF6QWxHQ1RySzk2N1czdTJzbU9KUlhQNFctVEJkUVZZYjk5Z2MyYURzVFNDVFo2ek5ZbTZub2xHakJhbjBGSE42c210QjhKWWpSZk9Ca0c1OFBfVDdQWEhpLWJfRHQ0ZHRPeFRJbzlPamZGWlpqX0lHQkQ1WGtCYmdLN3NHNDJTVGJWS2ZEazdvQUVnVkJhOUg3MFFqNG95Ymw5dlpYb3RTSHNndXh5MUxPTDdNX0ZTVkRiYVgwSXFj?oc=5",
@@ -3318,9 +3355,9 @@
    "pageDate": "2026-12-15T06:45:00+09:00"
   },
   {
-   "id": "n_7f953b4a801e",
-   "title": "｢バーで飲む酒｣を｢18時の居酒屋で飲む酒｣に変えた…ウイスキー冬の時代を終わらせたサントリーのハイボール戦略の写真一覧",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aZzlwd202eWFBNlRrc0MtYW5LeGNnNHJqcENNbG5jUUR2WlIxLXhyWFNWc2U1NWZXTGJaekNZVUNFUmVPNlU0dWJ2UDBEcUZMTlNEWXFVQQ?oc=5",
+   "id": "n_4903a52c9840",
+   "title": "｢バーで飲む酒｣を｢18時の居酒屋で飲む酒｣に変えた…ウイスキー冬の時代を終わらせたサントリーのハイボール戦略",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sUXhVX2twdlJiLWk1V0F3SFdpZmJpVGhoM0NfT3c5bnFwM2t0UkJHVFVQLTN4MWxYblFLUHF3cm5UVWxYcFRJR2pxVldSM3J5NXhRN043dks3MzA?oc=5",
    "source": "東洋経済オンライン",
    "query": "GN サントリーHD",
    "scope": "suntory",
@@ -3334,13 +3371,13 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://toyokeizai.net/articles/photo/966776",
+   "realUrl": "https://toyokeizai.net/articles/-/966776?page=3",
    "pageDate": "2026-12-15T06:45:00+09:00"
   },
   {
-   "id": "n_e52fc4ce76b9",
+   "id": "n_bf4ab5c524ae",
    "title": "画像 | 酒離れでも販売好調､サントリー｢トリス｣が戦後生まれの大衆ウイスキーとして守り続けた\"うまい､やすい\"という美学",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yZ1VtbkNSdzNmbnhnS1ROQlJ1UlE4TU0xcmQyeUdWT0oxSGkxT2MtdU9FQ0xzVWVHZ3dxdi04SUJ1UGxsR0RZaHRXRzBSSXBzRUpXQ0lobw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3Skl4RGZ1blhfZTBlR3M4YmhSalE2YU9pT3gxZ3JlSEotQ01WQWdpQWwta3BuNDhZTWZpcExzWG85cC1ieEQzZG1GZ04wVWV3aUQ0SG5Ca3RmcFJqVFE?oc=5",
    "source": "東洋経済オンライン",
    "query": "GN サントリーHD",
    "scope": "suntory",
@@ -3352,7 +3389,8 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://toyokeizai.net/articles/photo/966775"
+   "realUrl": "https://toyokeizai.net/articles/photo/966775?pn=2",
+   "pageDate": "2026-12-15T06:45:00+09:00"
   },
   {
    "id": "n_b88bd0816b48",
@@ -3959,6 +3997,26 @@
    "realUrl": "https://topics.smt.docomo.ne.jp/article/netshop_impress/trend/netshop_impress-netshop.impress.co.jp_node_17185"
   },
   {
+   "id": "n_66f862a692d6",
+   "title": "サントリー・西田英一郎社長が明かす休日の過ごし方「社運を賭けた勝負に挑むためにも大事にしていること」",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1vTjVIQlkwbnY3QUhvbUpIV2hQVVlRMVB4Z3lhNkhubV9fSVJ1SE1aa2JHMmhZMjVCelpGdFhUdEZnRU8yeEQ2UGQyOW5ENjNyS1BGOFNtWXd5LXpYb2Vr?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-13T22:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://news.livedoor.com/article/detail/33053064/",
+   "pageDate": "2026-12-14T07:00:00+09:00"
+  },
+  {
    "id": "n_fb8dd034318c",
    "title": "【画像】サントリー・西田英一郎社長が明かす休日の過ごし方「社運を賭けた勝負に挑むためにも大事にしていること」 1/4",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45N1FnTWh3R0tzcTdfYVVmblFjaXhHc0FPczhqMUxvbHJlTWswcDVQV0dkdjIyNkh1RWtlR2t2R0R6NTgyalZRTGZjUE1IZDZPNE1BNWtXanBHYVZmQW1mRTgwaER5QXJtQ0I5S2Z2YWJMNHZNbXE4SHBQdHQ?oc=5",
@@ -3977,26 +4035,6 @@
    ],
    "realUrl": "https://news.livedoor.com/article/image_detail/33053064/?img_id=58233338",
    "pageDate": "2026-12-14T07:00:00+09:00"
-  },
-  {
-   "id": "n_6e93a244dbc2",
-   "title": "サントリー・西田英一郎社長が明かす休日の過ごし方「社運を賭けた勝負に挑むためにも大事にしていること」",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95X0tfQVVEdVNXTzRlNE45dkluc05jSm00M0xSVE5yTUNVSkp2TTJ5ZkYzZGZKOUFTT0VXaW42aTJxVDhyOHF6NmhKSjNWU0E?oc=5",
-   "source": "現代ビジネス",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-12-13T21:08:06+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [
-    "Business"
-   ],
-   "realUrl": "https://gendai.media/articles/-/173951",
-   "pageDate": "2026-12-13T21:00:00+09:00"
   },
   {
    "id": "n_7ccd9efec9d3",
@@ -10609,25 +10647,6 @@
    "topics": [],
    "realUrl": "https://www.chiba-tv.com/plus/detail/2026122289163",
    "pageDate": "2026-12-04T17:51:19+09:00"
-  },
-  {
-   "id": "n_18089ced86bb",
-   "title": "サントリー『BOSS』とポケモンのコラボ第2弾を発表 新商品「ボス 歴戦の微糖」9・1発売",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMWlGRkVmSXpyTWs5TG51Z1pRZGlqazd2ZU1SWlpVWHlSTHdxSTl2N20yWTlScU9oZTBfb2pXeU9ZeFdmUS16UVZIMm5UNjZiVkE?oc=5",
-   "source": "山陽新聞",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-12-04T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": [
-    "Launch",
-    "Ad"
-   ]
   },
   {
    "id": "n_d22cb60f8a5b",
@@ -18227,11 +18246,11 @@
    ]
   },
   {
-   "id": "n_01a6100611e2",
-   "title": "薬膳の考え方をもとに、サントリーが新ジャンルを開拓「薬膳飲料”を打ち立て、市場を育成していきたい」",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCTXJHMkQ0Q0VBLV85TUdCRGdmQXl4d3FMbFBxTnAyMlU4dkdMazdrQ1R0RmtpTGFDNTBKb0dWaWpWZEN2NFByQzVsWkFJX09ibHc?oc=5",
-   "source": "山陽新聞",
-   "query": "GN 広告・CM",
+   "id": "n_37a991e37e0a",
+   "title": "サントリーペプシコ、タイニン省で大型新工場を落成 国内6か所目［日系］",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TUkFYaF9Fb3RObmdXOFdCcFFpSFVDUV9aYVJlNzR3RVVTSjZoMEF5TEw4ZlVKMUgwc3kzYm1mejU2eDhSeURyZldzNzU4dU9tcjB3LUxMbjNHMFA5cTZOWFotcw?oc=5",
+   "source": "VIETJOベトナムニュース",
+   "query": "GN サントリーHD",
    "scope": "suntory",
    "publishedAt": "2026-11-20T08:00:00+00:00",
    "summary": "",
@@ -18244,11 +18263,11 @@
    ]
   },
   {
-   "id": "n_37a991e37e0a",
-   "title": "サントリーペプシコ、タイニン省で大型新工場を落成 国内6か所目［日系］",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TUkFYaF9Fb3RObmdXOFdCcFFpSFVDUV9aYVJlNzR3RVVTSjZoMEF5TEw4ZlVKMUgwc3kzYm1mejU2eDhSeURyZldzNzU4dU9tcjB3LUxMbjNHMFA5cTZOWFotcw?oc=5",
-   "source": "VIETJOベトナムニュース",
-   "query": "GN サントリーHD",
+   "id": "n_01a6100611e2",
+   "title": "薬膳の考え方をもとに、サントリーが新ジャンルを開拓「薬膳飲料”を打ち立て、市場を育成していきたい」",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCTXJHMkQ0Q0VBLV85TUdCRGdmQXl4d3FMbFBxTnAyMlU4dkdMazdrQ1R0RmtpTGFDNTBKb0dWaWpWZEN2NFByQzVsWkFJX09ibHc?oc=5",
+   "source": "山陽新聞",
+   "query": "GN 広告・CM",
    "scope": "suntory",
    "publishedAt": "2026-11-20T08:00:00+00:00",
    "summary": "",
@@ -34136,6 +34155,28 @@
    "rssDate": "2026-12-18T23:20:45+00:00"
   },
   {
+   "id": "n_4aab1ffd3a8e",
+   "title": "サントリー『BOSS』とポケモンのコラボ第2弾を発表 新商品「ボス 歴戦の微糖」9・1発売",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zbjE3cGNlM1lsb0dKVzdCSkhNeEEwSHVMOUNTNS1IWVNsQkRkQlVrb2lLQUdmR0FWLWQwTzVWTUdMRXBCeUduN3M4c1p2YU5IX0JpY3BkYXpIQQ?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-07-29T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ],
+   "realUrl": "https://www.sanyonews.jp/article/1963512?kw=11",
+   "pageDate": "2026-07-29T00:00:00+09:00",
+   "rssDate": "2026-12-20T15:52:58+00:00"
+  },
+  {
    "id": "n_d01d8e26c710",
    "title": "侍ジャパン新監督就任の井口資仁が『サントリードリームマッチ2026』MVP「就任のお祝いをいただいたと思っています」",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93QVlMcFlabVgyOVhKZTliYUlseFc0X2thY180ZDg1aDJxVW16dUNwUlUwYWwxemhhQW1BXzR4aHlibzVMN2xWQ1pvUDE2TkgtSzU5czhyRWtaZThyc2FFa3NLbDNrMHB6RmtPVElXUGR3enAwaE1DNw?oc=5",
@@ -34540,6 +34581,7 @@
   "n_89d99e73fee1",
   "n_8a426a5e6410",
   "n_8b5f0eb614c2",
+  "n_8cdf721658ba",
   "n_8d8a31c23a04",
   "n_8e381ed4a62c",
   "n_8eaaf6f3fd69",
