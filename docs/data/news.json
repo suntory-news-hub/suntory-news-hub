@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-21T19:00:19.357229+00:00",
- "totalCount": 2029,
+ "lastUpdated": "2026-12-21T21:20:16.205938+00:00",
+ "totalCount": 2030,
  "stats": {
-  "fetched": 514,
-  "excluded": 48,
-  "unrelated": 113,
-  "verified": 140,
-  "dateFixed": 4
+  "fetched": 516,
+  "excluded": 47,
+  "unrelated": 114,
+  "verified": 112,
+  "dateFixed": 2
  },
  "articles": [
   {
@@ -200,24 +200,6 @@
    "pageDate": "2026-12-21T19:40:00+09:00"
   },
   {
-   "id": "n_6baef1f26643",
-   "title": "羽田空港第3ターミナル免税店に「THE HOUSE OF SUNTORY」が12月23日オープン",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCazFfSUZwZWNXbWswREFaS2RPcDdlenhUanR2WmFSQURGQl8yS1ZNc3ZldjdVeDJwZTZGcnMtMGlOS2hiSzRVQzNPQ2pjVF9xeWJfel9SMGFYV05vTE92c0R5Z1kxSlg2V3BkTFk4eklUZ3ZtNlE?oc=5",
-   "source": "STRAIGHT PRESS",
-   "query": "GN 飲料",
-   "scope": "suntory",
-   "publishedAt": "2026-12-21T10:19:54+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Other"
-   ],
-   "topics": [],
-   "realUrl": "https://straightpress.jp/company_news/detail?pr=000000363.000067976",
-   "pageDate": "2026-12-21T00:00:00+09:00"
-  },
-  {
    "id": "n_e738900cae11",
    "title": "【津ボート 高麗人参 機能性表示食品 神秘の健康力杯】大田直弥「調整ズレても足的には悪くない」 (スポニチアネックス)",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQemJXVWstYi0zSkxmRFRyZExGTmdnWjNkalZZWmlBWjhlTVMxMkJyYWRxRDl3Y2JzTmp1eXdfc25Wek9PSzJGMXAxUnFEZnE5QUFKcGJTZ1VVZUxMaHBCVEZKdjFKOXhET1ZJMTN3OF94dDhTQzQ3X2U5QlBpa1lpMkFVSWZRS0lDcWMtU0xn?oc=5",
@@ -272,6 +254,27 @@
    ],
    "realUrl": "https://news.dellows.jp/1772183/",
    "pageDate": "2026-12-21T15:30:01+09:00"
+  },
+  {
+   "id": "n_72f167ea984c",
+   "title": "令和ロマンがリスナーの「ほろ苦い思い出」を笑いに変える年末特別番組 コメントゲストには小説家・朝井リョウが登場！『サントリー BOSS Presents 今年最後のコーヒーブレイク』",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12NDB5X1BLeGJqY01nZU5OdHl5OWxhUDZVeUtjTnE1elhTNjZrMTdRYWxPYTBkQXROblRfTmc4dk1hcEFpYkw1MkRFY1liMm8wQXpVX1hlYndHeVFvUGtpNHBOWW5yT0xXY1hwU25JVUZvRE9BbllaR05B?oc=5",
+   "source": "イザ！",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-21T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch",
+    "Ad"
+   ],
+   "realUrl": "https://www.iza.ne.jp/pressrelease/prtimes/OX7SEQKUBVOSRP6DXH3S6HNKTA/",
+   "pageDate": "2026-12-21T17:00:00+09:00"
   },
   {
    "id": "n_feb87164fe13",
@@ -2570,13 +2573,13 @@
    "pageDate": "2026-12-17T11:30:00+09:00"
   },
   {
-   "id": "n_479fe279638e",
+   "id": "n_fb1fe0c3f2c9",
    "title": "【本日みつけたお買い得品】サントリーの強炭酸水×24本が308円引き。ウィルキンソンもセール中！",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TQzN6WjN4ZWxaMXhDS2k5UkJmTjdZajdzY0lMOFMxYldMN0NobnhvN1lBT2ZFUkxuVlZ5YlppX3EySGNlNG9RWl9ibkZVU3pPQlFIMkJKSloxaGkwOWRUNl9adzV5Q2hPcUNXYWRGQ2VqS2hl?oc=5",
-   "source": "PC Watch",
-   "query": "GN サントリー",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGQlhGZi1xMHItTDJDek96U3RCVVk3UXFLSkMzTFktQ3J0VmhMVlZZenp4cFE2UEJMbHhSU3BYclhzektlMGg1ZUIwQU9KSzl1ZXotWV9iZ1FZU1dIYVVF?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "query": "GN 広告・CM",
    "scope": "suntory",
-   "publishedAt": "2026-12-17T01:45:30+00:00",
+   "publishedAt": "2026-12-17T01:56:32+00:00",
    "summary": "",
    "verified": true,
    "related": true,
@@ -2584,8 +2587,8 @@
     "Beverage"
    ],
    "topics": [],
-   "realUrl": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165519.html",
-   "pageDate": "2026-12-17T10:45:30+09:00"
+   "realUrl": "https://www.chiba-tv.com/plus/detail/2026122329563",
+   "pageDate": "2026-12-17T10:56:32+09:00"
   },
   {
    "id": "n_e5bf4b8de5ee",
@@ -2828,6 +2831,24 @@
     "Ad"
    ],
    "realUrl": "https://tver.jp/episodes/eptl8qvnly"
+  },
+  {
+   "id": "n_6d8952f257c4",
+   "title": "NMN ATHLETE、シンガポールの百貨店Metro公式通販で取り扱い開始",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE01WmxTdlRxNUxjRVFHeG80OTNCeVp3QTh5WW1wSHRTVkhwX0lLQzJtSEQ2Yk5iQ3RHcE9tSjRmRDBOc1FfeVJZQmNfM0NLRzJNZE4tc0VQeVg2OXlSay16QTlacXpBZkFONVVMSW56MWl1dw?oc=5",
+   "source": "Infoseek",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-16T13:10:02+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.infoseek.co.jp/article/prtimes_000000006_000100539/",
+   "pageDate": "2026-12-16T22:10:02+09:00"
   },
   {
    "id": "n_4718af0c02ee",
@@ -3202,24 +3223,6 @@
    ],
    "topics": [],
    "realUrl": "https://prtimes.jp/main/html/rd/p/000000053.000035622.html",
-   "pageDate": "2026-12-16T10:00:02+09:00"
-  },
-  {
-   "id": "n_e8af57e07e6e",
-   "title": "NMN ATHLETE、シンガポールの百貨店Metro公式通販で取り扱い開始",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0V1NfVHRSc1ZDcUZCbTE2WVdyWXZJMHFaeHUxbDVhUlR4WHNyeHk0Z1FCMFJETEpPY0FWR2VJUWRQb2pkV0NKcjlKMXE2a0ZIc2tJWXVNaElnU0tOT1VuNkt6aE1HS0wwTXc?oc=5",
-   "source": "PR TIMES",
-   "query": "GN 健康食品市場",
-   "scope": "industry",
-   "publishedAt": "2026-12-16T01:00:02+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://prtimes.jp/main/html/rd/p/000000006.000100539.html",
    "pageDate": "2026-12-16T10:00:02+09:00"
   },
   {
@@ -12132,6 +12135,25 @@
    "pageDate": "2026-12-03T11:00:02+09:00"
   },
   {
+   "id": "n_89f27f70b5d0",
+   "title": "羽田空港第3ターミナル免税店に「THE HOUSE OF SUNTORY」が12月23日オープン",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhR0JFM3N6R29LTHJERTd1emF5LW05a3dSUW1OMHBuWV9fRDVsdDkxYVVyd3RPdDN4bTdrRS04bTBZNDctcVJJRGtjWHBuZFVJNG95alB5Z2llMEN4TmpsMmR3Wk1FVkFVYXp3aW83a0Qwdw?oc=5",
+   "source": "クレアウェブ",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-03T11:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://crea.bunshun.jp/ud/pressrelease/6b28e0347079c8cc0c000004",
+   "pageDate": "2026-12-03T11:00:00+09:00",
+   "rssDate": "2026-12-21T08:16:25+00:00"
+  },
+  {
    "id": "n_052e9a33a42a",
    "title": "健康食品・化粧品の広告「こんな表現どうなの？」～第2弾",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NNkJtS3pEU0tqN0d0Y0lBcVRjVWN6Yk9WSjVNb0c1dTFLMV82SDlSbFV6UTdhamhZTnBjRzV5Z3k2Wm1FYURoTnNVM2NnUHBiWGpsNnRB?oc=5",
@@ -19750,23 +19772,6 @@
    "pageDate": "2026-11-19T19:34:08+09:00"
   },
   {
-   "id": "n_161f899e46da",
-   "title": "サントリーウエルネス情報漏えい",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWNGViVnhVY2J4cUxNZnVoWHA5WUlSU2s3V2VLZENtR0szYm4xTjNXeWV4X29WUkhGT283RzZnTlRFQ1czSHlhOGw5eDFRdjc0UmNTTUhMMGZJRjNSRUM0ZENhNE9xUQ?oc=5",
-   "source": "埼玉新聞",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": [],
-   "realUrl": "https://www.saitama-np.co.jp/articles/224016/postDetail"
-  },
-  {
    "id": "n_e7d7cde994c7",
    "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
@@ -19816,6 +19821,23 @@
     "Wellness"
    ],
    "topics": []
+  },
+  {
+   "id": "n_161f899e46da",
+   "title": "サントリーウエルネス情報漏えい",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWNGViVnhVY2J4cUxNZnVoWHA5WUlSU2s3V2VLZENtR0szYm4xTjNXeWV4X29WUkhGT283RzZnTlRFQ1czSHlhOGw5eDFRdjc0UmNTTUhMMGZJRjNSRUM0ZENhNE9xUQ?oc=5",
+   "source": "埼玉新聞",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": [],
+   "realUrl": "https://www.saitama-np.co.jp/articles/224016/postDetail"
   },
   {
    "id": "n_c69f0b78a33c",
@@ -26435,11 +26457,11 @@
    ]
   },
   {
-   "id": "n_063a4f1a4e74",
+   "id": "n_1771c268eac3",
    "title": "【写真・画像】サントリー、酒類値上げ ウイスキーやワイン | | 全国のニュース",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzVHdwWUNxRm1CaTgxdkR2M2JPV0g1Yi1NMHRIaWdYU1g0c2hRNmo2eEU2eW5xaWpVZGFQYXZmUDQwamxQUjhQLVhLUDNLRzNJSTJlVTZObFBELVI4am9fRnE1bGo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVdE5PdzJZLUtiU3AwbnY5c2g0WHJ0UjdTZ2dVZ2tFU0J1Sm9tR2YxMnBOV0RTT25fOG1rcjVqUUVxWVlTRTJ3QnBNVXFBN1NwNkc1UWNaZzJfU1VLcWc?oc=5",
    "source": "佐賀新聞",
-   "query": "GN 酒類",
+   "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-11-05T18:20:59+09:00",
    "summary": "",
@@ -26451,9 +26473,9 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://www.saga-s.co.jp/articles/gallery/1824251?ph=1",
+   "realUrl": "https://www.saga-s.co.jp/articles/gallery/1824251",
    "pageDate": "2026-11-05T18:20:59+09:00",
-   "rssDate": "2026-12-19T09:04:58+00:00"
+   "rssDate": "2026-12-21T00:50:19+00:00"
   },
   {
    "id": "n_c85c01bd5c24",
