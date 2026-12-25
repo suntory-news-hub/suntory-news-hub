@@ -1,14 +1,52 @@
 {
- "lastUpdated": "2026-12-24T21:20:44.171588+00:00",
- "totalCount": 2170,
+ "lastUpdated": "2026-12-25T01:56:36.793275+00:00",
+ "totalCount": 2172,
  "stats": {
-  "fetched": 591,
-  "excluded": 39,
-  "unrelated": 141,
-  "verified": 116,
+  "fetched": 585,
+  "excluded": 44,
+  "unrelated": 143,
+  "verified": 113,
   "dateFixed": 1
  },
  "articles": [
+  {
+   "id": "n_02ac9f24405e",
+   "title": "フルッタフルッタがREDASを子会社化しプロテイン市場へ本格参入",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzQUdNNlkzOW1GMDFYa1g0bkk3NFU2NHY1RE45WXEwNFBUMWVfaUROVmZZS2s3c0ExLWl5UnNXODNDMVdDTjNlSEc0eGRvc3VjWUFn?oc=5",
+   "source": "ニュースメディアVOIX",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T01:03:36+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://voix.jp/biz/news-analysis/183964/",
+   "pageDate": "2026-12-25T01:03:36+00:00"
+  },
+  {
+   "id": "n_f1bbd7bcc319",
+   "title": "サントリーに不正アクセス 出荷一時停止、最大約13.7万人の情報漏えいか：国内37法人に波及",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1bTltSUt1NUF2ZGVGcTRlcTZfRXVpeXlBM0FQMWl1ZkptUTNmUDhmODNLYm1scUliZjFQZ2Y1U2h0YW42b2xfMk9McGFISUp4UVhGR1JlVXRRbG8xQ2x4enlCY1VKeEM4dk0yM0YzOTUtZw?oc=5",
+   "source": "ITmedia",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T00:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://atmarkit.itmedia.co.jp/ait/articles/2612/25/news039.html",
+   "pageDate": "2026-12-25T09:00:00+09:00"
+  },
   {
    "id": "n_262906476f7e",
    "title": "機能性食品の強化需要が追い風、ヴィーガンビタミンD3サプリメント市場は2035年に向け拡大へ - ニュースと統計",
@@ -1495,24 +1533,6 @@
    "pageDate": "2026-12-21T00:00:00+09:00"
   },
   {
-   "id": "n_b2d0f8ce8869",
-   "title": "＜年末回顧2026＞9 お祭りスタッフにサントリー地域文化賞 歌登への愛 誰にも負けない",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IenBXZXY5V1BFOFAyNDQzbVZ3VVktQUFLc25yWUlfcUViQ0NRdzlCa2JqbW0yaWp1WmoxSENtWlZVQUVVN1VUYkZ2dEZ5Z09jZXMwNmNOS3lBZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-22T20:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Society"
-   ],
-   "topics": [],
-   "realUrl": "https://www.hokkaido-np.co.jp/article/1431843/",
-   "pageDate": "2026-12-23T05:00:00+09:00"
-  },
-  {
    "id": "n_6443dcb1afde",
    "title": "健康食品開発・販売のトーカイ 緑内障治療用組成物で米国特許 ハーブ剤「センシンレン」で",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsOGlJVC1KVHpjX2ZRSFhmaWtoeDAwQ3EwanNRWGJBWFNBSDZDMjR6Q2I2U2RVNXY0VGg5R2ZjZnFNYmRFblB6RGJDWHZySzdVVzBoZXZuNjc1b0hmbUM3ZGhDS29SbHNRcER6TzJRQnhhcXM?oc=5",
@@ -1530,6 +1550,24 @@
     "Research"
    ],
    "realUrl": "https://www.chukei-news.co.jp/news/2026/12/23/OK0002612230401_01/",
+   "pageDate": "2026-12-23T05:00:00+09:00"
+  },
+  {
+   "id": "n_b2d0f8ce8869",
+   "title": "＜年末回顧2026＞9 お祭りスタッフにサントリー地域文化賞 歌登への愛 誰にも負けない",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IenBXZXY5V1BFOFAyNDQzbVZ3VVktQUFLc25yWUlfcUViQ0NRdzlCa2JqbW0yaWp1WmoxSENtWlZVQUVVN1VUYkZ2dEZ5Z09jZXMwNmNOS3lBZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-22T20:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://www.hokkaido-np.co.jp/article/1431843/",
    "pageDate": "2026-12-23T05:00:00+09:00"
   },
   {
@@ -3204,9 +3242,9 @@
    "pageDate": "2026-12-21T06:30:42+09:00"
   },
   {
-   "id": "n_291e24ff339c",
+   "id": "n_6c4d1c384f32",
    "title": "｢\"サイゼ飲み\"の次に来る？｣ サントリー･プロント系のワイン酒場｢ディプント｣が狙うワイン初心者の取り込みの写真一覧",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5LMC1jOWpOdEV1cjlyZm9sV05ZZDRhRjFlTUt3bUxoT1pjYl9KdkdHQkZnQW5wUHc2WDBIRjE3cE9KWXlzWlBpdFhNT3NIdm5BdEUxUzFaT3FseUhBcDVR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4ZENVRTk0ZzAtSmZvekJMRU9pbjE4R1lsVXJMcjViSzZaaXhTQWpRVk9KQzE2UmRabXczMUt4TlNnQWN4YXBLaWF4eFAxdDc0bEJaQVNXUEpaVTluMkhN?oc=5",
    "source": "東洋経済オンライン",
    "query": "GN サントリー",
    "scope": "suntory",
@@ -3218,9 +3256,9 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://toyokeizai.net/articles/photo/967278?pn=12",
+   "realUrl": "https://toyokeizai.net/articles/photo/967278?pn=10",
    "pageDate": "2026-12-21T06:30:00+09:00",
-   "rssDate": "2026-12-24T00:00:00+00:00"
+   "rssDate": "2026-12-24T20:30:00+00:00"
   },
   {
    "id": "n_dcbb5a43be04",
@@ -6115,13 +6153,13 @@
    "pageDate": "2026-12-15T22:46:16+09:00"
   },
   {
-   "id": "n_1b68d99c70e7",
-   "title": "サントリーウエルネス 生命科学研究所 高齢者施設での推し活が高齢者と施設職員の 生きがい に好影響 その可能性を確認 地元Ｊリーグクラブを応援する Be supporters！ 研究成果を公表",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LdDdsWUNIOXNYbU1EbUhJbERScXZlQm1iSEdHbGNudFJYa3lPNWxaUlRSVFNrU0ZtdkQ0RFRsRHY3VVBXbXJia24zVDQzaU9xUlVNV2taS0xTQXZXSG1j?oc=5",
-   "source": "千葉テレビ放送株式会社",
+   "id": "n_33515ff7dbb1",
+   "title": "サントリーウエルネス 生命科学研究所　高齢者施設での推し活が高齢者と施設職員の 生きがい に好影響　その可能性を確認　地元Ｊリーグクラブを応援する Be supporters！ 研究成果を公表",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80WnRoYk1rcDY4MDVjZk5aTldaVlFTTDNocV9NNl9jTnFpU1NOeHNhV3NlekJfM3loWGJUektSb1Q3TFdMQ3A2eTlsOFpiX2h3NmFwRlhsRGQzVy01bkpsNUU0bmY3Um55TmJCb1dkaHk2WVRSdV8tM0VqMlbSAYIBQVVfeXFMTmxwREJ2VVVFVHByT3VHLWhzRFpfUzZza0hSemhCMmI2aGhlTE9SVnB5YVZBbVZIYkctVGNsa2RnbjgxeGZGY0xDVTlacWtJUWI4aTBzQjNhMm41WnZHSm85S0dGTUMzcTB5aFdlRUxnZ3dhaHVLZDl5dGZySGZCMVdQUQ?oc=5",
+   "source": "ｄメニューニュース",
    "query": "GN サントリーウエルネス",
    "scope": "suntory",
-   "publishedAt": "2026-12-15T13:26:42+00:00",
+   "publishedAt": "2026-12-15T13:11:00+00:00",
    "summary": "",
    "verified": true,
    "related": true,
@@ -6132,8 +6170,7 @@
    "topics": [
     "Research"
    ],
-   "realUrl": "https://www.chiba-tv.com/plus/detail/2026122324703",
-   "pageDate": "2026-12-15T22:26:42+09:00"
+   "realUrl": "https://topics.smt.docomo.ne.jp/article/tokyochips/life/tokyochips-66244"
   },
   {
    "id": "n_bf04bf1f4070",
@@ -22392,6 +22429,24 @@
    "realUrl": "https://www.yomiuri.co.jp/economy/20261119-GYT1T00332/"
   },
   {
+   "id": "n_e7d7cde994c7",
+   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
+   "source": "京都新聞デジタル",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": [],
+   "realUrl": "https://www.kyoto-np.co.jp/articles/biz/1829473",
+   "pageDate": "2026-11-19T19:34:20+09:00"
+  },
+  {
    "id": "n_6e26199fbe65",
    "title": "【連載：美をつくる人】サントリーウエルネス 松岡龍雄の場合（FASHIONSNAP）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zY0pMSjFsYk1uTXpIeTBQR0daOVFEUkkxeTBDY1FKcWV6TlNhbG5tU1FwNXVmQk9hSkRCUnpmQ3Buek9TRVdza2h4SlhoU2VGNWw0MFc1ajV4N1BIcFc5cE1jUmFHLXdtenJmdWNHVW5LRDJia0hxcDFLUUJKQnc?oc=5",
@@ -22440,24 +22495,6 @@
     "Wellness"
    ],
    "topics": []
-  },
-  {
-   "id": "n_e7d7cde994c7",
-   "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
-   "source": "京都新聞デジタル",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": [],
-   "realUrl": "https://www.kyoto-np.co.jp/articles/biz/1829473",
-   "pageDate": "2026-11-19T19:34:20+09:00"
   },
   {
    "id": "n_c69f0b78a33c",
