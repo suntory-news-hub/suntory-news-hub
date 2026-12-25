@@ -1,14 +1,190 @@
 {
- "lastUpdated": "2026-12-25T09:21:04.496616+00:00",
- "totalCount": 2200,
+ "lastUpdated": "2026-12-25T16:38:16.144807+00:00",
+ "totalCount": 2215,
  "stats": {
-  "fetched": 600,
+  "fetched": 607,
   "excluded": 44,
-  "unrelated": 136,
-  "verified": 151,
-  "dateFixed": 2
+  "unrelated": 137,
+  "verified": 131,
+  "dateFixed": 1
  },
  "articles": [
+  {
+   "id": "n_82028a875a60",
+   "title": "御年93歳 “生涯現役”、音楽活動75周年の渡辺貞夫が贈る「クリスマスコンサート」2年ぶりのサントリーホール公演をオンエア",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pa3d6b0piUW5EemxZOUc2RDdVUzdMV1JzLXRKV3hOVkVkM2lFUDZkU0lEUVhaZnJCTUlVYl9tNUo2OHdnV2FzcTByY1Y2akg2YW1Idm5KaXZDTnpHUFNaY2RDeGJsdW56X2xEelJjRFA5RldWT0xkdHRrVGJuSWM?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T11:51:39+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://news.yahoo.co.jp/articles/ada90ac7443d8781e41c1ba06bbaf40c0a9efd3b",
+   "pageDate": "2026-12-25T20:51:39+09:00"
+  },
+  {
+   "id": "n_73bf23a4a76f",
+   "title": "【サントリー九州熊本工場、出荷再開】被災教訓生かし復旧期間短縮 設備強化、経験を継承 ＜2026年熊本地震",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fcnE5c3Z4Z3RqTGJrR3ltRHBSNUc5SlZxeHllNXhtb1BRYVZWblZGZ2pncFdaQ0YyTzZuUlJGZkp5enpQWjhBN0s5cVdzdEk?oc=5",
+   "source": "熊本日日新聞社",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T11:30:34+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://kumanichi.com/articles/2073173",
+   "pageDate": "2026-12-25T20:30:34+09:00"
+  },
+  {
+   "id": "n_73060afa9e71",
+   "title": "ビール出荷5カ月ぶり再開 サントリー九州熊本工場 2026年熊本地震",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkbGxGTUJBVFBCXzlSbWIwUjI2aGpXTWR6dmtTbVhVZFRObkZZSExRZVRUZTN0OFFEY3Y0V2pkY056a2pqZUJHSHpEVm9NOGs?oc=5",
+   "source": "熊本日日新聞社",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T11:23:30+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://kumanichi.com/articles/2073172",
+   "pageDate": "2026-12-25T20:23:30+09:00"
+  },
+  {
+   "id": "n_41e2627e9c1d",
+   "title": "[TKUニュース 26.12.25 19:00 ] 熊本地震で被災 サントリー九州熊本工場が出荷を再開",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zcGRIYWRvY2R0RXdmQU9RV05sUlV4eUJOVS12TGZrYUFfdFM3aDdZTkp6LVd6M0diVlBfby1PYktDSFc1M00tbkZoYTkyZ2NDNE1nTlY2SVEwUnU0VUx2ZUlTVQ?oc=5",
+   "source": "TKU テレビ熊本",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T10:53:31+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.tku.co.jp/news/?news_id=20261225-00000005",
+   "pageDate": "2026-12-25T00:00:00+09:00"
+  },
+  {
+   "id": "n_f11e1329a667",
+   "title": "サントリーHD、出荷再開「協力に感謝」＝被災乗り越え、熊本工場(時事通信)",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVlo4Y2dDMklia1F2Umlab2tBSlNZR3lEazN0M3NtdkdIVjAzMG5ubFZpRm5IR19jeGNWYjNhcVdrZ0g5c3NWNE1rQnBQOVQwd0pMS3F3cTA1aGYxS01Kb1VQR1IzRkhOSFlhbkwxVWRsY2pFbXpCcTVVZ0hUdzBJaHFrOGRON0U?oc=5",
+   "source": "Yahoo!ファイナンス",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T10:05:33+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://finance.yahoo.co.jp/news/detail/828c99b371de94c0ab65e46cbdfaa5a6096f138d",
+   "pageDate": "2026-12-25T19:05:33+09:00"
+  },
+  {
+   "id": "n_bc101aaf8d27",
+   "title": "サントリー美術館学芸員／行方敬太郎さん Tokyo Midtown presents The Lifestyle MUSEUM vol.974",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yaW0wc0Z3Q01uQXotYU41WklSdFdubDFtUE5xWVUzNUZmVG9pT2hUSHJPQjhOSDZQUUx2bmhsX19wLUlnUW5NdHU4aEo4czQwS1h0WjhPcUNYZnJSTmlBOFRYQjUtdmtJ?oc=5",
+   "source": "TOKYO FM",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T10:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://www.tfm.co.jp/podcasts/museum/detail.php?id=32371",
+   "pageDate": "2026-12-25T19:00:00+09:00"
+  },
+  {
+   "id": "n_963f246638ae",
+   "title": "熊本地震で被災 サントリー九州熊本工場が出荷を再開",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XamdiMGxXSlhfbWxsLXFRNzFOZUJldHpIQkppLWRvS0szdGhzek9Dck52eGJCWUxod3hWUWNIc1NYQkhGRGV4ZkJpd3hxUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T10:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.fnn.jp/articles/-/1179166",
+   "pageDate": "2026-12-25T19:00:00+09:00"
+  },
+  {
+   "id": "n_826e8687a45d",
+   "title": "黒井達矢が人気に応えて10年ぶりに津で優勝",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB4dWJ4RF9fQk9HamxxOG9nOGREQldSdmZwbmhkZU5iNHJBNDN1REJONS1JbUN6TkRnUjdaXzNtZnRDNU56TkpGaA?oc=5",
+   "source": "競艇マクール",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T09:40:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://sp.macour.jp/news/197844/",
+   "pageDate": "2026-12-25T18:40:00+09:00"
+  },
+  {
+   "id": "n_30bc34b86faa",
+   "title": "DHC、「甘草由来グラブリジン」を1日摂取目安量あたり9mg配合した機能性表示食品「燃焼習慣ダイエット」を発売",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rSlk1a3Q3SlRGWkpJQXZMaERJdlZTbTdQWUhBV3QxVGlrUEozaTF3TzhyVXFmWVhBOWsyWndBeS1jMmxCRlIyRXBueTUzX0gzM1lLUjRqeGFydkFxWEE?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T09:33:17+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.livedoor.com/topics/detail/33156366/",
+   "pageDate": "2026-12-25T18:33:17+09:00"
+  },
   {
    "id": "n_c3cde82fffcd",
    "title": "サントリーＨＤ、出荷再開",
@@ -26,6 +202,26 @@
    "topics": [],
    "realUrl": "https://saga.keizai.biz/gpnews/1780201/",
    "pageDate": "2026-12-25T00:00:00+09:00"
+  },
+  {
+   "id": "n_ffb071ccb230",
+   "title": "サントリーＨＤ、出荷再開「協力に感謝」＝被災乗り越え、熊本工場【時事通信速報】",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM2dBYlVrWFQ2NGtmYl9lWUxJSE0xYmgxdkQ4U2N4OEk0VjlHaVFVLXpXV3dRMnpHMGs3Nl90TDEyUmJ0UDhnQTdDaHA5T0RjQUxF?oc=5",
+   "source": "日本食糧新聞・電子版",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T09:15:06+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://news.nissyoku.co.jp/flash/1345605",
+   "pageDate": "2026-12-25T07:57:59+00:00"
   },
   {
    "id": "n_d626577ed4a6",
@@ -68,25 +264,6 @@
    "pageDate": "2026-12-25T17:52:00+09:00"
   },
   {
-   "id": "n_1290b0c7083a",
-   "title": "ケトンサプリメント市場 ― ケトンエネルギー補給、スポーツ栄養、低炭水化物ライフスタイルの普及が生み出す新たな成長機会",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTFFaTVlUa2pQcnlYNzV2c1VCWW5kMU1nMjEteU5NVks3d2xXVEp0cWZNdWx2RzNaelBiZm4zWmV5b0lUY2RYMkE2cjRuUWRCWFR5Y1V3X0hrSWVMNWNSc1dkVlVFeHlicGtHNHZnX1pwUjlQWXZwcE9TQQ?oc=5",
-   "source": "ニコニコニュース",
-   "query": "GN 健康食品市場",
-   "scope": "industry",
-   "publishedAt": "2026-12-25T08:36:15+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [
-    "Business"
-   ],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20177555?news_ref=watch_20_nw19993762"
-  },
-  {
    "id": "n_0fb45690da5f",
    "title": "ゼリー・グミ市場 ― 新感覚フレーバー、植物由来原料、プレミアム菓子の進化が生み出す新たな成長機会",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vRjFqUFR6S2pTV0dwa2ZYX1N1cEhGc0M3Z0hzM0d1Ymw0YnVzenFhREViWWZUMFhzc1hJaVBQcWFCWDk3WndoVkFVUlhlOEtiWm9naC1fNUszNXhKWGJSSHNTdW9FZ2tSdWhOLWhXZjlXWHpuS3FUZDhMWQ?oc=5",
@@ -124,11 +301,31 @@
    "pageDate": "2026-12-25T08:31:00+09:00"
   },
   {
-   "id": "n_58ed04075058",
-   "title": "サントリーＨＤ、出荷再開（時事通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZN1RLbno4NTh4TDllMURIQWVWcWluaFdVOEFLRVk3ZGtaTUxqVDk0T0l0M2p2Zm5XTUMzYWpNNEsxbDV1UzdWQkFyeU1vOVpkNENnd08zYmIzaXExaEh4MDZuM0VFVXRsOXFZVDR3c25TdGpfaWpkWmZERUFKVHM?oc=5",
+   "id": "n_603704253eee",
+   "title": "ケトンサプリメント市場 ― ケトンエネルギー補給、スポーツ栄養、低炭水化物ライフスタイルの普及が生み出す新たな成長機会",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ad1FNVkpIWFlaRWxKZzJ4Y0RMNHdzdmdsZGZWZVhwUllLdFNtY2c1S1luV1pFWEJxLVFpbkNnU01HTE9mdDBwTjNKelFUd1lpaHNkUWVud2hxZTNBY1l1UnRB?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T08:30:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://news.livedoor.com/pr_topics/detail/33155470/",
+   "pageDate": "2026-12-25T17:30:00+09:00"
+  },
+  {
+   "id": "n_30bcf2e7d991",
+   "title": "サントリーＨＤ、出荷再開 (時事通信)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaFNWTVRnNE1lcE05MUZFX1N1b3loQ1FaZFFueFJELWlOQ1drc0RxVHF0R1NxVUt3aU4wRndfSHlCSVM3RktjTVBsZVk3VFZLMFVpVGxqdFdVTHhZY3hBYWphY3AyRWNadUVGdlBZZnY5bzFGSW5hdDBrQkVJdHBOcHlQTkNyNWdBSzJybVJR?oc=5",
    "source": "Yahoo!ニュース",
-   "query": "GN サントリーHD",
+   "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-12-25T08:07:01+00:00",
    "summary": "",
@@ -138,8 +335,25 @@
     "Corporate"
    ],
    "topics": [],
-   "realUrl": "https://news.yahoo.co.jp/articles/d2867b6295e2cfeb7277458710dbedd9b4cad24d",
+   "realUrl": "https://news.yahoo.co.jp/articles/d2867b6295e2cfeb7277458710dbedd9b4cad24d/images/000",
    "pageDate": "2026-12-25T17:07:01+09:00"
+  },
+  {
+   "id": "n_c6290d2e4b9a",
+   "title": "◎サントリーＨＤ、出荷再開",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xTTM2QUxxUUkwZ2Q0SGNCOGljV0lwTjdGRGh3S1h5M0pOTHFTa1kzTlZfX3lGd2R0N29Gc1IxQlVJVDZlZUYzdDNsMW1XVzFBcnZ2OQ?oc=5",
+   "source": "時事通信ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T08:05:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://sp.m.jiji.com/article/show/3940038"
   },
   {
    "id": "n_4838654e9141",
@@ -160,6 +374,40 @@
    "pageDate": "2026-12-25T17:04:08+09:00"
   },
   {
+   "id": "n_09e0a8d2c7c0",
+   "title": "サントリーＨＤ、出荷再開「協力に感謝」",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaGNjeHlYbFJSbFcyMXlsa0dranduQW1sU3NyRzJnTnJBaGVuRnZhbE1KRG5kMXNuaHZidkNOY2xXM01tNERCdjdTNHJvZU1XS1ZtSWh6UTB3LWt3OTFUMDB3azhiMzB4WHBrNWhFWklDSkVPUGVJd0F5SUVNOTJ2TzJpb3dNOTVrbEFwVnp1S0hnR09GclB5OG1ZMXBJd0N2R0plYTF6Rkhmc2Q0SEtVbFlhWUU0c0tnTXdBTVB2bjlfMG9EYzhJQS12QjlaeGZf0gGAAUFVX3lxTE1SWnIwT3JidFNGMnVVR2loOTJ3ZFRNUnFOTDJqaURkZ3Y5a0J5Zm1Tek5TemY2YjgtMnFGTUdMa3F0eWtBcUlwakpCQnV1bXI5eVZ0c19jcTBTN1BSYngxR21QWm9uZmdrUEZ0aTFRQUExc2xWWVE5djZnXzU2U1dr?oc=5",
+   "source": "ｄメニューニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T08:04:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://topics.smt.docomo.ne.jp/article/jiji/business/jiji-20261225Y394?utm_source=dnews&utm_medium=article&utm_campaign=contentsmatch2"
+  },
+  {
+   "id": "n_9b0d518a90e5",
+   "title": "◎サントリーＨＤ、出荷再開「協力に感謝」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00MjhwbU43Um1KdkhmcGVkdUNsdk52T3IzellmQVJGcjRPYi1BM29GdmdnVTJPT3ZKQzhVbW9VV3RRUU1ZZ1NyaUg3bGNsOG1LV2F3Sw?oc=5",
+   "source": "時事通信ニュース",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T08:04:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://sp.m.jiji.com/article/show/3940217"
+  },
+  {
    "id": "n_7af6ade18657",
    "title": "あさの、生鮮生姜の機能性表示食品「陽だまり生姜」をハローズ全店で販売",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jd3dveElTcTE3ZjFHajF6cm5kLUptVndCTm84RGZnblZpV3FqY18ydDVpMGx5bFBWTi05bUZ5UG5lMEEtRlBqUlR2b3l1ZTgwcEJMTDhKeHJMeFpnOVdEMzNjekpfRGhGQXZ5UG13?oc=5",
@@ -178,10 +426,48 @@
    "pageDate": "2026-12-25T17:01:44+09:00"
   },
   {
-   "id": "n_b8cc6f867ca0",
+   "id": "n_accd5e4f00f6",
+   "title": "あさの、生鮮生姜の機能性表示食品「陽だまり生姜」をハローズ全店で販売 (2026年12月25日掲載)",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41MEpGUVFrWnBxU09sc3padmlheVk0WWV2NGxDMGZVZlZIanpzRFdQQUVzcDVBU011cTl1TFRHYXdfRHRNV1dWNDJ3eElDZkFUOUg4c01jMS1WNmlkcFE?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T08:01:44+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.livedoor.com/topics/detail/33155577/",
+   "pageDate": "2026-12-25T17:01:44+09:00"
+  },
+  {
+   "id": "n_5b079846ed33",
    "title": "サントリーＨＤ、出荷再開「協力に感謝」＝被災乗り越え、熊本工場",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Bc0hwYlRvSlJNaWRnaGR0M1pWaHc0c2k4MG5USko3U0hBTEtMNGZmc2ZBWDR4VXFIcm9GcXg1ckZ4WDNjSWxPUXFTNXV5cjhPOUtwUg?oc=5",
-   "source": "時事通信ニュース",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzaHV2bnlkZ05CaFFqMjBYUXZsTHg3ZWFQcFVSbzZVdzhrUThNS3VIZ0pqdlhNcTUzeXdRSnFtaVZxOUxuUms1alJQUnBRdGRKQ2xpTDE2Tm9HWW84WGN2bG9NR3BudjNUMDhqWlNR?oc=5",
+   "source": "au Webポータル",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T07:56:34+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://article.auone.jp/c32b93ea-c1fb-4e59-8207-9d5e54545ef9",
+   "pageDate": "2026-12-25T16:56:34+09:00"
+  },
+  {
+   "id": "n_c85951b3b253",
+   "title": "サントリーＨＤ、出荷再開「協力に感謝」 被災乗り越え、熊本工場",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Gckp6cmZQMHY4UE9FenN4MUxxTVlGZEEyQlVjcWZ5OVc1ZXp0UUtILUwwMGpuQ2xQUkxrMm4yTXlJUi1Wc01FbzRseWptandVUlNrWUp2NUZQVmxiSDZmRVFRRQ?oc=5",
+   "source": "時事ドットコム",
    "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-12-25T07:56:00+00:00",
@@ -194,7 +480,28 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://sp.m.jiji.com/article/show/3940027"
+   "realUrl": "https://www.jiji.com/jc/article?k=2026122500746&g=eco",
+   "pageDate": "2026-12-25T16:56:00+09:00"
+  },
+  {
+   "id": "n_2f134ab7e136",
+   "title": "画像・写真：サントリーＨＤ、出荷再開「協力に感謝」 被災乗り越え、熊本工場：時事ドットコム",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdmt1RVF5UDUxT20zeXMxQTFuT1dDUEtUanVyVDh3ZGFrU2p1azBKRDljVXR3eGFKMl8zdWllNTBJQXp3TFZKMVV3RzFickxmWXlWdmdQWFhlQ1RsWHpydnpraXo1OFN0NFgwQ1h0LXh3dXpBSXI5OWJMSUd3NXpLQ1NB?oc=5",
+   "source": "時事ドットコム",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T07:56:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://www.jiji.com/jc/article?k=2026122500746&g=eco&p=20261225at45S&rel=pv",
+   "pageDate": "2026-12-25T16:56:00+09:00"
   },
   {
    "id": "n_33b65f5a0d13",
@@ -374,23 +681,6 @@
    "pageDate": "2026-12-25T14:55:53+09:00"
   },
   {
-   "id": "n_44509c4ce317",
-   "title": "フルッタフルッタ、プロテイン・健康食品開発のREDAS株式会社を連結子会社化へ～アサイー×機能性素材でプロテイン・ウェ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yN2FrU2oxSEIxMVRHcGowRG0xODdiTzl2NXd2MTRVbG1rcHAtaTZHMnNTZGRuQ2JuZVNEaW9xZmoyYl9pZVA2c3pSRXNxc0c0R0hzNlNWelNUNFZiUE10M0ZOZWtCWUg4?oc=5",
-   "source": "ニコニコニュース",
-   "query": "GN 健康食品市場",
-   "scope": "industry",
-   "publishedAt": "2026-12-25T05:21:24+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://news.nicovideo.jp/watch/nw20176726?news_ref=20_20"
-  },
-  {
    "id": "n_054be294509c",
    "title": "2026年から2033年にかけて10.4%の成長を見込む健康補助食品の市場動向",
    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nRWo4UVUxdGdLQUVPQmIxVGRBVWtaQWtKVlJhZl85V2JaT0xWcm5haWpXbm9ORTUtNW9KeEo5YWZONy1HSGlRR2R3?oc=5",
@@ -561,6 +851,25 @@
    ],
    "realUrl": "https://voix.jp/biz/news-analysis/183964/",
    "pageDate": "2026-12-25T01:03:36+00:00"
+  },
+  {
+   "id": "n_cf1a0830d55f",
+   "title": "フルッタフルッタ、プロテイン・健康食品開発のREDAS株式会社を連結子会社化へ～アサイー×機能性素材でプロテイン・ウェルネス市場へ本格展開～",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBnbjBXVlBIYm5RUE5xM0dwM2JZZGFZbTd2cXdGb1FTMjBpLVpZQmNSejlQZ3pLN00tOW96M0tPTjZMaVFXLVFITE00TVl3SXhv0gFWQVVfeXFMT3gxa0dXU3JMSVBkbnUwUjVXWUJFbzlULV9yTGFZWUZNZVQ1Nkd4anlweVlqc1dkMmZJQ3lKNnUzTVF1ZExlZnlpS3ZyMFpINkVzMHdhX0E?oc=5",
+   "source": "時事メディカル",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T01:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://medical.jiji.com/prtimes/533051"
   },
   {
    "id": "n_f1bbd7bcc319",
@@ -2897,6 +3206,26 @@
    "pageDate": "2026-12-22T01:19:19+09:00"
   },
   {
+   "id": "n_852d30da94e4",
+   "title": "ハイアット リージェンシー 東京 バー「オードヴィー」 ジャパニーズウイスキー マスタークラス by サントリー｜山崎・響・白州の限定4種を一夜で堪能",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE8yQXBVSG8wSE9tTF9FWTR2YzJJaHR5d0xjYWhNUnNHTG03ZGpISkhPZ3JRWUNNWkljWGg3QmJSZEczN1F4cGc?oc=5",
+   "source": "Dtimes",
+   "query": "GN 酒類",
+   "scope": "suntory",
+   "publishedAt": "2026-12-22T01:10:06+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://dtimes.jp/post-1515081/",
+   "pageDate": "2026-12-22T01:05:31+00:00"
+  },
+  {
    "id": "n_ae9bb3628604",
    "title": "ハローズが全店で陽だまり生姜を販売、高知県産の生鮮品を採用",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90R0FvY2lBaHYyMTFKSzNSYjIwUWY2UUx1c1RXWjU4SGswcUlodUgxX0tVenFPOHYycEZ6elRrazBqUHNSLWRna044WUNNY29wR1pSZ0JCcDZMRHhKVWhJNmhR?oc=5",
@@ -2913,26 +3242,6 @@
    "topics": [],
    "realUrl": "https://news.toremaga.com/gourmet/foods/4422226.html",
    "pageDate": "2026-12-22T01:08:40+09:00"
-  },
-  {
-   "id": "n_b931922166ef",
-   "title": "ハイアット リージェンシー 東京 バー「オードヴィー」 ジャパニーズウイスキー マスタークラス by サントリー｜山崎・響・白州の限定4種を一夜で堪能 (2026年12月22日掲載)",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1obnF0UC1sQ3BOdXQ1OF9odUFtTkNtTEhJLU1td094MEhZUlloVnNPZzloU2F6Vnl0Um1WeDZVNjZaVnVzcU5OUkc4V25pZWNXUlJvX3NkRTI0Nl96eFE?oc=5",
-   "source": "ライブドアニュース",
-   "query": "GN 経営",
-   "scope": "suntory",
-   "publishedAt": "2026-12-22T01:05:31+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://news.livedoor.com/topics/detail/33121675/",
-   "pageDate": "2026-12-22T10:05:31+09:00"
   },
   {
    "id": "n_72f8877eecc5",
@@ -3867,24 +4176,6 @@
    "topics": [],
    "realUrl": "https://www.sponichi.co.jp/gamble/news/2026/12/20/kiji/20261220s00053000265000c.html",
    "pageDate": "2026-12-20T18:00:00+09:00"
-  },
-  {
-   "id": "n_2bcba31ddc04",
-   "title": "御年93歳 “生涯現役”・音楽活動75周年の渡辺貞夫が贈る「クリスマスコンサート」2年ぶりのサントリーホール公演をオンエア",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tMGNoUlF4ZVRMU3dvVHlRbDJYRWFMQmllRmdTdEFjaHVyR3lqcjN6RnlFVjd4Tzl6QVhDbFFGbHYza0hnXzNzLXl5ZjBaT3hrWDdNbU5XZGhLRloxVTk0Zkl2NVRVdHBETzI2SGlKM1ByaDFJXzdsRDBlRlc5TzQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-20T11:50:29+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Society"
-   ],
-   "topics": [],
-   "realUrl": "https://news.yahoo.co.jp/articles/a776b8095e1d0175e86a9bada04ec9368e7a98ac",
-   "pageDate": "2026-12-20T20:50:29+09:00"
   },
   {
    "id": "n_85087e619871",
@@ -38403,6 +38694,7 @@
   "n_4b1f5c758c99",
   "n_4fe8e18a3879",
   "n_500568a0190f",
+  "n_5286a46bdfe5",
   "n_53d41f64f4df",
   "n_542bbe2f5fd4",
   "n_5553b4e7c464",
