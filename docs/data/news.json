@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-28T01:47:03.542039+00:00",
- "totalCount": 2263,
+ "lastUpdated": "2026-12-28T09:19:15.301558+00:00",
+ "totalCount": 2261,
  "stats": {
-  "fetched": 551,
-  "excluded": 55,
-  "unrelated": 117,
-  "verified": 136,
-  "dateFixed": 5
+  "fetched": 0,
+  "excluded": 0,
+  "unrelated": 0,
+  "verified": 0,
+  "dateFixed": 0
  },
  "articles": [
   {
@@ -39520,40 +39520,6 @@
    "realUrl": "https://xtrend.nikkei.com/atcl/contents/18/01410/00003/?P=3",
    "pageDate": "2026-07-02T00:00:00+09:00",
    "rssDate": "2026-12-27T09:23:17+00:00"
-  },
-  {
-   "id": "n_fae01cbeb3bb",
-   "title": "サントリー、健康領域の売上高倍増へ 第一三共ヘルスケア買収効果で | ロイター",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODRuZ2tGMDZzRWJGZkhWczdYenAyaFRhaEZwMTkzQ2tjbzB4QTdrRTNTbjFKeFhlTEJXTDZGSEdyN0F6VHNWVHowbmNQbGhjbkk4a043Rno0YmtiMFFzZjNGdjBRYm80aTZnLS05dXlWWlh6T0tzUG5FRk8zSjJiaFpyR0JlRm9Na3c1UzBpRm5xdw?oc=5",
-   "source": "Reuters",
-   "query": "GN サントリー 健康食品",
-   "scope": "suntory",
-   "publishedAt": "2026-07-01T07:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [
-    "Business"
-   ]
-  },
-  {
-   "id": "n_33590131e108",
-   "title": "サントリー、健康領域の売上高倍増へ 第一三共ヘルスケア買収効果で",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yY1pTS0Ezbm9xMFRjMnRPZm40YWh0QU52bm1yVVBCLUctQVhVdDdBWVp4RVRBcFdtUThjQ1JlMW1WNGNILW81RHNvWnV1ZjdBZ0I5bm1IZjZXVEpqczdDYVNwdmxqdm8?oc=5",
-   "source": "ニューズウィーク日本版",
-   "query": "GN サントリー 健康食品",
-   "scope": "suntory",
-   "publishedAt": "2026-07-01T07:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [
-    "Business"
-   ]
   }
  ],
  "staleIds": [
