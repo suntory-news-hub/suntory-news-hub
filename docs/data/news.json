@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-28T20:04:17.908298+00:00",
- "totalCount": 2287,
+ "lastUpdated": "2026-12-28T21:20:57.680828+00:00",
+ "totalCount": 2288,
  "stats": {
-  "fetched": 541,
-  "excluded": 62,
-  "unrelated": 156,
-  "verified": 156,
-  "dateFixed": 4
+  "fetched": 533,
+  "excluded": 58,
+  "unrelated": 151,
+  "verified": 120,
+  "dateFixed": 5
  },
  "articles": [
   {
@@ -343,6 +343,24 @@
    ],
    "topics": [],
    "realUrl": "https://news.livedoor.com/article/image_detail/33171166/?img_id=58567722",
+   "pageDate": "2026-12-28T10:21:16+09:00"
+  },
+  {
+   "id": "n_dc503ffeae5e",
+   "title": "【画像】あさの「高知県産 陽だまり生姜」｜薬味にも加熱料理にも使える機能性表示食品 4/4",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UMUxGYzhkLWZoODFyTTFDUS14TUM5YW1yQ2JfbmNXZkdtZXhoSjJHUWFPVXlzN1MtYnRtVmZKY0VPTVJvbTVrSlB0YkQwdUdqMEdQMU93OVJlTWRHNDVVSmN2MWNTM0JMai13dlBpbDBScGNqQWNBUXJtYS0?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T01:21:16+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.livedoor.com/article/image_detail/33171166/?img_id=58567724",
    "pageDate": "2026-12-28T10:21:16+09:00"
   },
   {
@@ -2047,10 +2065,10 @@
    "pageDate": "2026-12-25T00:00:00+09:00"
   },
   {
-   "id": "n_833755979e59",
+   "id": "n_99c15ba8b743",
    "title": "サントリーパブリシティサービス 茨木市市民参加型プロジェクト 『つどい、つながる文化の会議』を3年間にわたり推進",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oVW1Gb1BrRUxSZW1tU21lNV9xZG9FY3o5eUQybm5LRkFjX0xTVDU2cXdVSTlMSjFNNS10ZFBNZXZnZlhxMXlmV2h3dEQ3azJDeXVRNTB4ZmRIQQ?oc=5",
-   "source": "北海道新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zaXFxdWRhVEdWMkdKenI0Sjc1MFV2MWFsS2pRTlpGYVFycmhBdjd6TEI2cnh0a1V0bE9CN2xGSVRfaEM1SVJVYThvS3pUY1JCV2RfcWI5ekhkalk?oc=5",
+   "source": "下野新聞社",
    "query": "GN 経営",
    "scope": "suntory",
    "publishedAt": "2026-12-25T02:00:00+00:00",
@@ -2061,7 +2079,7 @@
     "Other"
    ],
    "topics": [],
-   "realUrl": "https://www.hokkaido-np.co.jp/article/1433620/",
+   "realUrl": "https://www.shimotsuke.co.jp/articles/-/1484711",
    "pageDate": "2026-12-25T11:00:00+09:00"
   },
   {
@@ -4301,6 +4319,24 @@
    "pageDate": "2026-12-22T16:06:31+09:00"
   },
   {
+   "id": "n_52ebc884a6dd",
+   "title": "サントリー生ビール、2027年1月からパッケージ刷新",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FSEpDLTJOdFF4Mk5jQ0JjYmtDWHNjazZ0OUllLXlMNTBxM3NvSWVKbFQzc25DNFJUaUZFUk5uTldvQ0h4aWJV?oc=5",
+   "source": "Dellows News",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-22T07:06:31+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://news.dellows.jp/1800195/",
+   "pageDate": "2026-12-22T16:06:31+09:00"
+  },
+  {
    "id": "n_b7b218d31ced",
    "title": "「サントリー生ビール」パッケージリニューアル新発売 (2026年12月22日掲載)",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLem1CYVZDejZiZXNwdHRXOFZ2clloS0htdXBmV1p6Y2lnTExLbGNSVXVoZnBrU2RTZkpSZFRMVEpJV3NqejlwSU50U3h3QVhUTHhOY0hpYkZwaEx0eHhyUEt3?oc=5",
@@ -4318,24 +4354,6 @@
     "Launch"
    ],
    "realUrl": "https://news.livedoor.com/pr_topics/detail/33125820/",
-   "pageDate": "2026-12-22T16:06:31+09:00"
-  },
-  {
-   "id": "n_52ebc884a6dd",
-   "title": "サントリー生ビール、2027年1月からパッケージ刷新",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9FSEpDLTJOdFF4Mk5jQ0JjYmtDWHNjazZ0OUllLXlMNTBxM3NvSWVKbFQzc25DNFJUaUZFUk5uTldvQ0h4aWJV?oc=5",
-   "source": "Dellows News",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-22T07:06:31+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [],
-   "realUrl": "https://news.dellows.jp/1800195/",
    "pageDate": "2026-12-22T16:06:31+09:00"
   },
   {
@@ -6086,26 +6104,6 @@
    "pageDate": "2026-12-19T11:45:02+09:00"
   },
   {
-   "id": "n_065d050a6795",
-   "title": "サントリーウエルネス、新社長に鈴木あき子氏 栗原現社長はHD執行役員に",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PaWphSlJSVzVLUUlOZkNUWHMtZ1NXSHpZdDN4Wk5vcjFfdGZ1NE5tLWdTclVHcGpLbzVCelVxenNRM3dNTGhrN0tjYnhPX3NsSDFqZFVB?oc=5",
-   "source": "日本ネット経済新聞",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-12-19T02:03:41+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness",
-    "Corporate"
-   ],
-   "topics": [
-    "Business"
-   ],
-   "realUrl": "https://netkeizai.com/articles/detail/20977"
-  },
-  {
    "id": "n_e52ac9df7af2",
    "title": "サントリーウエルネス、新社長に鈴木あき子氏 栗原現社長はHD執行役員に (日本ネット経済新聞)",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1FpY2I5ZjRfcTVQTWVXOXF1UldnRXpJLVEtUFYza2tSNTVueU53MWlqRzRUV2pVY0ZZUW9kNzduTEUxNXhEb0xtSGJwX29pTHVqMUwyZXRHOEJQSkU3eUo3aWJlaXpzNmJJVXhJYjVVRzEyMnVHMDZZalowaGtyMWZQc2hHUjhLVmFROEN3?oc=5",
@@ -6125,6 +6123,26 @@
    ],
    "realUrl": "https://news.yahoo.co.jp/articles/bc2a32c95c5bb722a94a45a5ecde53392684fec9/images/000",
    "pageDate": "2026-12-19T11:00:00+09:00"
+  },
+  {
+   "id": "n_0ac5c2ea623d",
+   "title": "サントリーウエルネス、新社長に鈴木あき子氏 栗原現社長はHD執行役員に",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ZlFNX2ZRVXk3R3V3SXRROFAtRG5SYVVaUkNCNXA5bVJBOER4bXYxOW82aUlNSTQ4Rk9ZMXdiZlc2UDJWaWlZZENwNDNneTN1ZUlYWVhFVXI5UjhUYnlvX2V5OTRCSEJyTWIxM0haMjNuR1FTemdQcllORWRLNXfSAYQBQVVfeXFMT2dhaE51VXBFVlRxcXpLUWNHd3lKMTZTZWJXXzlfMWRLeTlyLWZTMUh1SDV0ZzM5RWRiT3lWVVZtSnZaVUtyZl8tQXZPcjJtQWNvNWFkWDhLNzRraUk2QVVTTk1fd3liQ1RwTm1MZHpEUzVaeElNRTRZaDVCVkVXRmFYRFQz?oc=5",
+   "source": "ｄメニューニュース",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-12-19T02:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness",
+    "Corporate"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20977"
   },
   {
    "id": "n_4928b54c33de",
@@ -27319,6 +27337,25 @@
    ]
   },
   {
+   "id": "n_d28952267f32",
+   "title": "サントリーグループ、「GREEN×EXPO 2027」に出展へ。体感型ショーケース「SUNTORY GREEN GO ROUND」を協賛",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40NjBZVWFWc3JmOWh0VDM3QkQwNUlSV1dPWlRIN0dtVmpXVWFSdkQ5ZEZ4a0gwNHdRZFFYdDVMSW1TMnVuS1JFU013bXVGZWFMeDB0cEdB0gFbQVVfeXFMT21Obk5wQU9adlRxWi0xR0xqTElMS01rY3BqVXg4c0hpR29VcHhIRFF3amNURU5NdnVOZXAzLTE2VlVydWp6YTlvU1JOQVEzcC1hSFpFYUNTbkRyNA?oc=5",
+   "source": "ウォーカープラス",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-11-13T07:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.walkerplus.com/article/1455649/",
+   "pageDate": "2026-11-13T07:00:00+09:00",
+   "rssDate": "2026-12-28T04:10:11+00:00"
+  },
+  {
    "id": "n_babac7729373",
    "title": "｢1本4億円超｣のウイスキーも…世界的高騰が続く中､サントリー山崎蒸溜所が語る｢品質と量｣の難しい関係の写真一覧",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE40ZUJqb19WRUlta3VXLW5sd3JjWVJZN0tPUjgzZnFmNUlrc3R0SnItRVh3M1ROaGVQRG4tUURnM1BDSk1WdHIwLTNHUmYtNXhac3htS0RucjNoX1IwS0E?oc=5",
@@ -27468,25 +27505,6 @@
     "Beverage"
    ],
    "topics": []
-  },
-  {
-   "id": "n_ca86bc96d37a",
-   "title": "サントリーグループ、「GREEN×EXPO 2027」に出展へ。体感型ショーケース「SUNTORY GREEN GO ROUND」を協賛",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50aTNaM2w3czJMeTVyczdGN1gySEVCQzVmN2RtZkllV2V5OWM3RUZmb0ZtREtFeVppMENnUEZDNVdxSWsyb2Ezb1MxWU5Hc2lFcVZPYVlWaW9abUk3TzBRcGVNYmxaVHBGRndzd1VB?oc=5",
-   "source": "ウォーカープラス",
-   "query": "GN 飲料",
-   "scope": "suntory",
-   "publishedAt": "2026-11-13T00:00:00+09:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Other"
-   ],
-   "topics": [],
-   "realUrl": "https://www.walkerplus.com/article/1455649/image19109606.html",
-   "pageDate": "2026-11-13T00:00:00+09:00",
-   "rssDate": "2026-12-24T23:29:00+00:00"
   },
   {
    "id": "n_6672017921c6",
@@ -39844,9 +39862,9 @@
    "rssDate": "2026-12-20T01:43:20+00:00"
   },
   {
-   "id": "n_241112cd3d71",
+   "id": "n_644b65342828",
    "title": "サントリー×映画『ちいかわ』第2弾 「C．C．レモン」など人気ドリンクからオリジナルパッケージデザインボトル24種登場",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0FwLTBXT0hNbTNJSEZMU3VlcEZDd0k2M1FmTk1nYjNUVUlqellNc09melpEbUpwaGRJYkw5b0FTSzJSRlN4SWpFOFhzMTNaM2FRaWJJdmNuTlpVYUJ3STczTDRXbTlsVVAwd3NxOWVxYnkxVzhnWFgxOWNTenNEVVJPZWt0Z2Q1bHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXl5RU94aFBLc0hjNnJFYTRRMVpVZFFhTlAzUjRidTgyaEFmd2locjVuQ2ZscmZ1aXd6WFQ5bDFCWFdvN3A3b2xKY0VBTjhSQkdrSlM5eFYwcEg0aFI4Si1OZ3hQT29HN3ZFb19vSjZrZ01TaGJ2bldhUGZIUDBLM1hLR0JqQ3NFNDVtZEtTbGtoWHJFTmVFX0Q1NHI4bkUtUGszbGd0YXB5Qlp3V1hIejhLbHdSTFNwZkE5OEFVcHRiYy12SkQxQ0JQQ2dkQQ?oc=5",
    "source": "山陽新聞",
    "query": "GN サントリー",
    "scope": "suntory",
@@ -39860,9 +39878,9 @@
    "topics": [
     "Launch"
    ],
-   "realUrl": "https://www.sanyonews.jp/article/1959018?rct=movie_animation&kw=%E6%9C%AB%E9%95%B7",
+   "realUrl": "https://www.sanyonews.jp/article/1959018?kw=2024%3Cbr%20/%3E%E2%80%9D%20target=%E2%80%9D_blank%E2%80%9D%3Ehttps://www.sanyonews.jp/ar",
    "pageDate": "2026-07-22T00:00:00+09:00",
-   "rssDate": "2026-12-25T21:20:14+00:00"
+   "rssDate": "2026-12-25T21:27:01+00:00"
   },
   {
    "id": "n_90beb6e6a07e",
@@ -40023,6 +40041,7 @@
   "n_2391327ea744",
   "n_2641a9322552",
   "n_26faab4f3f78",
+  "n_28ae5ee1dcdd",
   "n_296c905f7c91",
   "n_2d81b86db6e5",
   "n_31a3784ab88b",
@@ -40047,6 +40066,7 @@
   "n_4b1f5c758c99",
   "n_4fe8e18a3879",
   "n_500568a0190f",
+  "n_50162ce5130d",
   "n_5286a46bdfe5",
   "n_53d41f64f4df",
   "n_542bbe2f5fd4",
@@ -40143,6 +40163,7 @@
   "n_c598912c9bd1",
   "n_c70c5a5a909d",
   "n_c885ff293577",
+  "n_c8f963bedd29",
   "n_cce2b3b84614",
   "n_cd6f52c13c12",
   "n_ce13b800abfd",
