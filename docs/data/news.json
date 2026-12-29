@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-29T17:18:58.374231+00:00",
+ "lastUpdated": "2026-12-29T21:20:17.011709+00:00",
  "totalCount": 2304,
  "stats": {
-  "fetched": 516,
-  "excluded": 50,
-  "unrelated": 141,
-  "verified": 123,
-  "dateFixed": 2
+  "fetched": 514,
+  "excluded": 49,
+  "unrelated": 139,
+  "verified": 118,
+  "dateFixed": 4
  },
  "articles": [
   {
@@ -27,6 +27,24 @@
     "Ad"
    ],
    "realUrl": "https://t.co/7FyQ5f4ARX"
+  },
+  {
+   "id": "n_fb0041ca8c8c",
+   "title": "【中評価】「レモンでありながら甘味が強くなく ドライ... - サントリー THE DRY グリーンレモン」のクチコミ・評価 - ドライクロイツさん",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Jd3NRdUNtcExGdVFGbzFLS0M3RkNBc1d0b1F0S2FFTTM3bVRpQ0E0VUlHa0ZvYTdvQUFrY1B3aDdhRkEzcFNZQnlmeU1wdzQ?oc=5",
+   "source": "もぐナビ",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-29T13:50:21+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://mognavi.jp/assessment/11436698",
+   "pageDate": "2026-12-29T00:00:00+09:00"
   },
   {
    "id": "n_569e39c8c383",
@@ -3495,24 +3513,6 @@
    "pageDate": "2026-12-23T00:00:00+09:00"
   },
   {
-   "id": "n_05fb97d5ac40",
-   "title": "岡山文化この１年㊦音楽・舞台芸術・映画 岡フィル サントリーホール初演奏",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jR1ZabVJEcWFMTldabzJ1TTFqSE1Ja3BNbHYyNEV0TzRoNklRaEZpd2V5ZmtLR1VpaHVGUUlHZmRYNV83OFFrdFJXeXhnMWlhbXc?oc=5",
-   "source": "山陽新聞",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-23T09:07:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Society"
-   ],
-   "topics": [],
-   "realUrl": "https://www.sanyonews.jp/article/2043305",
-   "pageDate": "2026-12-23T00:00:00+09:00"
-  },
-  {
    "id": "n_db286f6def1e",
    "title": "サントリーHD & 中川政七商店｜物流責任者のキャリアに迫る 物流の仕事は何がおもしろい!?",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ReVZLZWJ4VWRvNWQ3XzhlenJzV25lbTl1dUtNR1l5a0hFd0l3NGpNVS1LM3hzbkttT0lxekhGRU1oTmNkTGV2RHBfYUc0TDJEVVp2TkpuNm1qYUN0WkwxdXVVX3pxZmNaRGpxQ0JrZ1FmU2EtQ2VUT21R?oc=5",
@@ -4001,11 +4001,11 @@
    "pageDate": "2026-12-23T12:00:54+09:00"
   },
   {
-   "id": "n_693d0af01024",
+   "id": "n_a84b2c730b06",
    "title": "〈こだわりのヒミツ〉サントリー「gate」 30代に贈るウイスキー",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RZ01leUZKZ2xyRWhlbDBfYmplTHo4emVxSWZDVE0xMXp3ZS1yTjJTNVg5cW9MZ0ttMWZsT2JuNTdXd2ZveS02TjNEX1p6cGZoTGo2UGNvUWZqYXQ0R2hiRzZsY3FaM2RfOS1Danl3?oc=5",
-   "source": "au Webポータル",
-   "query": "GN 酒類",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GZmdTaElkVlZvR0l3NVBkWFRQeUhJdWMzQXFzcXMxWTFBZ2U0bS15N05RLVd6WENaeldwNjJEcFdISEZaYTZ5VWZrUDZvZ3RTSGdZZlMzMTRDRTNsb244?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "query": "GN 広告・CM",
    "scope": "suntory",
    "publishedAt": "2026-12-23T02:29:15+00:00",
    "summary": "",
@@ -4015,7 +4015,7 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://article.auone.jp/2213761d-5c64-42ba-82be-33d5cc5c43d7",
+   "realUrl": "https://www.chiba-tv.com/plus/detail/2026122349307",
    "pageDate": "2026-12-23T11:29:15+09:00"
   },
   {
@@ -4216,6 +4216,25 @@
    "topics": [],
    "realUrl": "https://news.livedoor.com/article/detail/33128938/",
    "pageDate": "2026-12-23T00:09:06+09:00"
+  },
+  {
+   "id": "n_6710cfa71713",
+   "title": "岡山文化この１年㊦音楽・舞台芸術・映画 岡フィル サントリーホール初演奏",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVFhqN05QWnpkQVQ3Nml0MXQ4dWlkTURrbl9SMlBHeHVyVi0zRVhUeTc5endjTmV4aHAtQURHUDZiVHh6NkdhdUNVZk1Dcndzb29FS0t0VHpWR19BdkNYR2hVTmJHVkFWRXdXeURFdUdZOFZaSzU1cjBjSy1aU3BLcnlOSE12QQ?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-23T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Society"
+   ],
+   "topics": [],
+   "realUrl": "https://www.sanyonews.jp/article/2043305?rct=takahashishi&kw=%E5%9B%B2%E7%A2%81",
+   "pageDate": "2026-12-23T00:00:00+09:00",
+   "rssDate": "2026-12-28T06:22:30+00:00"
   },
   {
    "id": "n_bf02916e3e54",
@@ -5801,9 +5820,9 @@
    "pageDate": "2026-12-21T06:30:42+09:00"
   },
   {
-   "id": "n_0bb45752cd2b",
+   "id": "n_f48ba0d20467",
    "title": "｢\"サイゼ飲み\"の次に来る？｣ サントリー･プロント系のワイン酒場｢ディプント｣が狙うワイン初心者の取り込みの写真一覧",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJTzlleFJVMkhLWHEtUWRVdll0d2c4SEpLelJWb0UtU2h2WFBJSkw1TWdpSXprd1lIdkkyaVUwc2VHeUtaRm5zNEJfd2E3R0RvSkdVSXdDcmkxRkdtckE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40T1l3M3pGcjVHakk1aFhSWlI2MENwZnFzVnAxLW91ZHRnNHhIanNrODUwTl96ck9IWGE3MzRsMm1faC1yUE93N0UyUzhjZndFelVCNThDMVkya1JsLXRr?oc=5",
    "source": "東洋経済オンライン",
    "query": "GN サントリー",
    "scope": "suntory",
@@ -5815,9 +5834,9 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://toyokeizai.net/articles/photo/967278?pn=3",
+   "realUrl": "https://toyokeizai.net/articles/photo/967278?pn=17",
    "pageDate": "2026-12-21T06:30:00+09:00",
-   "rssDate": "2026-12-28T21:00:00+00:00"
+   "rssDate": "2026-12-28T02:00:00+00:00"
   },
   {
    "id": "n_dcbb5a43be04",
@@ -19978,21 +19997,6 @@
    "topics": []
   },
   {
-   "id": "n_0f9ddab0ccad",
-   "title": "金麦とママカリの酢漬け、相性ぴったり サントリーが岡山知事にＰＲ",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YN0ZFWHVudUZIUnlJY2cyVlVONTNleVRhNDAwNE80VTJrX19wUXpITHV6T2VKUHRkTzduV1RKZEljNTNfdGlWd0JxZTl2ZUhJa3l5Z3BBQkc?oc=5",
-   "source": "山陽新聞",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-11-28T10:19:27+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_6e39f7414d5f",
    "title": "ウルドつなぐド：ウルド新加入のブレーメ「毎朝すごくハッピー」サントリー戦快勝",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95bV9nZG5tM0RjWEk4WjlKYzZTTVFabjRUUDVsZ3lhOUEzRklYSjJqdkZMaGlURXo3NUZ1aDVRajAwN09OeXI5REdDTWZiY3N0eXFMRzlNeHFaODBxV0dKSF9JSlVrQ2dQ?oc=5",
@@ -24917,21 +24921,6 @@
    "realUrl": "https://www.yomiuri.co.jp/economy/20261119-GYT1T00332/"
   },
   {
-   "id": "n_430af2b84a68",
-   "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3UEdMOVphZWFTbFh3V2xJbVBrTnR6TU85elY5eDM0X0dsSF9ETXB6S0FnLXlfV3J3dkw2Nlo1RGtITzJqVWJGQW80TFVsTXN3YVlWTjU0aFNkZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "query": "GN サントリー 健康食品",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_e7d7cde994c7",
    "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ｜全国の記事｜京都新聞 ON BUSINESS",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hNUlRWU1PclZpSmticWhDOXQxZkFMOEk4RmFwN0ZNRVlGRmthdlpVd0RteGl4TFVoQjhWeDhQRE9XMEhDbk9hSGZQSEZsRmVwUEItQ29WN1lWWUU?oc=5",
@@ -24954,6 +24943,21 @@
    "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE（共同通信）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVS1PY0t2dHRycFZWRWI0UUFLanNlcVFFanhjWHh3UnFSdnJfaDViMEo1QzFEa3R0S1p1QTRmYzZDNy1zQ0lVM3VuSWhRWGlwSm9GUWlJUTdDRHZ3R2xCSGhzbVJLYk1fN244WVFTeHpPZ2pTVE9icDViZmRtdmM?oc=5",
    "source": "Yahoo!ニュース",
+   "query": "GN サントリー 健康食品",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": []
+  },
+  {
+   "id": "n_430af2b84a68",
+   "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3UEdMOVphZWFTbFh3V2xJbVBrTnR6TU85elY5eDM0X0dsSF9ETXB6S0FnLXlfV3J3dkw2Nlo1RGtITzJqVWJGQW80TFVsTXN3YVlWTjU0aFNkZw?oc=5",
+   "source": "北海道新聞デジタル",
    "query": "GN サントリー 健康食品",
    "scope": "suntory",
    "publishedAt": "2026-11-19T08:00:00+00:00",
@@ -25450,24 +25454,6 @@
    ],
    "topics": [
     "Business"
-   ]
-  },
-  {
-   "id": "n_920e9caa23d8",
-   "title": "炭酸や清涼飲料にパッと「お酒感」をプラス！サントリーのノンアル新商品「ZEROPPA」発表、東京タワーに常設ショップオープン",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56bnFKdjBfckpsYms5cmpvVXQ5UlRaR0pFQjllWGNESmdhQ0NoVmhaVDRNWmRHVHVZRGlaZEZqMDRoUXV1ZldvaXowRmVnUE9tdmZZVlVuMlBPZl9KMm9CSmRxeE16VWpkVS1YQXplRzFhMXZTdVRxWlB4U25EN28?oc=5",
-   "source": "ウォーカープラス",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-11-18T07:46:41+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Beverage",
-    "Alcohol"
-   ],
-   "topics": [
-    "Launch"
    ]
   },
   {
@@ -40268,6 +40254,25 @@
    ]
   },
   {
+   "id": "n_9597957ad7f6",
+   "title": "金麦とママカリの酢漬け、相性ぴったり サントリーが岡山知事にＰＲ",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84bHZvU1pjcXhZbU5OLWliWDNiM0dtVnJzMTJXZDRtX1FiaEZ0MHZTTkgtd3JMUk5KWnc3TWRhQ19DSFNXeWVLZGtSSVBWOVBYQ1BxWEdfZVdUdFNTLWVNQ21BMA?oc=5",
+   "source": "山陽新聞",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-07-10T00:00:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://www.sanyonews.jp/article/1952814?kw=%EF%BC%91",
+   "pageDate": "2026-07-10T00:00:00+09:00",
+   "rssDate": "2026-12-29T09:24:11+00:00"
+  },
+  {
    "id": "n_c3a2c60f847a",
    "title": "【メンズスキンケアVARONが急成長】サントリーウエルネス スキンケア部長 酒巻真琴氏 インタビュー",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOOXVtLWszT2k2aHUyWm80djZJTldWNXA5T1Z2NkdmSUEzWmEzRWoyTjROQmprbXN1Nm51NnYwT0xHbDF0UnYtMHAyQ0M4OFFTazVRUC1IZw?oc=5",
@@ -40469,6 +40474,7 @@
   "n_c70c5a5a909d",
   "n_c885ff293577",
   "n_c8f963bedd29",
+  "n_cc68ebcc91d5",
   "n_cce2b3b84614",
   "n_cd6f52c13c12",
   "n_ce13b800abfd",
