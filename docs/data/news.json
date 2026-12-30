@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2026-12-30T17:03:35.235977+00:00",
+ "lastUpdated": "2026-12-30T21:20:32.867824+00:00",
  "totalCount": 2323,
  "stats": {
-  "fetched": 491,
+  "fetched": 488,
   "excluded": 42,
-  "unrelated": 144,
-  "verified": 130,
-  "dateFixed": 3
+  "unrelated": 146,
+  "verified": 119,
+  "dateFixed": 2
  },
  "articles": [
   {
@@ -251,9 +251,9 @@
    "pageDate": "2026-12-29T22:13:00+00:00"
   },
   {
-   "id": "n_de0e02c93df1",
-   "title": "正官庄、鹿茸で旧正月の贈答需要開拓 子供向けも",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VeVRkZ3R0V3NkbkE5UE1PLUxDVmw0ZFIxOGpnN2hzVVIyUWVmZ21IbXhxWlA2SEM2MjNGRjNRUVZ4UjNoUXlnVDFGY1E4S1p2UExvSllWLTJRcC1od2N0dVR4RnBTaUpPc0RDN0xMM2RLWnVublpualQzSFJJVWs?oc=5",
+   "id": "n_24b094c383ac",
+   "title": "正官庄、鹿茸で旧正月の贈答需要開拓　子供向けも",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblBLNzZWdjJ1VE9GR3hBYTVtUEZMNXZUeVlJTEM4ODhXX2M3cWdySDJ3R0NvZ1RscFozai1yS3ZFMl8zZTJiWmc0dmJBaUd2WTdCOEFlZmsySmdWMGhja1lKdE5OdS0wUWNJT2UyUDE1SjV5V2o5ZEZWclFYUy1kWjk3N3JvdG9UWTA4UGZqZVlTVGfSAZMBQVVfeXFMT25QSzc2VnYydVRPRkd4QWE1bVBGTDV2VHlZSUxDODg4V19jN3Fnckgyd0dDb2dUbHBaM2otckt2RTJfM2UyYlpnNHZiQWlHdlk3QjhBZWZrMkpnVjBoY2tZSnROTnUtMFFjSU9lMlAxNUo1eVdqOWRGVnJRWFMtZFo5Nzdyb3RvVFkwOFBmamVZU1Rn?oc=5",
    "source": "Chosunbiz",
    "query": "GN 健康食品市場",
    "scope": "industry",
@@ -265,7 +265,7 @@
     "Industry"
    ],
    "topics": [],
-   "realUrl": "https://biz.chosun.com/jp/jp-retail/2026/12/30/X2BCUY7UVZEY7OSAY4PV3TWLMU/",
+   "realUrl": "https://biz.chosun.com/jp/jp-retail/2026/12/30/X2BCUY7UVZEY7OSAY4PV3TWLMU/?outputType=amp",
    "pageDate": "2026-12-29T21:00:34+09:00"
   },
   {
@@ -424,25 +424,6 @@
    "pageDate": "2026-12-28T12:00:02+09:00"
   },
   {
-   "id": "n_da7cc1c5bfe7",
-   "title": "「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA B祭 FAN ZONE」選手出演情報ならびに「B祭 FAN ZONE STAGE supported by サントリージン翠（SUI）」ステージイベント内容のお知らせ",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hY1UxaG5DcUgwczliN3dRT3gzRGJJb3o1VlRWcXN1dk12QkpwNTlxaDRUVE9KVVFrOHhZRmlIN29xa3VzRFJ4WGJhSTY2eUtyTWxjR1lzVQ?oc=5",
-   "source": "B.LEAGUE（Bリーグ）",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-29T06:44:36+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Ad"
-   ],
-   "realUrl": "https://www.bleague.jp/news_detail/id=669391"
-  },
-  {
    "id": "n_3ec8755b0b26",
    "title": "SUSURU氏とコラボ！サントリーがラーメン引き立てるノンアル｢珠玉の一杯｣発売",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02WFgzcVpyMVc3YTVLcWVTZHJaNWVnOWp5b21OVklfQ2FMUUN6S19Ob3AxOHBQV1hFanhGa2hJUWJMeF81eFB2VTFGUVdqbWNsNnBJZXpCNzZMbTNmQzZ4VDd3Tm9xNmdOU2pDNzA3RQ?oc=5",
@@ -480,22 +461,6 @@
    "topics": [],
    "realUrl": "https://news.toremaga.com/economy/research/4435014.html",
    "pageDate": "2026-12-29T06:05:30+09:00"
-  },
-  {
-   "id": "n_9129d1e5eab5",
-   "title": "｢\"サイゼ飲み\"の次に来る？｣ サントリー･プロント系のワイン酒場｢ディプント｣が狙うワイン初心者の取り込みの写真一覧",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15TWdKZm1tSWlHejlLemhxUzNoV0M1WXN4ZjlWbHdWMmNmZ3JTb1VGbGZxV1dPbHFMMUo2N1RtYWRjb1dFMHdtSWZlMjlWS1BwV0FGcGJGdlB2WGhRN0E?oc=5",
-   "source": "東洋経済オンライン",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-29T06:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": []
   },
   {
    "id": "n_df209c92f8dd",
@@ -573,6 +538,25 @@
    "topics": [],
    "realUrl": "https://news.toremaga.com/economy/research/4434664.html",
    "pageDate": "2026-12-29T01:05:49+09:00"
+  },
+  {
+   "id": "n_bbe700a2fe06",
+   "title": "「りそなグループ B.LEAGUE ALL-STAR GAME WEEKEND 2027 IN AICHI-NAGOYA B祭 FAN ZONE」選手出演情報ならびに「B祭 FAN ZONE STAGE supported by サントリージン翠（SUI）」ステージイベント内容のお知らせ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUeFZQZTAxT05EN3VZTllVeklaZ3RYdDlDUWVKZlo0NVZ5YW5HMXozTjNiUmF2SEZPQlZiX255cUJMQkc2VG1Ccm9PSXVMTVFSR0hpWnhKS0FXejFKUnFZYXJOak1PaGs?oc=5",
+   "source": "www.bleague.jp",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-28T21:54:31+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://www.bleague.jp/basketlive_news_detail/id%3D12007"
   },
   {
    "id": "n_304601706651",
@@ -815,25 +799,6 @@
    "pageDate": "2026-12-28T00:00:00+09:00"
   },
   {
-   "id": "n_c3b289f59468",
-   "title": "【発売から4カ月で約10万袋を販売！】「VALX ハイブリッドプロテイン」が「通販・ECヒット商品グランプリ2026」健康食品部門にて優秀賞を受賞！",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOUNjejA3b2RRZ05FZTlSVjZqS012eEZrcnVWTFFYakZ2bU9mc2FBSERZOHU0UWo2b1F6X1F2aFJUaE5neUlvRnNKOGtOUDNCVjRlM1NRcmtxRzlwRXQzYWNuRUpfZkRyaTE1S2xwWVpnalFmVzJVX2JmVHJReXVYNw?oc=5",
-   "source": "Excite エキサイト",
-   "query": "GN 健康食品市場",
-   "scope": "industry",
-   "publishedAt": "2026-12-28T03:45:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://www.excite.co.jp/news/article/Prtimes_2026-12-28-24045-696/image/1/"
-  },
-  {
    "id": "n_194d981119f5",
    "title": "プレスリリース：［発売から4カ月で約10万袋を販売！］「VALX ハイブリッドプロテイン」が「通販・ECヒット商品グランプリ2026」健康食品部門にて優秀賞を受賞！（PR TIMES）",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQbzlpZG9hSE5vNV9mWG45Y3FLN1FVWmp2aUJCS1NqZ0F6dkhSNTZJQzVIWGwzc041RFFFcVpUaGRYQ2ZYRjd6NjM4MEhFbDktcXpzN3hTYjFCUmE2RG9VNmVmTU9Rdm4w?oc=5",
@@ -870,6 +835,26 @@
    "topics": [],
    "realUrl": "https://news.dellows.jp/1882059/",
    "pageDate": "2026-12-28T12:00:02+09:00"
+  },
+  {
+   "id": "n_ac506cde7f86",
+   "title": "【発売から4カ月で約10万袋を販売！】「VALX ハイブリッドプロテイン」が「通販・ECヒット商品グランプリ2026」健康食品部門にて優秀賞を受賞！",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wdnY3THc1WklkTXoxS0JJRjA3My1nMHYzYjNRUkVLUzNWRmdTNk9NT3dpekx4S2RfVXk5SFk3M21DdEJoQU80QTJfcXlHS3FZZk1CczZqNml6LUl0NFNUU2tGM2JBX21VMGp4dWdseEc0UQ?oc=5",
+   "source": "Infoseek",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T03:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://news.infoseek.co.jp/article/prtimes_000000696_000024045/",
+   "pageDate": "2026-12-28T12:00:00+09:00"
   },
   {
    "id": "n_eefc594af168",
@@ -946,24 +931,6 @@
    "pageDate": "2026-12-28T10:21:16+09:00"
   },
   {
-   "id": "n_68136ee199a8",
-   "title": "【画像】あさの「高知県産 陽だまり生姜」｜薬味にも加熱料理にも使える機能性表示食品 2/4",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GOU5admlkT2pfN1p3YjQxT3pyVmJpV2lEWFU0Vm9QQU5nQUVaOWxzaVNXb3RyMUJqMGNyVmNDNkZuVU9UY3lKa2ZVel9TaGRSS3dEX3B3TGxEQkxKd2c3R1VGWmNjVWhyZzNrTDFVOGdfQ3JnUl9UUkhvUXc?oc=5",
-   "source": "ライブドアニュース",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-12-28T01:21:16+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://news.livedoor.com/article/image_detail/33171166/?img_id=58567722",
-   "pageDate": "2026-12-28T10:21:16+09:00"
-  },
-  {
    "id": "n_dc503ffeae5e",
    "title": "【画像】あさの「高知県産 陽だまり生姜」｜薬味にも加熱料理にも使える機能性表示食品 4/4",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UMUxGYzhkLWZoODFyTTFDUS14TUM5YW1yQ2JfbmNXZkdtZXhoSjJHUWFPVXlzN1MtYnRtVmZKY0VPTVJvbTVrSlB0YkQwdUdqMEdQMU93OVJlTWRHNDVVSmN2MWNTM0JMai13dlBpbDBScGNqQWNBUXJtYS0?oc=5",
@@ -1014,6 +981,24 @@
     "Industry"
    ],
    "topics": []
+  },
+  {
+   "id": "n_68136ee199a8",
+   "title": "【画像】あさの「高知県産 陽だまり生姜」｜薬味にも加熱料理にも使える機能性表示食品 2/4",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GOU5admlkT2pfN1p3YjQxT3pyVmJpV2lEWFU0Vm9QQU5nQUVaOWxzaVNXb3RyMUJqMGNyVmNDNkZuVU9UY3lKa2ZVel9TaGRSS3dEX3B3TGxEQkxKd2c3R1VGWmNjVWhyZzNrTDFVOGdfQ3JnUl9UUkhvUXc?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T01:21:16+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.livedoor.com/article/image_detail/33171166/?img_id=58567722",
+   "pageDate": "2026-12-28T10:21:16+09:00"
   },
   {
    "id": "n_0300d9708b35",
@@ -1978,6 +1963,24 @@
    "pageDate": "2026-12-25T18:33:17+09:00"
   },
   {
+   "id": "n_c3cde82fffcd",
+   "title": "サントリーＨＤ、出荷再開",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRjlqaUg0bkJLUkthQzZoZ1Z5ZVR4WWxyV2xKSWZvMFRHNENyWkdJZlluOEExbEFFMTNtSGZ2OF9QdGZNYVI2aWxBUlhoYjZC?oc=5",
+   "source": "佐賀経済新聞",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T09:15:25+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://saga.keizai.biz/gpnews/1780201/",
+   "pageDate": "2026-12-25T00:00:00+09:00"
+  },
+  {
    "id": "n_ffb071ccb230",
    "title": "サントリーＨＤ、出荷再開「協力に感謝」＝被災乗り越え、熊本工場【時事通信速報】",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM2dBYlVrWFQ2NGtmYl9lWUxJSE0xYmgxdkQ4U2N4OEk0VjlHaVFVLXpXV3dRMnpHMGs3Nl90TDEyUmJ0UDhnQTdDaHA5T0RjQUxF?oc=5",
@@ -2032,24 +2035,6 @@
    ],
    "realUrl": "https://news.yahoo.co.jp/articles/c600999c0feb4e40552cdddff960633bec24fb4d",
    "pageDate": "2026-12-25T17:56:33+09:00"
-  },
-  {
-   "id": "n_9d53436e7493",
-   "title": "サントリーＨＤ、出荷再開",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByNWpFMUpxZEMzUXo2Q3JkdFBLQXJnTmZiZzRCS3l5V1hIUzdpdDZTcGF4ZGZRdTF2MWpaSFVORXp2eV9UMzVYem9QQ0x1a0xq?oc=5",
-   "source": "飯田経済新聞",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-12-25T08:54:06+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [],
-   "realUrl": "https://iida.keizai.biz/gpnews/1780201/",
-   "pageDate": "2026-12-25T00:00:00+09:00"
   },
   {
    "id": "n_d14488d7ec4d",
@@ -2221,6 +2206,23 @@
    "pageDate": "2026-12-25T17:04:08+09:00"
   },
   {
+   "id": "n_9b0d518a90e5",
+   "title": "◎サントリーＨＤ、出荷再開「協力に感謝」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00MjhwbU43Um1KdkhmcGVkdUNsdk52T3IzellmQVJGcjRPYi1BM29GdmdnVTJPT3ZKQzhVbW9VV3RRUU1ZZ1NyaUg3bGNsOG1LV2F3Sw?oc=5",
+   "source": "時事通信ニュース",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T08:04:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://sp.m.jiji.com/article/show/3940217"
+  },
+  {
    "id": "n_10a93d273e5e",
    "title": "サントリーＨＤ、出荷再開「協力に感謝」",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUlpyME9yYnRTRjJ1VUdpaDkyd2RUTVJxTkwyamlEZGd2OWtCeWZtU3pOU3pmNmI4LTJxRk1HTGtxdHlrQXFJcGpKQkJ1dW1yOXlWdHNfY3EwUzdQUmJ4MUdtUFpvbmZna1BGdGkxUUFBMXNsVllROXY2Z181NlNXa9IBgAFBVV95cUxNUlpyME9yYnRTRjJ1VUdpaDkyd2RUTVJxTkwyamlEZGd2OWtCeWZtU3pOU3pmNmI4LTJxRk1HTGtxdHlrQXFJcGpKQkJ1dW1yOXlWdHNfY3EwUzdQUmJ4MUdtUFpvbmZna1BGdGkxUUFBMXNsVllROXY2Z181NlNXaw?oc=5",
@@ -2237,23 +2239,6 @@
    "topics": [],
    "realUrl": "https://topics.smt.docomo.ne.jp/amp/article/jiji/business/jiji-20261225Y394",
    "pageDate": "2026-12-25T17:04:34+09:00"
-  },
-  {
-   "id": "n_9b0d518a90e5",
-   "title": "◎サントリーＨＤ、出荷再開「協力に感謝」",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00MjhwbU43Um1KdkhmcGVkdUNsdk52T3IzellmQVJGcjRPYi1BM29GdmdnVTJPT3ZKQzhVbW9VV3RRUU1ZZ1NyaUg3bGNsOG1LV2F3Sw?oc=5",
-   "source": "時事通信ニュース",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-12-25T08:04:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [],
-   "realUrl": "https://sp.m.jiji.com/article/show/3940217"
   },
   {
    "id": "n_5df2277d9d5b",
@@ -6235,6 +6220,25 @@
    "topics": [],
    "realUrl": "https://news.yahoo.co.jp/articles/6a03f215c87033fcccb83d48207e850c102dc818?page=2",
    "pageDate": "2026-12-21T06:30:42+09:00"
+  },
+  {
+   "id": "n_0bb45752cd2b",
+   "title": "｢\"サイゼ飲み\"の次に来る？｣ サントリー･プロント系のワイン酒場｢ディプント｣が狙うワイン初心者の取り込みの写真一覧",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJTzlleFJVMkhLWHEtUWRVdll0d2c4SEpLelJWb0UtU2h2WFBJSkw1TWdpSXprd1lIdkkyaVUwc2VHeUtaRm5zNEJfd2E3R0RvSkdVSXdDcmkxRkdtckE?oc=5",
+   "source": "東洋経済オンライン",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-21T06:30:00+09:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://toyokeizai.net/articles/photo/967278?pn=3",
+   "pageDate": "2026-12-21T06:30:00+09:00",
+   "rssDate": "2026-12-29T22:00:00+00:00"
   },
   {
    "id": "n_dcbb5a43be04",
@@ -40712,6 +40716,7 @@
   "n_42a6c08c6ce9",
   "n_45e0468bb168",
   "n_49e2d082726a",
+  "n_4a713b46f6c2",
   "n_4b1f5c758c99",
   "n_4fe8e18a3879",
   "n_500568a0190f",
