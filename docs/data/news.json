@@ -1,14 +1,74 @@
 {
- "lastUpdated": "2026-12-31T17:15:04.897316+00:00",
- "totalCount": 2346,
+ "lastUpdated": "2026-12-31T21:20:59.378282+00:00",
+ "totalCount": 2350,
  "stats": {
-  "fetched": 479,
+  "fetched": 492,
   "excluded": 41,
-  "unrelated": 110,
-  "verified": 129,
-  "dateFixed": 3
+  "unrelated": 131,
+  "verified": 119,
+  "dateFixed": 0
  },
  "articles": [
+  {
+   "id": "n_c538d6c2c761",
+   "title": "地元企業の誇り 沖縄と歩む サントリーフーズ沖縄 田村和英 社長［PR・トップインタビュー］",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rQXk4SGdJcHhRZG1KOWZNQlFVX0EyLUJIMUQwOWRhNFIwMEVsLUFfWTFNZnpfelg0Mmh5UUtWdUpCLVRsSGlGWHJaZnN0X2V0eWxVV0t1WkllcjlCbmc?oc=5",
+   "source": "沖縄タイムス社",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-31T19:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [
+    "Ad",
+    "Business"
+   ],
+   "realUrl": "https://www.okinawatimes.co.jp/articles/-/1998581",
+   "pageDate": "2027-01-01T04:00:00+09:00"
+  },
+  {
+   "id": "n_2ccd1cb17193",
+   "title": "犬用デンタルチュー市場の注目企業10社",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9USzN4QzRBaHdDa3hBb1cwelBwVVdGYXZnLVhSMTFPUGZxOU51ZTBTMi00YnBiQ2xnZDhZM2ZtOXdtTFFScEJMbG1R?oc=5",
+   "source": "pando.life",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T17:01:51+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://pando.life/article/4925668"
+  },
+  {
+   "id": "n_646f714f43a4",
+   "title": "サントリー株式会社九州熊本工場「短期間の復旧でビール生産再開を実現」工場長・岩沢修之氏【トップインタビュー】",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wLVlrVG5QWER6RGxMdUpxQTd1Z2hycVRUY04yVkp5WWlRTFFpSUU0UG42Y29CV1dPWDVUQlVkd3UwRjd1OFlocHA3eU9YTmc?oc=5",
+   "source": "熊本日日新聞社",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-31T15:01:06+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://kumanichi.com/articles/2071758",
+   "pageDate": "2027-01-01T00:01:06+09:00"
+  },
   {
    "id": "n_8b2f6dce6336",
    "title": "補完医療と代替医療の世界企業トップ10",
@@ -124,9 +184,30 @@
    "pageDate": "2026-12-31T15:16:00+09:00"
   },
   {
-   "id": "n_ca258b9da06d",
-   "title": "【画像】サントリー、飲料で数量成長 市場大きく落ち込む中で伸長 新商品が地層のように積み重なって実力発揮 「NOPE」も貢献 3/4 - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40dW5kYlZNWnF2OHEweDlibVJhRmpBZHlRVGtKY3I3aGEwRFZfbWZkRkdsTVc4VkJqLTJ2Q0p0M0dtVUVia3lSc1lvUXdRdGVPMVdabVFvaE5veGVZQ1p3OHB3dFdleTdiVHd4aXl5YlFxMTBUNmhvdEdkNVI?oc=5",
+   "id": "n_8465ca9514ca",
+   "title": "サントリー、飲料で数量成長 市場大きく落ち込む中で伸長 新商品が地層のように積み重なって実力発揮 「NOPE」も貢献",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OMWluNVpPVlNiTkhVWWhXMnFYV2FpR2hndkVZTVg3aTNvY2gxU0JZcWdJZ09sb0FpUlBpSEVTM3MzRDV3TnNncEhCaVpuNUVKQk92MnZuMDU3RTk2Y3lHazI2STRXN0VsbjZFOA?oc=5",
+   "source": "食品新聞 WEB版",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-31T04:09:12+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch",
+    "Business"
+   ],
+   "realUrl": "https://shokuhin.net/162726/2026/12/31/inryou/inryou-inryou/",
+   "pageDate": "2026-12-31T13:09:12+09:00"
+  },
+  {
+   "id": "n_71b2e83b88e3",
+   "title": "【画像】サントリー、飲料で数量成長 市場大きく落ち込む中で伸長 新商品が地層のように積み重なって実力発揮 「NOPE」も貢献 4/4 - ライブドアニュース",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VTkdNT1FYZWpmMnZwc1RHdS1nWVd4YXpTamJPUmtZcWNsT1FuRTVpYXpkTkMtZzhPcm0wWW9JZEQ5SVFtMjFFeUZGMWZwODhiZUlFRHFIZFlLT2RpYjE4UFI1Nk9FNzF6UkZtclNzdHFDc3R0OFpjaWFLdGo?oc=5",
    "source": "ライブドアニュース",
    "query": "GN サントリー",
    "scope": "suntory",
@@ -141,14 +222,14 @@
     "Launch",
     "Business"
    ],
-   "realUrl": "https://news.livedoor.com/article/image_detail/33193443/?img_id=58621277",
+   "realUrl": "https://news.livedoor.com/article/image_detail/33193443/?img_id=58621278",
    "pageDate": "2026-12-31T13:09:12+09:00"
   },
   {
-   "id": "n_8a76a8d7b99c",
-   "title": "すみっコたちも乾杯☆「すみっコぐらし」の限定パケがペプシやC.C.レモンに登場♪【サントリーコラボ】（アニメ！アニメ！）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sejZhb01LRVRabTgwNFNBQW5QVkJsNG5BUkpPMGxRcmkyVlpQTFlQSEZoeDBwbDg4ZFMtNzR1Q1dENFhjaVpnWHJOc1JTdHgwU1lieDJmWDlkLTNCcTFVWEw0eHNOVGJwc1NJNUdFUGw3dWNQYkNXaC1DYmFFN2c?oc=5",
-   "source": "Yahoo!ニュース",
+   "id": "n_f9523380c4e6",
+   "title": "すみっコたちも乾杯☆「すみっコぐらし」の限定パケがペプシやC.C.レモンに登場♪【サントリーコラボ】",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxeFlTWFZQcHMyTS1NYXcxZWMtb1EzWjlDQnVaaHEyVnNhNlV0eUYxX0c2cFpTdjBHTUpmTGoxNXdqaVJoNWx4aEN1aFZFU2VoME1iOVAxdHdPcENoM3JZVVhn?oc=5",
+   "source": "アニメ！アニメ！",
    "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-12-31T03:30:02+00:00",
@@ -162,7 +243,7 @@
     "Launch",
     "Ad"
    ],
-   "realUrl": "https://news.yahoo.co.jp/articles/0f2dd54d014016b7371bb7e8bd8fb0a634e1d9fa",
+   "realUrl": "https://animeanime.jp/article/2026/12/31/106091.html",
    "pageDate": "2026-12-31T12:30:02+09:00"
   },
   {
@@ -262,27 +343,6 @@
    ],
    "realUrl": "https://news.nissyoku.co.jp/foodsnews/261201-10-01",
    "pageDate": "2026-12-30T22:51:00+00:00"
-  },
-  {
-   "id": "n_1cbf5a52157a",
-   "title": "サントリー、飲料で数量成長 市場大きく落ち込む中で伸長 新商品が地層のように積み重なって実力発揮 「NOPE」も貢献",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05alp3UGpLSGVJQTkzMWRUdHltWFA1b0RMUzFKejBqWGJ4X0pDYV9oM0kxSDUtYTdNRnY0S3o1LThPczlNd2RhVFMtOVN0d01jZTJybHZhUGhKSWdUczl1Y2JENUhCUmI0NnBtejlNOWdKbVg1dDBSc21pNGRiN00?oc=5",
-   "source": "Yahoo!ニュース",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-30T22:50:37+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": [
-    "Launch",
-    "Business"
-   ],
-   "realUrl": "https://news.yahoo.co.jp/articles/33c079dc32dbdb1dbe41c58b6d57c2ebc3b219e9",
-   "pageDate": "2026-12-31T07:02:29+09:00"
   },
   {
    "id": "n_96163c9496b3",
@@ -581,6 +641,26 @@
    "topics": [],
    "realUrl": "https://biz.chosun.com/jp/jp-retail/2026/12/30/X2BCUY7UVZEY7OSAY4PV3TWLMU/?outputType=amp",
    "pageDate": "2026-12-29T21:00:34+09:00"
+  },
+  {
+   "id": "n_b6dff30b91a7",
+   "title": "サントリー、ビール党向けRTD『THE DRY』発売へ 強炭酸×キレで「刺激による切り替え」需要に応える",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IYzZ6bzF5NGVtYlhVOFpNNXlxcWhocVV2Y0xOX0FBczdZS01uc2hOQ0tzM0NEWEhTd3A2Y3RSVW5tS1ZHVUJodlM2SlRSZ2dhQndDb3FwbGQ0andSclZ5T2FIakRVM00?oc=5",
+   "source": "山陽新聞",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-29T19:28:22+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage",
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://www.sanyonews.jp/photo/detail?article_id=1994120"
   },
   {
    "id": "n_050804e463c7",
@@ -40456,21 +40536,6 @@
    ]
   },
   {
-   "id": "n_0c8ed3baa17c",
-   "title": "「よう頑張っとるやん」おじいちゃん・おばあちゃんのエールがポスターに サントリーウエルネス・Jリーグ「敬老の日」企画",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yakhKWTJSVXBva1lzZW8zYl9Mb1lmbjVTblJfTlRjd1lnWXNtZ3J6N0FCU1NremhaRlRDT0ZST3VwNVhUODN6WWw5RVFBbTR2VmM2Nkw0ZUpSd05hOVQ0?oc=5",
-   "source": "AdverTimes.（アドタイ） by 宣伝会議",
-   "query": "GN サントリー 健康食品",
-   "scope": "suntory",
-   "publishedAt": "2026-09-15T07:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_834a812d08e7",
    "title": "ひざ関節の動きと肌の乾燥に着目した機能性表示食品「ひざ肌Ｗ(ダブル) コラーゲン＆セラミド」新発売",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GcTRVZHRjaDUtQU1vQlpuNWYwTTEwcFUwUHA2X3BwSTM5ZGhhQlJ4NnlRaXpEbDB6LWF2OWU0dTAzTFFRNVRNbjZDMHFyVUwwckdrMHN6YWZoaGl3Zi1MX203Y2JncDZaelNB?oc=5",
@@ -40489,6 +40554,21 @@
    ],
    "realUrl": "https://prtimes.com/main/html/rd/p/000001610.000042435.html",
    "pageDate": "2026-09-15T10:24:52+09:00"
+  },
+  {
+   "id": "n_0c8ed3baa17c",
+   "title": "「よう頑張っとるやん」おじいちゃん・おばあちゃんのエールがポスターに サントリーウエルネス・Jリーグ「敬老の日」企画",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yakhKWTJSVXBva1lzZW8zYl9Mb1lmbjVTblJfTlRjd1lnWXNtZ3J6N0FCU1NremhaRlRDT0ZST3VwNVhUODN6WWw5RVFBbTR2VmM2Nkw0ZUpSd05hOVQ0?oc=5",
+   "source": "AdverTimes.（アドタイ） by 宣伝会議",
+   "query": "GN サントリー 健康食品",
+   "scope": "suntory",
+   "publishedAt": "2026-09-15T07:00:00+00:00",
+   "summary": "",
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": []
   },
   {
    "id": "n_1248c72135dc",
