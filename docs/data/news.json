@@ -1,14 +1,34 @@
 {
- "lastUpdated": "2027-01-01T02:15:50.000905+00:00",
- "totalCount": 2353,
+ "lastUpdated": "2027-01-01T09:21:36.662610+00:00",
+ "totalCount": 2369,
  "stats": {
-  "fetched": 496,
-  "excluded": 41,
-  "unrelated": 135,
-  "verified": 119,
-  "dateFixed": 5
+  "fetched": 477,
+  "excluded": 39,
+  "unrelated": 144,
+  "verified": 136,
+  "dateFixed": 2
  },
  "articles": [
+  {
+   "id": "n_e7e667b77717",
+   "title": "サントリー、アレックス・マストネン氏がデザインした「ボウモア 20年 CAPTIVO OAK VOYAGE」を限定発売",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10Z2FMWFdGckhoSDIydDBSaGFteFhncWxFWXhfVlhnWEdoalJUczBRd2xCNEtWWE82WnFzdnEtN212bVhtZzVTSHNuQnZMRnZJckpWQXp2cVhUQTlTN0RZ?oc=5",
+   "source": "千葉テレビ放送株式会社",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2027-01-01T07:11:24+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://www.chiba-tv.com/plus/detail/2027012375750",
+   "pageDate": "2027-01-01T16:11:24+09:00"
+  },
   {
    "id": "n_4e4914e85ae5",
    "title": "サントリー「－196（イチキューロク）無糖〈白桃ダブル〉」限定発売。みずみずしい果実感とすっきりした後味",
@@ -30,6 +50,59 @@
    "pageDate": "2027-01-01T11:00:00+09:00"
   },
   {
+   "id": "n_25fa1c0d9bf5",
+   "title": "〈企業公式X中の人の視点 GMOサインの馬が考える⑨〉 属人性は本当に弱みなのか──「属人化」と混同してはいけない理由",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tek1xdnRpU0UwUVR2Y3V1YTlpYkJUT1JBcXducVNJVU5CYUt1ZEVNM0xBUXlsSllqTDNtWkUycG4xYUJndm8tUGh5ZjNpeTJPMXBJSDQ5d0pWbk9vVTNn?oc=5",
+   "source": "通販新聞社",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T23:57:43+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://www.tsuhanshimbun.com/products/detail/8705"
+  },
+  {
+   "id": "n_37c7e6eaa9e2",
+   "title": "3rdがTikTokでの販売好調、再現性の高い運用モデル確立",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WbmhnYTlGWkJ5MzktTDIxTVIwUWEzWHNKem1mVkJ6MzAzcDJSRzhydUJnaDhsalU1ajU2MmZBNjlJUW5QT1JkWFk2TlJZalpDTHU1UE83b2JPRGVvZW40?oc=5",
+   "source": "通販新聞社",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T23:48:23+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://www.tsuhanshimbun.com/products/detail/8695"
+  },
+  {
+   "id": "n_bff48c043e8a",
+   "title": "日本の糖尿病食品市場見通し2026",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZOGtKbHNRVEZHQUV6c2dQYmpHS1lINFl5TGxMbnJlcVpvMEh6TTJXbERmM1Z6T2FiZ0UydUJJVHZ5OGdHVjVzLU1B?oc=5",
+   "source": "pando.life",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T23:02:54+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://pando.life/article/4925962"
+  },
+  {
    "id": "n_c538d6c2c761",
    "title": "地元企業の誇り 沖縄と歩む サントリーフーズ沖縄 田村和英 社長［PR・トップインタビュー］",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1rQXk4SGdJcHhRZG1KOWZNQlFVX0EyLUJIMUQwOWRhNFIwMEVsLUFfWTFNZnpfelg0Mmh5UUtWdUpCLVRsSGlGWHJaZnN0X2V0eWxVV0t1WkllcjlCbmc?oc=5",
@@ -48,6 +121,27 @@
     "Business"
    ],
    "realUrl": "https://www.okinawatimes.co.jp/articles/-/1998581",
+   "pageDate": "2027-01-01T04:00:00+09:00"
+  },
+  {
+   "id": "n_d4fc27b2dd2c",
+   "title": "機能性食品 卵で取得目指す 沖縄鶏卵販売 東風平朝海 社長［PR・トップインタビュー］",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jbWR5N1hwalBWd2xQVXFkbDRRdTNPZDk3WXh6ak1MaXJQUUlOWnp2LVpDcmRMNFF4ZElEX0Z3QTFnb0Vmdml3VWZJckRxSjM2d3Y5VHlVZUhHR01pbUE?oc=5",
+   "source": "沖縄タイムス社",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T19:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad",
+    "Business"
+   ],
+   "realUrl": "https://www.okinawatimes.co.jp/articles/-/1998360",
    "pageDate": "2027-01-01T04:00:00+09:00"
   },
   {
@@ -126,24 +220,24 @@
    "realUrl": "https://pando.life/article/4925397"
   },
   {
-   "id": "n_702331889159",
-   "title": "サントリー「THE PEEL無糖〈ほろにがレモン〉」リニューアル。さらに「THE PEEL〈コク旨レモン〉」登場 (グルメ Watch)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQnhUWDlHRjR4ZU1ZV0RjelVXeV85LVFObnhKajFHbnBMYUZrTzBETFgyMVFPUzlaT2ZEV0xRYzFXMUVnM3JUajNOR1RFZER3bkM3LWZtZmpiT0tpUFVOMXNJWjhBZmVQajNoSmZwb000ZEY1czZvY0FhWjBHTlhfMWxwbVpIckd1N3FRZmhB?oc=5",
-   "source": "Yahoo!ニュース",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-31T08:34:48+00:00",
+   "id": "n_c4cfd1abac1e",
+   "title": "１２０年の信頼を礎に未来を拓く アピ株式会社 代表取締役社長 野々垣孝彦氏",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aeGpZMW9oZ3JSQ3FYakFQcDBxbnRDUVRHVi16NzNEOWVPWUtZdkdWRlNlVHNFSzZ4aDhSNUF2clZPWXIzSEFUVlN3c1M3bzFsU0JQX01B?oc=5",
+   "source": "岐阜新聞デジタル",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T11:26:00+00:00",
    "summary": "",
    "verified": true,
-   "related": true,
+   "related": false,
    "segments": [
-    "Other"
+    "Industry"
    ],
    "topics": [
-    "Launch"
+    "Business"
    ],
-   "realUrl": "https://news.yahoo.co.jp/articles/053d14783b4cd43b72fcbd83b2b6b672a7b64562/images/000",
-   "pageDate": "2026-12-31T17:00:00+09:00"
+   "realUrl": "https://www.gifu-np.co.jp/articles/-/825963",
+   "pageDate": "2026-12-31T20:26:00+09:00"
   },
   {
    "id": "n_e3b5e7f9ea9b",
@@ -166,6 +260,26 @@
    "pageDate": "2026-12-31T08:34:14+09:00"
   },
   {
+   "id": "n_fd530e2410cc",
+   "title": "サントリー「THE PEEL無糖〈ほろにがレモン〉」リニューアル。さらに「THE PEEL〈コク旨レモン〉」登場",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RamtRLUV5TlAzcGlBUDFfbldsNUF3T2JnMmhlYXRWMEtUdEdCY21xLXdYQ0xNTW1LeklwdEpaTkVBMFEtWVFvejNXTEV1akt2U3ZSc3lXeVdWX01Id0IxZ2VnOWh1cFV2bHc?oc=5",
+   "source": "グルメ Watch",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-31T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://gourmet.watch.impress.co.jp/docs/news/2167287.html",
+   "pageDate": "2026-12-31T17:00:00+09:00"
+  },
+  {
    "id": "n_b07a445829ce",
    "title": "機能性表示食品、26年度受理は復調傾向（健康産業新聞）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXSXNubXpfaTY4NHctM1liWUlHX0hORmZrbThFX0xUaGNwMVdSdGhZRDVHc09rVGgtVk5pcENXWlNLVUVJVVB5RWVkRlJOdTBQRDNjS3p6a1dsSTlEVDFKTkFzaEpNSXpFcTUzdlhhSUxpNGhkTlVVbll0UTlyVkU?oc=5",
@@ -182,6 +296,26 @@
    "topics": [],
    "realUrl": "https://news.yahoo.co.jp/articles/90126f898e28a6d3c76bde8b222ca1c0b8a9b578",
    "pageDate": "2026-12-31T16:45:00+09:00"
+  },
+  {
+   "id": "n_e21672c488c2",
+   "title": "薬機法・景表法違反の恐れがある広告表現、記事LP配信で多数確認 REGAL CORE調査",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wd1FLS0ZlLXFzZXNIUGk0bEd5QzJzWmdsc2M2REdCdEJiallwOHlWc01hemt0cHpBY1VxbTZtOE9Sa0E4aVJmaFAwNmhxbXZaaTBHODBsWTBlVXRmVmw0dDVHVjVRekhxeGc?oc=5",
+   "source": "Media Innovation",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-31T07:15:03+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://media-innovation.jp/article/2026/12/31/144348.html",
+   "pageDate": "2026-12-31T16:15:03+09:00"
   },
   {
    "id": "n_221421f26e53",
@@ -202,27 +336,6 @@
    ],
    "realUrl": "https://news.yahoo.co.jp/articles/6e5db0dd708e2cd51ed427ad437a4cfe2a2f96de",
    "pageDate": "2026-12-31T15:16:00+09:00"
-  },
-  {
-   "id": "n_8465ca9514ca",
-   "title": "サントリー、飲料で数量成長 市場大きく落ち込む中で伸長 新商品が地層のように積み重なって実力発揮 「NOPE」も貢献",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OMWluNVpPVlNiTkhVWWhXMnFYV2FpR2hndkVZTVg3aTNvY2gxU0JZcWdJZ09sb0FpUlBpSEVTM3MzRDV3TnNncEhCaVpuNUVKQk92MnZuMDU3RTk2Y3lHazI2STRXN0VsbjZFOA?oc=5",
-   "source": "食品新聞 WEB版",
-   "query": "GN サントリー",
-   "scope": "suntory",
-   "publishedAt": "2026-12-31T04:09:12+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Beverage"
-   ],
-   "topics": [
-    "Launch",
-    "Business"
-   ],
-   "realUrl": "https://shokuhin.net/162726/2026/12/31/inryou/inryou-inryou/",
-   "pageDate": "2026-12-31T13:09:12+09:00"
   },
   {
    "id": "n_229e90febf0e",
@@ -325,6 +438,27 @@
    "pageDate": "2026-12-31T01:45:00+09:00"
   },
   {
+   "id": "n_48605d98b2a3",
+   "title": "サントリー、飲料で数量成長 市場大きく落ち込む中で伸長 新商品が地層のように積み重なって実力発揮 「NOPE」も貢献",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTBiSDBHbEpVVm4wQlBsekxLSThXLTJabnRFUk9QWE9hVlpMNUxLS1E2MU9YcThicTRNbVVicmh1eFVoUjRnbXdCVWYtbjVRT0t0d21XaEpFdHlORF9YM2pfekJ6OWlzdmpIbnZ2MkJJQ0NhVjliazRaZHFFcmJCdmI0azlCbTA4Y09JTDhB?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリー",
+   "scope": "suntory",
+   "publishedAt": "2026-12-30T23:46:26+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch",
+    "Business"
+   ],
+   "realUrl": "https://news.yahoo.co.jp/articles/33c079dc32dbdb1dbe41c58b6d57c2ebc3b219e9/images/000",
+   "pageDate": "2026-12-31T07:02:29+09:00"
+  },
+  {
    "id": "n_074ac3723b58",
    "title": "サントリー 春の ＜いちご＞ チューハイ（サントリー）2027年1月19日発売",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XbUwtSzJlcWNPWHpGMnBLSUZBR2xyUlZYU2g1MXhXN0paaWZpOHVreXBBYWZKMTd0WHVOMFpGek1lWG1sd0dTOC1HQTVlSm1jelZTcFl2bTduLUVvbEdr?oc=5",
@@ -363,6 +497,26 @@
    ],
    "realUrl": "https://news.nissyoku.co.jp/foodsnews/261201-10-01",
    "pageDate": "2026-12-30T22:51:00+00:00"
+  },
+  {
+   "id": "n_c7feb94567c2",
+   "title": "世界20億人市場、イスラム教の「ハラル」が国際貿易で重要に…日本企業が相次ぎ認証取得に動く理由",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91bW9kT2pLVHVoR1Y5ZDQwM0lWcGtTRXFuZ2RFclR4Qk9FRHIyU1VGMUVxSmJHMVpMdjVtXy16ZE9mN0w3WFpMdXRqRWFad29oR2RldjIwaXBPcEg2R2tv?oc=5",
+   "source": "JBpress",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-30T21:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://jbpress.ismedia.jp/articles/-/98779?page=2",
+   "pageDate": "2026-12-31T06:00:00+09:00"
   },
   {
    "id": "n_96163c9496b3",
@@ -973,6 +1127,23 @@
    "pageDate": "2026-12-29T01:05:49+09:00"
   },
   {
+   "id": "n_a075ed0ad5e8",
+   "title": "台湾・杏國新薬が三本柱の事業転換に着手 魚由来細胞外小胞「FECV-01」を二本立てで商業化へ",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95dHV0VVFCQ3cwcUZnU09YY3BGZ1p0SERYRWVNbWw2VUpGcUJRaDM2X2tsNXRiQzJWb3FrbThWYkFjQmhpdFUwaWNKSG1DWFV4OTZ4Vm5Cc2twM3VOVHJVT3g3WHJ3SVBZRG9GVGxyT0t1bWpK?oc=5",
+   "source": "BigGo ファイナンス",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T18:15:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://finance.biggo.jp/news/dc76e383-dc13-48bc-a0d2-4bd897812a84"
+  },
+  {
    "id": "n_304601706651",
    "title": "【バレー】サントリー・髙橋塁、京都のホテルで「1日サービスコーディネーター」に就任 2027年2月に宿泊者限定イベント",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YcE1nRm83cW42VzVwQU91VkxqZFJPRV9sM0EtYkVVaUpqazBMeWpqQ2pyLTh1VlJUZHBjdE02Mmwya1JONHJYMUJGZWNvd19NaDE2QzRLR3RFWERCNjZOdngwY3gtYmxQZ1RYaHRmdzJOWWIwVUI4cWpmdGJ5UU0?oc=5",
@@ -994,6 +1165,26 @@
    "pageDate": "2026-12-29T01:14:26+09:00"
   },
   {
+   "id": "n_4e4f843f7ece",
+   "title": "グリッドマン ユニバース × サントリー自販機 ラベル缶発売中!",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGhYVzlSMkZCUjJmMUZ1NGdKemZhbExEa05sYlE1aG91N2s4QTFRaTZ4NVhzSGNMMENfTkthQnRIUTVkT3NVSl9nbHJ3WVMzdzRrOUNsRHpJS1p1clhlcEtNbnVVOXFRRXJWb3JzejlnZkhvbGlCWl9VcjNFSEw5V3FIUzJma1d3TlE?oc=5",
+   "source": "コラボカフェ",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-12-28T15:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Beverage"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://collabo-cafe.com/events/collabo/gridman-universe-taglive-suntory-can-2026/",
+   "pageDate": "2027-01-01T02:23:43+00:00"
+  },
+  {
    "id": "n_628e9d1a17e5",
    "title": "【画像】「機能性表示食品」とトクホはどう違う？知っておきたい“表示の見方” 2/2",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1peVBKenVkLVk1OEhIX0RvMXNsZVdGMF81RVczQkNBdmMwenlkeVNEVFJFN0xySWZTUklTSDBNNWYyY05iT0tYR3RqQzFzU0d0NGVrQ1JkMVZOSU1UR0c2d3pjRzFhSUItN2VZcXJtMk9YMDJlcWI1Uk9URmU?oc=5",
@@ -1010,6 +1201,24 @@
    "topics": [],
    "realUrl": "https://news.livedoor.com/article/image_detail/33176367/?img_id=58399338",
    "pageDate": "2026-12-28T10:45:25+09:00"
+  },
+  {
+   "id": "n_7270d23f190d",
+   "title": "燕チャンネル、「アユミル premium」を約10分で1,500点以上販売",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaenpCQ3JUUWg3ZUxKVlphYmt2R3R3X0dnTjV6NFBYTEc4UGhzRnFVTGpRN2czOUQ0YTQ5QklNZHB2Ti1kMzZZ?oc=5",
+   "source": "Dellows News",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T11:40:32+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad"
+   ]
   },
   {
    "id": "n_b6dbb42a75e9",
@@ -1123,6 +1332,25 @@
    "topics": []
   },
   {
+   "id": "n_1663b6ca7074",
+   "title": "【杏國 FY2026 Q4 決算説明会】利益転換を目指す！健康食品の売上比率が5割超え、魚由来細胞外小胞の凍結乾燥原料を2027年Q1に投入へ",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERVJPTHRkNUQzMHVsU3cxU0V1bUdjRmc5WmNoYVVpWkxhUkxuREtOY2VOQmV5VDJtNjlaX29qQ2F2c1ZoN3J5Nm9tSzVSaXlGWHV5bWRFcU9SbmQyOHA3dg?oc=5",
+   "source": "BigGo ファイナンス",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T07:44:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://finance.biggo.jp/news/TW_4192.TW_2026-12-28"
+  },
+  {
    "id": "n_6b45b1d7c626",
    "title": "【発売から4カ月で約10万袋を販売！】「VALX",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMGh1Zkl4OHpoVnpIUm0wY1d6QlVXeVRicVBsazYxSWV5RThJdUpnRWJsSFN0c2FhNWtBWkFGb25sSVlaRENaOEUwTTZSNlR3bEQ2dg?oc=5",
@@ -1193,6 +1421,25 @@
    ],
    "topics": [],
    "realUrl": "https://news.nicovideo.jp/watch/nw20185156?news_ref=20_20"
+  },
+  {
+   "id": "n_89269415dbe0",
+   "title": "ヒアルロン酸製品市場、2032年に160億6,000万米ドルへ 美容医療と関節治療の需要が成長を後押し",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0eE1SVWg1YXhMNjRVYVQzVEtZMEJiTFdaMGxvWHYzNHJDQk9RaEt5a0FaVTJOaXZJWXZJVEc5V0c3c1RQdGZIZUNhaTFIbWFybUt3NA?oc=5",
+   "source": "ニコニコニュース",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T04:36:25+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Business"
+   ],
+   "realUrl": "https://news.nicovideo.jp/watch/nw20185121"
   },
   {
    "id": "n_da494a9f2dab",
@@ -1324,6 +1571,24 @@
    "topics": [],
    "realUrl": "https://news.livedoor.com/article/detail/33171357/",
    "pageDate": "2026-12-28T10:47:34+09:00"
+  },
+  {
+   "id": "n_9570460aa9eb",
+   "title": "薬事ディフェンダー、累計チェック回数が6,000回を突破",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BbHNSNG1LRFRWYy1hQ2hZVHlibFFpaU9IRXpqanB6VlQ2RC1OYjZmSzE5LWt0NkJ0RG16b1ZtQ3VndGtGVkVJ?oc=5",
+   "source": "Dellows News",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T01:40:01+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.dellows.jp/1879912/",
+   "pageDate": "2026-12-28T10:40:01+09:00"
   },
   {
    "id": "n_81fee0672192",
@@ -1674,13 +1939,13 @@
    "pageDate": "2026-12-27T15:00:00+00:00"
   },
   {
-   "id": "n_4538c889bb60",
+   "id": "n_429c226a362e",
    "title": "フルッタフルッタ、REDASを連結子会社化へ―プロテイン市場に本格参入",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9idnN1UFA3aDEyLUhYVW5aLVNmZUF5UmJVN2xpWTlRODdNeTQySGJyTWpMZHFuR1J6cHF1TVYxZGFwUTdKeFFxVGFrWThlRk5KMjJEbDhxQTlQSzZDd1lJbUp2TdIBaEFVX3lxTE44VjlYTHo4Rl9WLWdacFZVUjluR29wcmRHR1MxSVVUeWhxSHF0NzFDWWxvbVJWZXQ0TnNqMS1GaS01a0FCcmRJWjN1V01jdDd3UDZFUHRJWENRbEtjVFJuR3llby1KTjQ0?oc=5",
-   "source": "財経新聞",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CMnFoSk5UNmNMMzN6YXRCQWYxWHo5NHJnT0I2YmJVcHNob2tMbnBUS0w5eE5vU3RZYmI1VUlUeUhwLXo0TDVEU2RwNjBUV0RtZXBHUmF3Qkdxc2FXMlRJ0gFkQVVfeXFMT0IybjJRdzZfMGw4Qk40U0drMm1KN05TWl9Ea1hrTm9MRDhfZFh2NVNRRVh0TzdSNmRLOWtMemsxUy1QUTltZmNYWHNEejFZVDFtZ2x6TjlnYllTRDZ6a2pBTzk5eQ?oc=5",
+   "source": "Infoseek",
    "query": "GN 健康食品市場",
    "scope": "industry",
-   "publishedAt": "2026-12-27T15:00:54+00:00",
+   "publishedAt": "2026-12-27T15:20:54+00:00",
    "summary": "",
    "verified": true,
    "related": false,
@@ -1690,8 +1955,8 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://www.zaikei.co.jp/article/20261228/884592.html",
-   "pageDate": "2026-12-28T00:00:54+09:00"
+   "realUrl": "https://news.infoseek.co.jp/article/zaikei_884592/",
+   "pageDate": "2026-12-28T00:20:54+09:00"
   },
   {
    "id": "n_ac5053db1e1d",
@@ -1780,6 +2045,24 @@
    ],
    "topics": [],
    "realUrl": "https://www.sanyonews.jp/photo/detail?article_id=2015512"
+  },
+  {
+   "id": "n_fb9e71a44083",
+   "title": "サントリー ザ・プレミアム・モルツ 魅惑の黒エール（サントリー）クチコミ1件・評価4.0/7点",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iRzNqVl8yZEowWGdaLTVKMUM0YUhWeWtiUXJWZ241aTUzdEJkTTB6dTNybC1SRFhXSzNMMkRBTWVhdVBMMk5mdGRB?oc=5",
+   "source": "もぐナビ",
+   "query": "GN 酒類",
+   "scope": "suntory",
+   "publishedAt": "2026-12-26T22:37:33+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [],
+   "realUrl": "https://mognavi.jp/product/1435567",
+   "pageDate": "2026-12-27T00:00:00+09:00"
   },
   {
    "id": "n_e1fef5001bc6",
@@ -1878,13 +2161,13 @@
    "pageDate": "2026-12-26T15:15:00+09:00"
   },
   {
-   "id": "n_aa55dccb2c51",
-   "title": "UCC、人口減少の未来へコーヒーの価値を引き上げる活動を本格化 機能性コーヒーに立ちはだかる2つの壁への挑戦 担当者が熱弁",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFZYOFl4WnFjTi1IemdwS2U3NTI3TWFoMVRaSzAteHFXUEFid3lGQlQyWmRNQzEzUUhYN0VaMFR1VnBnTDJfWjI3U1c5VXNRaU5qcFcwYkxaMlZBVUxLZmNsZTA3bW0zVE5qN2FLMl93Ymhyel9IYkViTDlBcF9fMGtVZGd3clRIVVoyUUVOQU1IMmp5aVJKMnUteEFwUQ?oc=5",
-   "source": "食品新聞 WEB版",
+   "id": "n_6096f9ee9e22",
+   "title": "【津ボート】高麗人参 機能性表示食品 神秘の健康力杯",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91VzdlZHNobmZFbm9Ea1p4WllrdDlSdnFnLU9MdWZianItQ2stY0JzWGZhMTRvYzRtQ3FGRnhEYVQwZG9odXJwNWR6eFZUYmt0UnRnUUlBTWdOZ3JXQVJZMUVYNDhEQ3hURE91c3BXdEtQTHNvc0tsQg?oc=5",
+   "source": "デイリースポーツ",
    "query": "GN 機能性表示食品",
    "scope": "industry",
-   "publishedAt": "2026-12-26T13:36:19+00:00",
+   "publishedAt": "2026-12-26T10:06:08+00:00",
    "summary": "",
    "verified": true,
    "related": false,
@@ -1892,8 +2175,8 @@
     "Industry"
    ],
    "topics": [],
-   "realUrl": "https://shokuhin.net/162520/2026/12/26/inryou/inryou-inryou/%E5%97%9C%E5%A5%BD%E9%A3%B2%E6%96%99/",
-   "pageDate": "2026-12-26T22:36:19+09:00"
+   "realUrl": "https://www.daily.co.jp/horse/boatrace/09/2026/12/24/0021168966.shtml",
+   "pageDate": "2026-12-24T00:00:00+09:00"
   },
   {
    "id": "n_958a57f57ecf",
@@ -1912,6 +2195,43 @@
    ],
    "topics": [],
    "realUrl": "https://www.nikkei.com/nkd/company/?scode=2587"
+  },
+  {
+   "id": "n_c53400834df1",
+   "title": "UCC、人口減少の未来へコーヒーの価値を引き上げる活動を本格化 機能性コーヒーに立ちはだかる2つの壁への挑戦 担当者が熱弁（食品新聞）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSEhQcl9yVG9YZ281NEZLejVIaXNhUEtuUVVqc3ptRUdPQWxrWjJzVmk5UHBlNU5FY2lTSHNlb3VyWktYM3hGSjJQWWtGZ0lLTjFCZXRBUDNrUTg1WWExLW1ZOXpwSE1wNU5vcVF6YUZodThENHEyZnFmMl8waFU?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-26T08:50:50+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.yahoo.co.jp/articles/807e703b3c4423c66e21bca3ef12cd352079d710",
+   "pageDate": "2026-12-26T17:50:50+09:00"
+  },
+  {
+   "id": "n_24b44f8ecf4c",
+   "title": "通販の虎 POP-UP | イベント | 二子玉川 蔦屋家電",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEaHlZam1pOE1FbDgzdUhRTDVRWmN1VlUtNDM0SlNLdGt6TGJIa3k4RjcwQk1hX2N0Qm5TRnhuWjZOQWVFUEVTWVhsNENwaTNZX2pBaFVrdTUxZHlMamdJSUwtZDlsYjlsTWM1MlV3QXBpaTZNaEN1RmpB?oc=5",
+   "source": "蔦屋書店ポータル",
+   "query": "GN 健康食品市場",
+   "scope": "industry",
+   "publishedAt": "2026-12-26T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://store.tsite.jp/futakotamagawa/event/shop/58847-1316141224.html"
   },
   {
    "id": "n_3ee26b66189c",
@@ -2033,9 +2353,9 @@
    "pageDate": "2026-12-25T15:54:25+00:00"
   },
   {
-   "id": "n_e9a934dbb125",
-   "title": "「発泡酒のまま」という選択肢もあった!? サントリー「金麦」が難題のビール化に挑んだ舞台裏を直撃取材＆3種の味わいを酒好きがチェック (MonoMax Web)",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQclJyS3lUSW1TRU1UcVhhcXNBUm9XMEIwbDVLd01hcEJ1bHdsVlllWkhhM2hzT1hadG5rczl1cnpoaGNkODdvemdFWUpzZFR0V0hmWGY2VlJzNEZ3dXJwU1FNWUJ0Z29qYkxXSC11QnUyX0Q1aGg3WWE0Zi1GUWQ5LU5BQTVncXFNU293WWpn?oc=5",
+   "id": "n_c4e155f213c1",
+   "title": "「発泡酒のまま」という選択肢もあった!? サントリー「金麦」が難題のビール化に挑んだ舞台裏を直撃取材＆3種の味わいを酒好きがチェック（MonoMax Web）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FQk9PQzRMa1BNSm5Sb08yYUt4czN4VTVINnZEdGFDUlBQUkFzOXhGRW9vOEVkZ1hJT3J3SC1qX280Q0U4RjdUSExXZEVnZFJEdl9Ja2NqdktiR3lFR3dhVXU5b3hjR0dPbHI4NVh3LWY1VVh4eEJMd0JpQVg2Rjg?oc=5",
    "source": "Yahoo!ニュース",
    "query": "GN 酒類",
    "scope": "suntory",
@@ -2047,7 +2367,7 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://news.yahoo.co.jp/articles/bd2151b4e845f6fc18334baae2de283059635236/images/000",
+   "realUrl": "https://news.yahoo.co.jp/articles/bd2151b4e845f6fc18334baae2de283059635236",
    "pageDate": "2026-12-26T10:02:48+09:00"
   },
   {
@@ -2102,6 +2422,26 @@
     "Other"
    ],
    "topics": []
+  },
+  {
+   "id": "n_56aa9037857d",
+   "title": "年末年始に生活リズムが乱れた人の約6割が睡眠の質の低下を実感！「ミラグロAG」定期初回30％OFFキャンペーン開催",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uUGtxcFRFT2lWc3JRdWdrMkhwZ1oyM0o4ZG5RNVoyU3RnMWdRNDBKYjZrQUV5U09TQXJ5dnpxbGhlWEo1QnE3ZXA3VmppSXVtNzBqc0lzUzUwb1VDcVlqdmZvcE85LTloNzJN?oc=5",
+   "source": "時事ドットコム",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T20:10:00+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://www.jiji.com/jc/article?k=000000034.000189828&g=prt",
+   "pageDate": "2026-12-26T05:10:00+09:00"
   },
   {
    "id": "n_9d55f0332166",
@@ -2160,6 +2500,24 @@
    ],
    "realUrl": "https://news.infoseek.co.jp/article/prtimes_000000515_000030413/",
    "pageDate": "2026-12-26T04:10:02+09:00"
+  },
+  {
+   "id": "n_26ae1f44f476",
+   "title": "今期は約1.2分に1袋のペースで出荷（※1）！ファーマフーズの機能性表示食品「ノウベルQi2」が累計出荷数30万袋（※2）を突破",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Dd1l5WDFKdmhnR29LOGsycDNNbTF0cVN2b0JrSlp5SjhKLXFSV1NaRlZKLTJRdHg2ZENrNGk0c2xpY1k3eVpLRDZSU2tZcEc3QmpoYkZUU1lxT3pFSVlPd2ZR?oc=5",
+   "source": "ライブドアニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-25T17:50:58+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [],
+   "realUrl": "https://news.livedoor.com/pr_topics/detail/33155421/",
+   "pageDate": "2026-12-25T17:31:00+09:00"
   },
   {
    "id": "n_474b9c66fc16",
@@ -2335,6 +2693,24 @@
    "pageDate": "2026-12-25T19:52:01+09:00"
   },
   {
+   "id": "n_b4bbb541b8dd",
+   "title": "サントリーＨＤ、出荷再開",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01RXM2R0Ewd050VktPT000WTJrUjZLOGlCMWFYYlVmeXNoQmR1RHhUVzRselRZUUhieUpmb0E1SDJWcVczOU9KT2w1TzVsblE5RFhLS0N3?oc=5",
+   "source": "長浜経済新聞",
+   "query": "GN サントリーHD",
+   "scope": "suntory",
+   "publishedAt": "2026-12-25T10:22:57+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Corporate"
+   ],
+   "topics": [],
+   "realUrl": "https://nagahama.keizai.biz/gpnews/1780201/",
+   "pageDate": "2026-12-25T00:00:00+09:00"
+  },
+  {
    "id": "n_f11e1329a667",
    "title": "サントリーHD、出荷再開「協力に感謝」＝被災乗り越え、熊本工場(時事通信)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVlo4Y2dDMklia1F2Umlab2tBSlNZR3lEazN0M3NtdkdIVjAzMG5ubFZpRm5IR19jeGNWYjNhcVdrZ0g5c3NWNE1rQnBQOVQwd0pMS3F3cTA1aGYxS01Kb1VQR1IzRkhOSFlhbkwxVWRsY2pFbXpCcTVVZ0hUdzBJaHFrOGRON0U?oc=5",
@@ -2453,24 +2829,6 @@
    "pageDate": "2026-12-25T18:33:17+09:00"
   },
   {
-   "id": "n_c3cde82fffcd",
-   "title": "サントリーＨＤ、出荷再開",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRjlqaUg0bkJLUkthQzZoZ1Z5ZVR4WWxyV2xKSWZvMFRHNENyWkdJZlluOEExbEFFMTNtSGZ2OF9QdGZNYVI2aWxBUlhoYjZC?oc=5",
-   "source": "佐賀経済新聞",
-   "query": "GN サントリーHD",
-   "scope": "suntory",
-   "publishedAt": "2026-12-25T09:15:25+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Corporate"
-   ],
-   "topics": [],
-   "realUrl": "https://saga.keizai.biz/gpnews/1780201/",
-   "pageDate": "2026-12-25T00:00:00+09:00"
-  },
-  {
    "id": "n_ffb071ccb230",
    "title": "サントリーＨＤ、出荷再開「協力に感謝」＝被災乗り越え、熊本工場【時事通信速報】",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VM2dBYlVrWFQ2NGtmYl9lWUxJSE0xYmgxdkQ4U2N4OEk0VjlHaVFVLXpXV3dRMnpHMGs3Nl90TDEyUmJ0UDhnQTdDaHA5T0RjQUxF?oc=5",
@@ -2529,24 +2887,6 @@
    ],
    "realUrl": "https://www.nikkei.com/article/DGXZQOJC255CK0V21C26A2000000/",
    "pageDate": "2026-12-25T17:52:00+09:00"
-  },
-  {
-   "id": "n_524a389caf7f",
-   "title": "今期は約1.2分に1袋のペースで出荷（※1）！ファーマフーズの機能性表示食品「ノウベルQi2」が累計出荷数30万袋（※2）を突破",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HODR5SmxkUVJXTmZ1dXIyYUZOdGJJNWs3U0dxTDVuOXFHa2xXMGZJTi1OVEJQVG5LblNfNEMtd2RuaURELWlPQVVTTUNJeEU?oc=5",
-   "source": "Newscast.jp",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-12-25T08:31:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://newscast.jp/smart/news/7983762",
-   "pageDate": "2026-12-25T08:31:00+09:00"
   },
   {
    "id": "n_603704253eee",
@@ -2807,26 +3147,6 @@
    "topics": [],
    "realUrl": "https://news.livedoor.com/topics/detail/33155577/",
    "pageDate": "2026-12-25T17:01:44+09:00"
-  },
-  {
-   "id": "n_2489ca6a986c",
-   "title": "年末年始に生活リズムが乱れた人の約6割が睡眠の質の低下を実感！「ミラグロAG」定期初回30％OFFキャンペーン開催",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAwak8xQmh4dWpKSnlfRTN0cUV5STlRUXRveHFkQU1DbFNwRmlramNIcG95TlJ6U0hNcHQ5dFhCU29UbmlFUHRvMk5vNjNwZExqT3RUZEtKT1ZnekQteGVpZXdNWGpkVUQwZTNF?oc=5",
-   "source": "PR TIMES",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-12-25T08:00:01+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [
-    "Ad"
-   ],
-   "realUrl": "https://prtimes.com/main/html/rd/p/000000034.000189828.html",
-   "pageDate": "2026-12-25T17:00:01+09:00"
   },
   {
    "id": "n_a1cc1699c607",
@@ -7293,10 +7613,10 @@
    "pageDate": "2026-12-19T08:31:47+09:00"
   },
   {
-   "id": "n_0ac5c2ea623d",
+   "id": "n_065d050a6795",
    "title": "サントリーウエルネス、新社長に鈴木あき子氏 栗原現社長はHD執行役員に",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0ZlFNX2ZRVXk3R3V3SXRROFAtRG5SYVVaUkNCNXA5bVJBOER4bXYxOW82aUlNSTQ4Rk9ZMXdiZlc2UDJWaWlZZENwNDNneTN1ZUlYWVhFVXI5UjhUYnlvX2V5OTRCSEJyTWIxM0haMjNuR1FTemdQcllORWRLNXfSAYQBQVVfeXFMT2dhaE51VXBFVlRxcXpLUWNHd3lKMTZTZWJXXzlfMWRLeTlyLWZTMUh1SDV0ZzM5RWRiT3lWVVZtSnZaVUtyZl8tQXZPcjJtQWNvNWFkWDhLNzRraUk2QVVTTk1fd3liQ1RwTm1MZHpEUzVaeElNRTRZaDVCVkVXRmFYRFQz?oc=5",
-   "source": "ｄメニューニュース",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PaWphSlJSVzVLUUlOZkNUWHMtZ1NXSHpZdDN4Wk5vcjFfdGZ1NE5tLWdTclVHcGpLbzVCelVxenNRM3dNTGhrN0tjYnhPX3NsSDFqZFVB?oc=5",
+   "source": "日本ネット経済新聞",
    "query": "GN サントリーウエルネス",
    "scope": "suntory",
    "publishedAt": "2026-12-19T08:00:00+00:00",
@@ -7310,7 +7630,7 @@
    "topics": [
     "Business"
    ],
-   "realUrl": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20977"
+   "realUrl": "https://netkeizai.com/articles/detail/20977"
   },
   {
    "id": "n_49c701f75361",
@@ -7603,24 +7923,6 @@
    ],
    "topics": [],
    "realUrl": "https://www.asahi.co.jp/webnews/pages/ann_000554407.html"
-  },
-  {
-   "id": "n_74e16189031f",
-   "title": "【津ボート】高麗人参 機能性表示食品 神秘の健康力杯",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LRFliYk1nRTd2TGx1Ylo0NzhFbzRTaEJFMU9fNmpNU3FCOWxaQnNrVS1rdWY1NVVrRk4wemkwX3NTTWdvejl5UGQzNGl3cHhoUFpRdG1UR2ZBSDE3TklyYW1xdjkxM0N0YWJ6ZEJIb0JOQzNYbl94YQ?oc=5",
-   "source": "デイリースポーツ",
-   "query": "GN 機能性表示食品",
-   "scope": "industry",
-   "publishedAt": "2026-12-18T10:34:31+00:00",
-   "summary": "",
-   "verified": true,
-   "related": false,
-   "segments": [
-    "Industry"
-   ],
-   "topics": [],
-   "realUrl": "https://www.daily.co.jp/horse/boatrace/09/2026/12/18/0021149463.shtml",
-   "pageDate": "2026-12-18T00:00:00+09:00"
   },
   {
    "id": "n_adf8fe5e99aa",
@@ -8725,13 +9027,13 @@
    "pageDate": "2026-12-17T12:05:00+09:00"
   },
   {
-   "id": "n_5fc5a96bc8e0",
+   "id": "n_cb43aa934603",
    "title": "サントリーウエルネス、最大約95万件が流出 「KARTE」の情報漏えいで",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fR2JGSUFMY1RZaXZDdEpLSDMwUE5EeUpNVFhFaHNybnVWbUhmRzJkaGNUTGIxZ0VtRzJqRDUxOUNfWWFuT1AtY2FWSlZGc1l2Qm9YdXVmTkgyOUtJemZLT0NvcGlaVnNTZTVLRWxCb21tNkhSQmpSajZRWUI5V03SAYQBQVVfeXFMTnRLNWpnMktvelNwUG05Q0tlWm1kQlZjSUduYkRYalNKMGRXTG5UVzZBeUVaMVV0d1g0eWlRMVdIV0NmWWtZYk52SGpwMXZ0WXFxWU16VTZNOEd5Y0xYdWMySTdHSjExam95VHhxYlpLc3JvdWhpNi1JU29iWTFZQmh4MW9u?oc=5",
-   "source": "ｄメニューニュース",
-   "query": "GN サントリーウエルネス",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51a05OVk1IQy1ON1hITFdlN0l5bmZjYTd0S3BWcXN5X0dZZFVvbi1HZ194Y3M3U2o0OF9yb056dXlVTzVlQ1FOdVBZaElVRkM5aURSZHBB?oc=5",
+   "source": "日本ネット経済新聞",
+   "query": "GN サントリー 健康食品",
    "scope": "suntory",
-   "publishedAt": "2026-12-17T02:30:00+00:00",
+   "publishedAt": "2026-12-17T02:33:34+00:00",
    "summary": "",
    "verified": true,
    "related": true,
@@ -8739,7 +9041,7 @@
     "Wellness"
    ],
    "topics": [],
-   "realUrl": "https://topics.smt.docomo.ne.jp/article/netkeizai/business/netkeizai-20939"
+   "realUrl": "https://netkeizai.com/articles/detail/20939"
   },
   {
    "id": "n_fb1fe0c3f2c9",
@@ -25832,23 +26134,6 @@
    ]
   },
   {
-   "id": "n_11de790bfc71",
-   "title": "サントリー、ビール好き向けの新RTD「THE DRY」を10月20日発売！“刺激感”“喉で味わう”RTDの新カテゴリ",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbXdBanVYYVBwazdTeWRZUFQxNTZWdUVjVl9pXy1la2FVbVNZbFFYX1BYQmt5d0I1MkNVRHduZjJGN1lEQS1HcU1pVEJVd3doLTdpV05B0gFbQVVfeXFMTjQyNmEtUkRKRVpVZEhPTTJJU2c4RjJicjB4QTlkRjM2QWpsQldDUXFJMXFON1YxQnhFZG9DbktNT2dRZWJpcUR3UWg1UFZCX25QU0ZqVXBoV0RTQQ?oc=5",
-   "source": "ウォーカープラス",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Launch"
-   ]
-  },
-  {
    "id": "n_18be45e50bd1",
    "title": "サントリーウエルネス、94万件超情報漏洩 プレイドへの不正アクセスで",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRTVKbXNUQ0xnaXVUQVlKN1lwWWdEaUo5SmtxZUdyc2RzU2oxSEJzWk52ZlJUcy1hVXJIei11NlNxZTVKXzJTRGpDdGxfazV2YzVhbjhsT3dZUUJKWUFrYzlSMk9FZkl6NTlVeQ?oc=5",
@@ -25899,26 +26184,10 @@
    "realUrl": "https://www.yomiuri.co.jp/economy/20261119-GYT1T00332/"
   },
   {
-   "id": "n_622d5c164f9b",
-   "title": "サントリーウエルネス情報漏えい",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OaXhyZldGeHd5X2JsR3V1S25DMjZUTHZyUDhCc0dBbVhQUTZtemtQM0cwNVFRMEFEY2Q0U3JMUXFreU9tNzNOSHpNV3RRelFiY2VFQldlQQ?oc=5",
-   "source": "埼玉新聞",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": []
-  },
-  {
-   "id": "n_55116e84edbf",
-   "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE（共同通信）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVS1PY0t2dHRycFZWRWI0UUFLanNlcVFFanhjWHh3UnFSdnJfaDViMEo1QzFEa3R0S1p1QTRmYzZDNy1zQ0lVM3VuSWhRWGlwSm9GUWlJUTdDRHZ3R2xCSGhzbVJLYk1fN244WVFTeHpPZ2pTVE9icDViZmRtdmM?oc=5",
-   "source": "Yahoo!ニュース",
+   "id": "n_430af2b84a68",
+   "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3UEdMOVphZWFTbFh3V2xJbVBrTnR6TU85elY5eDM0X0dsSF9ETXB6S0FnLXlfV3J3dkw2Nlo1RGtITzJqVWJGQW80TFVsTXN3YVlWTjU0aFNkZw?oc=5",
+   "source": "北海道新聞デジタル",
    "query": "GN サントリー 健康食品",
    "scope": "suntory",
    "publishedAt": "2026-11-19T08:00:00+00:00",
@@ -25948,14 +26217,47 @@
    "pageDate": "2026-11-19T19:34:20+09:00"
   },
   {
-   "id": "n_430af2b84a68",
-   "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3UEdMOVphZWFTbFh3V2xJbVBrTnR6TU85elY5eDM0X0dsSF9ETXB6S0FnLXlfV3J3dkw2Nlo1RGtITzJqVWJGQW80TFVsTXN3YVlWTjU0aFNkZw?oc=5",
-   "source": "北海道新聞デジタル",
+   "id": "n_55116e84edbf",
+   "title": "サントリーウエルネス情報漏えい 最大94万件超、KARTE（共同通信）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRVS1PY0t2dHRycFZWRWI0UUFLanNlcVFFanhjWHh3UnFSdnJfaDViMEo1QzFEa3R0S1p1QTRmYzZDNy1zQ0lVM3VuSWhRWGlwSm9GUWlJUTdDRHZ3R2xCSGhzbVJLYk1fN244WVFTeHpPZ2pTVE9icDViZmRtdmM?oc=5",
+   "source": "Yahoo!ニュース",
    "query": "GN サントリー 健康食品",
    "scope": "suntory",
    "publishedAt": "2026-11-19T08:00:00+00:00",
    "summary": "",
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": []
+  },
+  {
+   "id": "n_11de790bfc71",
+   "title": "サントリー、ビール好き向けの新RTD「THE DRY」を10月20日発売！“刺激感”“喉で味わう”RTDの新カテゴリ",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlbXdBanVYYVBwazdTeWRZUFQxNTZWdUVjVl9pXy1la2FVbVNZbFFYX1BYQmt5d0I1MkNVRHduZjJGN1lEQS1HcU1pVEJVd3doLTdpV05B0gFbQVVfeXFMTjQyNmEtUkRKRVpVZEhPTTJJU2c4RjJicjB4QTlkRjM2QWpsQldDUXFJMXFON1YxQnhFZG9DbktNT2dRZWJpcUR3UWg1UFZCX25QU0ZqVXBoV0RTQQ?oc=5",
+   "source": "ウォーカープラス",
+   "query": "GN 新商品",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ]
+  },
+  {
+   "id": "n_622d5c164f9b",
+   "title": "サントリーウエルネス情報漏えい",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OaXhyZldGeHd5X2JsR3V1S25DMjZUTHZyUDhCc0dBbVhQUTZtemtQM0cwNVFRMEFEY2Q0U3JMUXFreU9tNzNOSHpNV3RRelFiY2VFQldlQQ?oc=5",
+   "source": "埼玉新聞",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "verified": true,
    "related": true,
    "segments": [
     "Wellness"
@@ -35029,11 +35331,11 @@
    ]
   },
   {
-   "id": "n_df9ed378f99d",
+   "id": "n_2a163950b48a",
    "title": "不正アクセスで個人情報流出続く サントリーＨＤやノジマ",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2NzVfc3l0MTE1TjNqb2RGVmt0aW41cVFsYjJOVDYxNWZVOGw5b0RxUmhNTEI3LXJ1NUs2c0tzZWtwYnhLMTI5U2cwMW1oZUs0ZUlTdGY0NVRjN3FQd3NITVgyWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqVUFmVExXbzhKc0FmelNIcF9NdlUyWTVLY08tczRyYXlDUVNWMDFSTFZrNFRxRm0tZlRnNWpSNldyMlc5VVVSVFlsNnllYWJKVC0yb0RVdnZ0aE1fVzY0blVRNU9INnFqc2RndGZCbw?oc=5",
    "source": "山陽新聞",
-   "query": "GN サントリーHD",
+   "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2026-11-02T00:00:00+09:00",
    "summary": "",
@@ -35043,9 +35345,9 @@
     "Corporate"
    ],
    "topics": [],
-   "realUrl": "https://www.sanyonews.jp/article/2014901?kw=%E7%82%B9",
+   "realUrl": "https://www.sanyonews.jp/article/2014901?kw=%E4%B9%85%E6%B0%8F",
    "pageDate": "2026-11-02T00:00:00+09:00",
-   "rssDate": "2026-12-17T23:57:33+00:00"
+   "rssDate": "2026-12-31T22:30:00+00:00"
   },
   {
    "id": "n_03a4a01aa1fe",
@@ -41313,6 +41615,7 @@
   "n_3f541cdc5764",
   "n_40bd6e36a24c",
   "n_40d62d05bf2e",
+  "n_41525943e5a5",
   "n_42a6c08c6ce9",
   "n_45e0468bb168",
   "n_49e2d082726a",
