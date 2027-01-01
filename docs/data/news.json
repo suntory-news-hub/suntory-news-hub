@@ -1,14 +1,67 @@
 {
- "lastUpdated": "2027-01-01T17:26:41.112241+00:00",
- "totalCount": 2373,
+ "lastUpdated": "2027-01-01T21:20:41.710420+00:00",
+ "totalCount": 2377,
  "stats": {
   "fetched": 477,
-  "excluded": 39,
-  "unrelated": 133,
-  "verified": 118,
-  "dateFixed": 7
+  "excluded": 44,
+  "unrelated": 136,
+  "verified": 113,
+  "dateFixed": 1
  },
  "articles": [
+  {
+   "id": "n_1cdd204f8376",
+   "title": "2027年1月壁紙カレンダー オシドリ パソコン用 カレンダー右版 1920×1080｜愛鳥壁紙カレンダー｜サントリーの愛鳥活動",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDRHMTVuRWpucFp1MEZQcDk2X0JMcEVfcWR5OVdmT2d3Z2JlQ0RiRXVVMEtoN2FZTzZvUWU2X2lZOHNqQURqTXFTbURzTE9qa09JRXFfaGpsby1za0laTS03TUFpTFFOSHJPckd0TDgtaXFWREhTRXljdFdWQy10TldzNlExdzhqRkh3?oc=5",
+   "source": "サントリーホールディングス",
+   "query": "GN 飲料",
+   "scope": "suntory",
+   "publishedAt": "2027-01-01T19:01:25+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.suntory.co.jp/eco/birds/calendar/downloads/2027/01/right-1920-1080.html"
+  },
+  {
+   "id": "n_fd8ec5a64dfb",
+   "title": "サントリーが新ウイスキー 30代に照準、来年2月発売",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNXJhWWtCaHQ4aHEyVW1rVkwwMlJjelpqbEhIQ3ExalNiN3pGa1doakVISWZ1Zl9VTUI5OW9yQ0ZaUmszbjBrbmtISkh2ZGw2ZEhkTXMyLTNFcFpDbnZ2RkJNNV9PSnpqX0ZxWWg2SlhBLVpxeEZtZi1WeW9QTk1MNHVSQVhyWndV?oc=5",
+   "source": "北海道新聞デジタル",
+   "query": "GN 酒類",
+   "scope": "suntory",
+   "publishedAt": "2027-01-01T17:43:16+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Alcohol"
+   ],
+   "topics": [
+    "Launch"
+   ],
+   "realUrl": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1422938&pid=15985964"
+  },
+  {
+   "id": "n_40feafde896b",
+   "title": "2027年1月壁紙カレンダー オシドリ パソコン用 カレンダー右版 1920×1200｜愛鳥壁紙カレンダー｜サントリーの愛鳥活動",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUTBkcGJJczYwV0ZCc3pGX2s3ZTQxS2FwNlBhNy1FdEdJdUEwN3NCRGhnWjh4QndwYWFBZUlDNFVqa0o3b19vRURVYUNiMUx5NUtIUXFHSG0tX29OZlA1cklvYlhpMkJVNmJyaG5XdTZ6QnAwaWszM0I4NXJDWkVTTktnekFPSXRtdEhv?oc=5",
+   "source": "サントリーホールディングス",
+   "query": "GN 飲料",
+   "scope": "suntory",
+   "publishedAt": "2027-01-01T15:32:05+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Other"
+   ],
+   "topics": [],
+   "realUrl": "https://www.suntory.co.jp/eco/birds/calendar/downloads/2027/01/right-1920-1200.html"
+  },
   {
    "id": "n_4d90e9cdcba8",
    "title": "2027年1月壁紙カレンダー オシドリ パソコン用 カレンダー左版 1920×1080｜愛鳥壁紙カレンダー｜サントリーの愛鳥活動",
@@ -83,10 +136,10 @@
    "realUrl": "https://www.tsuhanshimbun.com/products/detail/8703"
   },
   {
-   "id": "n_4e4914e85ae5",
-   "title": "サントリー「－196（イチキューロク）無糖〈白桃ダブル〉」限定発売。みずみずしい果実感とすっきりした後味",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90NE8tX2s2QUU2M0M5NFRsT1pQVjZ3S3NVWER4M1gtSWJnaUVLUFVVYlMwMnRoRFVzQkgtOFg3RGxEb2pnSm02d2lwN3JzYU56emNRbnZ2TUJwRFpCMHAxcUNEXzF2cl8yY1E?oc=5",
-   "source": "グルメ Watch",
+   "id": "n_69e6f2849c6f",
+   "title": "サントリー「－196（イチキューロク）無糖〈白桃ダブル〉」限定発売。みずみずしい果実感とすっきりした後味 (グルメ Watch)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYlFJcHNmMTQwN1NWcGJ6Z3Q1UXFIaUFvZWV6Uk40X0ExcXdKNjd4aEwzRWpzSWJhM3hVSGZNS0xWN01HOENxRmM4Nk5GeFRFZjhwRnNjVm11TTIyaHVRM1RoekNxRnFKRUdoWHQ3UlFETmV1SktNVVgxWVZTTG9hX0xmLU1yQXl6aGhvTFVB?oc=5",
+   "source": "Yahoo!ニュース",
    "query": "GN サントリー",
    "scope": "suntory",
    "publishedAt": "2027-01-01T02:00:00+00:00",
@@ -99,7 +152,7 @@
    "topics": [
     "Launch"
    ],
-   "realUrl": "https://gourmet.watch.impress.co.jp/docs/news/2167148.html",
+   "realUrl": "https://news.yahoo.co.jp/articles/bbe80d5ebe642dff07da54c52e54f91a64cf37bd/images/000",
    "pageDate": "2027-01-01T11:00:00+09:00"
   },
   {
@@ -1495,6 +1548,25 @@
    "realUrl": "https://news.nicovideo.jp/watch/nw20185121"
   },
   {
+   "id": "n_74973d524cef",
+   "title": "「サポート」なら薬機法上も安心？化粧品・サプリメント広告で検知された要注意ワードランキングを公開",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiakhxcHdyLVJGR3JubUZWOXhnamdxdHQtd1g1eTVpZEpMNUV6ZktISkNuTktHV2JpdkgzdURUTDFZOGpUMmVuUWdBSUpmT21iQ2ZHOENSbGtTWDlsZ29EXy1MMHZrNGs5?oc=5",
+   "source": "ニコニコニュース",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T04:18:50+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad"
+   ],
+   "realUrl": "https://news.nicovideo.jp/watch/nw20185072?news_ref=20_20"
+  },
+  {
    "id": "n_da494a9f2dab",
    "title": "【高評価】「サントリー クラフトボス ミルクラテ ... - サントリー クラフトボス ミルクラテ」のクチコミ・評価 - chan-manaさん",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XY1ZhczBMSHBwX3gyVlNva01iQzF2Y2V2cWcyM3ItYXNfSTA0T25qOWFUeWlVTmJWZGpnMDU5OGFQTWxKam5WRUdvbzN4aWs?oc=5",
@@ -1550,6 +1622,27 @@
     "Ad"
    ],
    "realUrl": "https://mainichi.jp/articles/20261228/pr2/00m/020/317000c"
+  },
+  {
+   "id": "n_cd690ab77e28",
+   "title": "【定期調査】薬機法・景品表示法違反の恐れがある広告表現の配信実例 2026.12.28",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VbDc5eWRUeUVLR2E5SFpxT1VLMDNlZm1Jc1gxREdfWFNtbDFHVWpzREdOckNiY1ZaZHMyaWUwc2xfMTRGZmhpTlBXbGlmbUpSMUNsZEljX1lfcDBUTWFjS1pBNmYyM3FjeFlR?oc=5",
+   "source": "PR TIMES",
+   "query": "GN 機能性表示食品",
+   "scope": "industry",
+   "publishedAt": "2026-12-28T03:00:02+00:00",
+   "summary": "",
+   "verified": true,
+   "related": false,
+   "segments": [
+    "Industry"
+   ],
+   "topics": [
+    "Ad",
+    "Regulation"
+   ],
+   "realUrl": "https://prtimes.com/main/html/rd/p/000000092.000110315.html",
+   "pageDate": "2026-12-28T12:00:02+09:00"
   },
   {
    "id": "n_98ef4fe9bc3b",
@@ -8860,24 +8953,6 @@
    "pageDate": "2026-12-17T17:45:28+09:00"
   },
   {
-   "id": "n_7bfe806ea36b",
-   "title": "サントリーウエルネス、最大約95万件が流出 「KARTE」の情報漏えいで（日本ネット経済新聞）",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wOUhPSDc5UmNnSzBMLXRTZURWS3BibFlrWnQ1enhCWUcyNHNPaFRtYmh1MGFybF9CcXI2amVlR1NzOXRHeTdDeWpiNWs4dmh1QVlic3A2MGk4b1Z0cDhLOERjM1JQUW1BSnRhSFY1MjJYYTFQUjhFT0Z3ZExEaDQ?oc=5",
-   "source": "Yahoo!ニュース",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-12-17T08:00:00+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": [],
-   "realUrl": "https://news.yahoo.co.jp/articles/1cb5aeb9995590f0bbe70609fac903145f9985c1",
-   "pageDate": "2026-12-17T11:30:00+09:00"
-  },
-  {
    "id": "n_2fa97ecdd7f9",
    "title": "渋野日向子「サントリー三姉妹♥♥♥」と３Ｓ投稿 長姉の大先輩「ひなこちゃんの“Ｓ”完璧すぎ！」と称賛（デイリースポーツ）",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBWTJpdHc0VnJvc2VpdmxMWlpUd2JuZWh4OTd3cmcwaUtoUi1PMDU1YU53VVItVVJaelpQUHFQLXJhQmlUYTYzSV9wWnlWWlZ5ekp2djFxZURqSmZDU0xKc0tpTlZjNXZtWC1wQjVRbHVvb0RCQzZLOVJVZ3lTQ28?oc=5",
@@ -9096,6 +9171,24 @@
    ],
    "realUrl": "https://netaful.jp/neta-eat/0219431.html",
    "pageDate": "2026-12-17T12:05:00+09:00"
+  },
+  {
+   "id": "n_6d0ca360cb78",
+   "title": "サントリーウエルネス、最大約95万件が流出 「KARTE」の情報漏えいで (日本ネット経済新聞)",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRXBrUzNZUVBsV19TWlF5bHVMcnM3UjQ5aTM5R3JiNjBWaFhsbFEzV3JIZVZpVVlRdU5xcDZIRXA5NnFNN0ZIRE5BMEJFVV9oTjR2RFpFWDNlLTJOSTI2V3dkeHVuUm1VY2NiRGpveTEtRlpQMW5YWVo1ckJYeFp5VWhQY19sOE9ZWWhyU1RB?oc=5",
+   "source": "Yahoo!ニュース",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-12-17T03:01:10+00:00",
+   "summary": "",
+   "verified": true,
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": [],
+   "realUrl": "https://news.yahoo.co.jp/articles/1cb5aeb9995590f0bbe70609fac903145f9985c1/images/000",
+   "pageDate": "2026-12-17T11:30:00+09:00"
   },
   {
    "id": "n_cb43aa934603",
@@ -15735,26 +15828,6 @@
    ],
    "realUrl": "https://www.nikkei.com/article/DGXZQOUC084UL0Y6A201C2000000/",
    "pageDate": "2026-12-08T17:23:58+09:00"
-  },
-  {
-   "id": "n_a9bb31324129",
-   "title": "サントリーが新ウイスキー 30代に照準、来年2月発売",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtaE5wMkw5Yk5XWk5pVzAtdWNka053ZXVsUVlJYjhVOVNYSThuN3djYk1MVlV6b0ZpNlY4aW1rREE5eExYVjg2NDd2Ym4ybks4MmpSRHd3?oc=5",
-   "source": "西日本新聞me",
-   "query": "GN 新商品",
-   "scope": "suntory",
-   "publishedAt": "2026-12-08T08:12:10+00:00",
-   "summary": "",
-   "verified": true,
-   "related": true,
-   "segments": [
-    "Alcohol"
-   ],
-   "topics": [
-    "Launch"
-   ],
-   "realUrl": "https://www.nishinippon.co.jp/item/1569325/",
-   "pageDate": "2026-12-08T17:12:10+09:00"
   },
   {
    "id": "n_c2a82fa78942",
@@ -23118,9 +23191,9 @@
    "topics": []
   },
   {
-   "id": "n_d13b5d642457",
+   "id": "n_007a7ff5342d",
    "title": "「金麦」と岡山県産カキ 相性の良さ抜群 県庁でＰＲ活動 サントリー（東京）",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEc0VBQWJsUlRIOG1oM3FYSmxpaXlzaHVzWWVGVUlyOGh4Ql9SRnJxNXlQem1kbUQ5bnhqeGxvZ0JfYVEyVFZrdGlaZEJ1bmFrcmc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzRXQ0eEFhOWYzc0pjVzlPZG9KRUxyeDZuOG5VN0VVaTRlN2RYZDFWbUFoNDFqaWtfZDZpeTE1TThPMDdteWtmbXNuMWdsNmVyUkg2RWNReW1vM0YzOXFMdXF6U2k4Wkx1MXJka0ZPcWRKbWc?oc=5",
    "source": "山陽新聞",
    "query": "GN サントリー",
    "scope": "suntory",
@@ -23132,9 +23205,9 @@
     "Alcohol"
    ],
    "topics": [],
-   "realUrl": "https://www.sanyonews.jp/article/2027596",
+   "realUrl": "https://www.sanyonews.jp/article/2027596?rct=chihou_keizai&kw=JO1",
    "pageDate": "2026-11-26T00:00:00+09:00",
-   "rssDate": "2026-12-28T08:00:00+00:00"
+   "rssDate": "2027-01-01T04:45:58+00:00"
   },
   {
    "id": "n_7009c8cbd120",
@@ -26205,21 +26278,6 @@
    ]
   },
   {
-   "id": "n_18be45e50bd1",
-   "title": "サントリーウエルネス、94万件超情報漏洩 プレイドへの不正アクセスで",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRTVKbXNUQ0xnaXVUQVlKN1lwWWdEaUo5SmtxZUdyc2RzU2oxSEJzWk52ZlJUcy1hVXJIei11NlNxZTVKXzJTRGpDdGxfazV2YzVhbjhsT3dZUUJKWUFrYzlSMk9FZkl6NTlVeQ?oc=5",
-   "source": "日本経済新聞",
-   "query": "GN サントリーウエルネス",
-   "scope": "suntory",
-   "publishedAt": "2026-11-19T08:00:00+00:00",
-   "summary": "",
-   "related": true,
-   "segments": [
-    "Wellness"
-   ],
-   "topics": []
-  },
-  {
    "id": "n_16a624cdac10",
    "title": "サントリーウエルネス情報漏えい 最大９４万件超、ＫＡＲＴＥ",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5NDI5cU9YTjZvbjRoRThta3RRN0dMNGc5N1R6Z19PQXFJLVdNNFVlRFJGLXBpNXhEVk52NGxtMGc1cnNlRW0yMnVTN2pIWWZnM3hsMFl6RmJ6bmt6R3c?oc=5",
@@ -26236,6 +26294,21 @@
    "topics": [],
    "realUrl": "https://www.okinawatimes.co.jp/articles/-/1970184",
    "pageDate": "2026-11-19T19:34:08+09:00"
+  },
+  {
+   "id": "n_18be45e50bd1",
+   "title": "サントリーウエルネス、94万件超情報漏洩 プレイドへの不正アクセスで",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qRTVKbXNUQ0xnaXVUQVlKN1lwWWdEaUo5SmtxZUdyc2RzU2oxSEJzWk52ZlJUcy1hVXJIei11NlNxZTVKXzJTRGpDdGxfazV2YzVhbjhsT3dZUUJKWUFrYzlSMk9FZkl6NTlVeQ?oc=5",
+   "source": "日本経済新聞",
+   "query": "GN サントリーウエルネス",
+   "scope": "suntory",
+   "publishedAt": "2026-11-19T08:00:00+00:00",
+   "summary": "",
+   "related": true,
+   "segments": [
+    "Wellness"
+   ],
+   "topics": []
   },
   {
    "id": "n_fcc9ff38d910",
