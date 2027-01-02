@@ -1,12 +1,12 @@
 {
- "lastUpdated": "2027-01-02T02:17:31.675726+00:00",
+ "lastUpdated": "2027-01-02T09:19:10.234399+00:00",
  "totalCount": 2382,
  "stats": {
-  "fetched": 477,
-  "excluded": 44,
-  "unrelated": 139,
-  "verified": 120,
-  "dateFixed": 5
+  "fetched": 0,
+  "excluded": 0,
+  "unrelated": 0,
+  "verified": 0,
+  "dateFixed": 0
  },
  "articles": [
   {
